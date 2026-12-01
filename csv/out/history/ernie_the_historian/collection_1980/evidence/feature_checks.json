@@ -1,0 +1,896 @@
+{
+  "complete_no_hitters": [
+    {
+      "year": 1973,
+      "gid": 63,
+      "day": "1973-04-08",
+      "team": 2,
+      "pid": 1533,
+      "walks": 3,
+      "strikeouts": 5
+    },
+    {
+      "year": 1973,
+      "gid": 931,
+      "day": "1973-06-25",
+      "team": 20,
+      "pid": 939,
+      "walks": 1,
+      "strikeouts": 6
+    },
+    {
+      "year": 1974,
+      "gid": 938,
+      "day": "1974-06-26",
+      "team": 3,
+      "pid": 1312,
+      "walks": 4,
+      "strikeouts": 2
+    },
+    {
+      "year": 1974,
+      "gid": 1166,
+      "day": "1974-07-20",
+      "team": 9,
+      "pid": 1558,
+      "walks": 0,
+      "strikeouts": 9,
+      "batters_faced": 29,
+      "baserunner_plays": [
+        "Batting: RHB Abdoulaye Bonnet 0-0: Called Strike 0-1: Reached on error, E6 (Groundball, 6, EV 81.9 MPH)",
+        "Batting: RHB Mario Reyes 0-0: Foul Ball, location: 2F 0-1: Reached on error, E9 (Flyball, 9LM, EV 103.8 MPH)"
+      ]
+    },
+    {
+      "year": 1975,
+      "gid": 680,
+      "day": "1975-06-08",
+      "team": 19,
+      "pid": 2036,
+      "walks": 4,
+      "strikeouts": 3
+    },
+    {
+      "year": 1975,
+      "gid": 834,
+      "day": "1975-06-22",
+      "team": 10,
+      "pid": 26,
+      "walks": 0,
+      "strikeouts": 11,
+      "batters_faced": 28,
+      "baserunner_plays": [
+        "Batting: LHB Victor Torres 0-0: Hit by Pitch"
+      ]
+    },
+    {
+      "year": 1975,
+      "gid": 1412,
+      "day": "1975-08-17",
+      "team": 18,
+      "pid": 1309,
+      "walks": 3,
+      "strikeouts": 7
+    },
+    {
+      "year": 1976,
+      "gid": 1101,
+      "day": "1976-07-18",
+      "team": 23,
+      "pid": 2314,
+      "walks": 1,
+      "strikeouts": 5
+    },
+    {
+      "year": 1976,
+      "gid": 1405,
+      "day": "1976-08-14",
+      "team": 17,
+      "pid": 2809,
+      "walks": 7,
+      "strikeouts": 3
+    },
+    {
+      "year": 1978,
+      "gid": 53,
+      "day": "1978-04-08",
+      "team": 1,
+      "pid": 3032,
+      "walks": 2,
+      "strikeouts": 6
+    },
+    {
+      "year": 1978,
+      "gid": 1002,
+      "day": "1978-07-04",
+      "team": 19,
+      "pid": 6733,
+      "walks": 1,
+      "strikeouts": 9
+    },
+    {
+      "year": 1980,
+      "gid": 691,
+      "day": "1980-06-09",
+      "team": 23,
+      "pid": 6729,
+      "walks": 6,
+      "strikeouts": 10
+    },
+    {
+      "year": 1980,
+      "gid": 1158,
+      "day": "1980-07-25",
+      "team": 20,
+      "pid": 4829,
+      "walks": 5,
+      "strikeouts": 7
+    }
+  ],
+  "pete_rick_gloves": [
+    {
+      "year": 1973,
+      "day": "1973-11-08",
+      "team": 22,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2681
+    },
+    {
+      "year": 1974,
+      "day": "1974-11-08",
+      "team": 13,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2682
+    },
+    {
+      "year": 1975,
+      "day": "1975-11-12",
+      "team": 13,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2683
+    },
+    {
+      "year": 1976,
+      "day": "1976-11-10",
+      "team": 13,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2684
+    },
+    {
+      "year": 1977,
+      "day": "1977-11-09",
+      "team": 13,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2686
+    },
+    {
+      "year": 1978,
+      "day": "1978-11-10",
+      "team": 20,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2687
+    },
+    {
+      "year": 1979,
+      "day": "1979-11-07",
+      "team": 1,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 0,
+      "source_row": 2688
+    },
+    {
+      "year": 1980,
+      "day": "1980-11-11",
+      "team": 17,
+      "pid": 2026,
+      "code": 7,
+      "finish": 1,
+      "pos": 8,
+      "conf": 1,
+      "source_row": 2689
+    }
+  ],
+  "player_stints": [
+    {
+      "pid": 25,
+      "year": 1972,
+      "team": 3,
+      "kind": "post"
+    },
+    {
+      "pid": 25,
+      "year": 1972,
+      "team": 3,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1973,
+      "team": 3,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1974,
+      "team": 3,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1975,
+      "team": 18,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1976,
+      "team": 11,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1976,
+      "team": 16,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1977,
+      "team": 6,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1978,
+      "team": 3,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1979,
+      "team": 14,
+      "kind": "post"
+    },
+    {
+      "pid": 25,
+      "year": 1979,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1980,
+      "team": 12,
+      "kind": "post"
+    },
+    {
+      "pid": 25,
+      "year": 1980,
+      "team": 12,
+      "kind": "regular"
+    },
+    {
+      "pid": 25,
+      "year": 1981,
+      "team": 12,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1972,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1973,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1974,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1975,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1976,
+      "team": 6,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1976,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1977,
+      "team": 22,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1978,
+      "team": 6,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1979,
+      "team": 8,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1980,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 26,
+      "year": 1981,
+      "team": 24,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1972,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1972,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1973,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1973,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1974,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1974,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1975,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1975,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1976,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1977,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1978,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1978,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1979,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 302,
+      "year": 1979,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 302,
+      "year": 1981,
+      "team": 8,
+      "kind": "regular"
+    },
+    {
+      "pid": 425,
+      "year": 1972,
+      "team": 13,
+      "kind": "post"
+    },
+    {
+      "pid": 425,
+      "year": 1972,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 425,
+      "year": 1973,
+      "team": 13,
+      "kind": "post"
+    },
+    {
+      "pid": 425,
+      "year": 1973,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 425,
+      "year": 1974,
+      "team": 13,
+      "kind": "post"
+    },
+    {
+      "pid": 425,
+      "year": 1974,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 425,
+      "year": 1975,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 425,
+      "year": 1976,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1972,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1973,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1974,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1975,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1976,
+      "team": 14,
+      "kind": "post"
+    },
+    {
+      "pid": 609,
+      "year": 1976,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1977,
+      "team": 14,
+      "kind": "post"
+    },
+    {
+      "pid": 609,
+      "year": 1977,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1978,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1979,
+      "team": 14,
+      "kind": "post"
+    },
+    {
+      "pid": 609,
+      "year": 1979,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1980,
+      "team": 14,
+      "kind": "post"
+    },
+    {
+      "pid": 609,
+      "year": 1980,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 609,
+      "year": 1981,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1972,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1973,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1974,
+      "team": 2,
+      "kind": "post"
+    },
+    {
+      "pid": 869,
+      "year": 1974,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1975,
+      "team": 2,
+      "kind": "post"
+    },
+    {
+      "pid": 869,
+      "year": 1975,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1976,
+      "team": 2,
+      "kind": "post"
+    },
+    {
+      "pid": 869,
+      "year": 1976,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1977,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1978,
+      "team": 2,
+      "kind": "post"
+    },
+    {
+      "pid": 869,
+      "year": 1978,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1979,
+      "team": 2,
+      "kind": "post"
+    },
+    {
+      "pid": 869,
+      "year": 1979,
+      "team": 2,
+      "kind": "regular"
+    },
+    {
+      "pid": 869,
+      "year": 1980,
+      "team": 3,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1972,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1973,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1974,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1975,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1976,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1977,
+      "team": 4,
+      "kind": "post"
+    },
+    {
+      "pid": 1433,
+      "year": 1977,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1978,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1433,
+      "year": 1979,
+      "team": 4,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1973,
+      "team": 9,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1974,
+      "team": 9,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1974,
+      "team": 11,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1975,
+      "team": 11,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1976,
+      "team": 11,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1977,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1978,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1979,
+      "team": 10,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1980,
+      "team": 6,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1980,
+      "team": 14,
+      "kind": "regular"
+    },
+    {
+      "pid": 1558,
+      "year": 1981,
+      "team": 5,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1972,
+      "team": 22,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1973,
+      "team": 22,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1974,
+      "team": 13,
+      "kind": "post"
+    },
+    {
+      "pid": 2026,
+      "year": 1974,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1975,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1976,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1977,
+      "team": 13,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1978,
+      "team": 20,
+      "kind": "post"
+    },
+    {
+      "pid": 2026,
+      "year": 1978,
+      "team": 20,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1979,
+      "team": 1,
+      "kind": "post"
+    },
+    {
+      "pid": 2026,
+      "year": 1979,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1980,
+      "team": 17,
+      "kind": "regular"
+    },
+    {
+      "pid": 2026,
+      "year": 1981,
+      "team": 1,
+      "kind": "regular"
+    },
+    {
+      "pid": 7142,
+      "year": 1980,
+      "team": 23,
+      "kind": "post"
+    },
+    {
+      "pid": 7142,
+      "year": 1981,
+      "team": 23,
+      "kind": "regular"
+    }
+  ],
+  "arena_retired": 1,
+  "corrected_1976_game": 9385,
+  "correct_round": "ABC Championship Series",
+  "schuckman_200th_and_nine_run_comeback": [
+    1975,
+    1916
+  ],
+  "new_series_mvp_credit_for_corrected_game": 0
+}

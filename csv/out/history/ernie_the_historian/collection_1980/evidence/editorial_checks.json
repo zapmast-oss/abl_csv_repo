@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "verified_chapters": 9,
+  "franchise_histories": 24,
+  "mount_rushmore_evaluations": 24,
+  "briefing_cards": 24,
+  "selected_game_investigations": 317,
+  "searchable_cards": 2029,
+  "career_milestones": 51,
+  "readable_feature_articles": 8,
+  "additional_inaugural_feature": "../pilot_v1/articles/marroquin.md",
+  "links_checked": 1579,
+  "offline_reader_pages": 112,
+  "protected_method_sha256": "20ef5c2615dd9bea4a377764123a86b4a4113a6d95040dd4c220a051684db061",
+  "editorial_cases_checked": [
+    "Schuckman and Pittsburgh game 1916",
+    "Neuman and Zacate game 9380",
+    "Sass game 9381",
+    "Reis game 1449",
+    "retired Arena",
+    "Lynn in both title clinchers",
+    "Atlanta Martinez award and game",
+    "four Cincinnati eliminations",
+    "Rick eight awards and both walk-free no-hitters, in feature_checks.json",
+    "six double selections, Chicago, Houston, Philadelphia",
+    "24 former-teammate connections",
+    "three cutoffs and all divisions"
+  ]
+}
