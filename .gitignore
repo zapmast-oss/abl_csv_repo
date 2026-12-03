@@ -27,3 +27,10 @@ tmp_*.txt
 data_work/*.db
 data_work/*.db-*
 csv/week_game_ids.npy
+
+# Local On Deck production media and review artifacts.
+/output/on_deck_miami_at_phoenix/production/media/
+/output/on_deck_miami_at_phoenix/production/review/
+/output/on_deck_miami_at_phoenix/production/*.drp
+/output/on_deck_miami_at_phoenix/production/type_render_jobs.json
+/tmp/on-deck-abpf-review/

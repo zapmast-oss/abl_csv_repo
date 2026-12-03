@@ -1,0 +1,89 @@
+ON DECK | REUSABLE PRODUCTION WORKFLOW
+ABPF 14 is the primary creative reference. ABPF 15 supplies a shorter title ramp.
+
+1. PREPARE THE EPISODE
+
+Create a new local episode folder and copy the workflow scripts into its
+production directory. Keep media and review subdirectories next to the
+scripts. Use a separate Resolve project name for each episode. Scripts
+refuse to build over an existing timeline.
+
+Put the verified narration SRT one folder above production. Add the exact
+as-of date and the sources for every graphic to the episode's sourcing
+notes. Update episode.json with the episode name, original WAV runtime,
+matchups, caption-aligned ranges, badges, player cards and statistical
+labels. Use replay date, game ID, clubs and venue together. Select a
+verified still, card or team medallion when a venue or play clip is
+unavailable. A match on a reused native number alone is insufficient.
+
+In stage_visuals.ps1, point the asset paths to local originals and adjust
+the club and player lists for the new episode. The script stages copies
+of the reusable On Deck artwork, original SBV bumper and Diamond by
+Black Scorpion Music (123319), as well as the specified WAV and player
+sources. It outputs full-size transparent badge and portrait elements.
+Use official player portraits and club medallions. Keep the plate gold
+and dark, the featured badge or card centered, and any date or stat cue
+short. Confirm historic appearance fields before adding them.
+
+2. BUILD AND REVIEW IN RESOLVE
+
+Prerequisites here are Resolve Studio with local scripting enabled,
+Python with NumPy, Windows PowerShell and FFmpeg. Start Resolve on an
+authorized local session with an accessible project library. Use a new
+project name when generating another episode. Supply the FFmpeg path in
+PowerShell, then run the two scripts from the episode folder:
+
+  $env:SBV_FFMPEG = 'C:\path\to\ffmpeg.exe'
+  & .\production\stage_visuals.ps1
+  python .\production\build_episode.py --version 01
+
+Resolve creates and exports the editable project and renders the review
+in production\review. For an updated render of the saved project, use
+--render-only with a new --version. The current script uses the hardware
+H.264 NVIDIA encoder. If that encoder is unavailable, select the
+installed H.264 encoder in Deliver or change the codec in the script.
+
+Project layers remain separate for the black and handoff bed, SBV bumper,
+gold artwork, logos and source inserts, card art, and typography. The SRT
+is represented by named timeline markers. Keep the opening black and SBV
+reveal short enough to place the gold title before the first narration.
+Hold the featured visual across the spoken thought. In the last several
+seconds, return to clean gold, dip to SBV and then finish on clean black.
+The green league emblem and any Ballpark Feed title or game content belong
+downstream.
+
+Typography has two forms. The review uses one independently replaceable
+transparent typeset clip per cue. The plate under each type clip also has
+editable Fusion Text+ nodes with the same copy. To try live type in the
+desktop session, disable the corresponding raster Typeset labels clip,
+enable its underlying Fusion merge blends, and check a rendered test
+frame before relying on it. For repeatable output, edit the copy and
+timing in episode.json and rebuild in a new project. The graphics job
+manifest and paint_titles.ps1 can also be used to regenerate a specific
+type layer. The tested headless Resolve render left the native Text+
+alternates blank, so the verified type images drive this review.
+
+Narration and Diamond are on separate timeline tracks with the original
+WAV and MP3 preserved in media. The script prepares a level-trimmed
+narration file and an independently replaceable stereo music edit.
+music_edit.json records the source ranges. The music edit carries the
+repeats, fades and lift/duck envelope. For changed script lengths replace
+or recut the bed and inspect the repeat points, particularly the
+transition into the reserved ending phrase. Keep the voice intelligible
+on small speakers and in mono. Keep the Diamond file read-only.
+
+3. VERIFY AND HAND OFF
+
+Check every player ID, team asset, date, parallel standings race, final
+score and rounding of pitching innings against the evidence. Compare
+every scene transition with its narration marker. Check the audio mix
+against the WAV and Diamond stems. Review rendered first, middle and last
+frames of each scene. Check a full decode, audio, color, framerate, stereo
+format and true peak. Verify the final playable picture and sound reach
+clean black and silence before the downstream feed join. Keep the render
+local unless separately authorized.
+
+Keep the .drp and the entire staged media folder together. When importing
+elsewhere, relink the named media pool clips to production\media. The
+editorial sources, SRT, episode manifest and workflow let the next
+producer update the cut without starting the asset hunt again.

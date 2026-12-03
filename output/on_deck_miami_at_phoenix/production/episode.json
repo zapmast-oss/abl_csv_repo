@@ -1,0 +1,73 @@
+{
+  "project": "On Deck - Miami at Phoenix (1981-08-31)",
+  "timeline": "On Deck - Miami at Phoenix",
+  "date": "1981-08-31",
+  "length": 197.4625,
+  "wav": "On Deck Narration.wav",
+  "diamond": "Diamond original 123319.mp3",
+  "opening": 4.65,
+  "closing": 192.15,
+  "handoff": 196.65,
+  "badges": [
+    [23.87, 28.99, "MIA PHO badges.png"],
+    [28.99, 39.51, "MIA badge.png"],
+    [39.51, 45.4, "CHA MIA badges.png"],
+    [45.4, 51.61, "CHA badge.png"],
+    [51.61, 59.81, "MIA badge.png"],
+    [59.81, 70.97, "PHO badge.png"],
+    [70.97, 76.77, "SFS badge.png"],
+    [80.65, 87.35, "MIA badge.png"],
+    [87.35, 117.93, "PHO badge.png"],
+    [118.89, 122.03, "CHI CHA badges.png"],
+    [122.03, 131.69, "CHI badge.png"],
+    [131.69, 137.55, "CHA badge.png"],
+    [137.55, 144.2, "BOS HOU badges.png"],
+    [144.2, 148, "BOS badge.png"],
+    [148, 151.47, "HOU badge.png"],
+    [151.47, 158.87, "PHI LV badges.png"],
+    [158.87, 163.19, "MIA PHO badges.png"],
+    [163.19, 168.39, "MIA badge.png"],
+    [168.39, 179.89, "PHO badge.png"],
+    [181.19, 184.35, "MIA badge.png"]
+  ],
+  "cards": [
+    [36.30, 39.51, "Pat Watters", "MIAMI HURRICANES", "BOTTOM 9TH  /  TWO OUTS  /  1–2"],
+    [41.12, 44.33, "Dwayne Postell", "MIAMI HURRICANES", "WINNING RUN  /  AUG. 30"],
+    [82.03, 87.35, "Daniel Vega", "MIAMI HURRICANES", "13-FOR-37  /  AUG. 1–19"],
+    [87.35, 93.43, "Alex Monge", "PHOENIX FIREBIRDS", "3 HR  /  AUG. 1–19"],
+    [94.45, 107.95, "Tony Zacate", "PHOENIX FIREBIRDS", "AUG. 30 AT SAN DIEGO  /  7⅔ IP  /  1 R"]
+  ],
+  "details": [
+    [17, 22.83, "MONDAY  /  AUGUST 31, 1981", "DIVISION CHALLENGES COMPLETE"],
+    [23.87, 28.99, "MIAMI AT PHOENIX", "AUGUST 31, 1981"],
+    [29.7, 33.88, "MIAMI SWEEPS CHARLOTTE", "FOUR GAMES  /  AUGUST 27–30"],
+    [45.49, 50.79, "CHARLOTTE  +1½", "NBC EAST  /  THROUGH AUG. 30"],
+    [52.2, 58.89, "MIAMI  +½ OVER CHICAGO", "NBC WILD CARD  /  THROUGH AUG. 30"],
+    [60.1, 65.25, "PHOENIX  +1 OVER SAN FRANCISCO", "NBC WEST  /  THROUGH AUG. 30"],
+    [71.6, 76.77, "SAN FRANCISCO 18  /  TAMPA BAY 2", "AUGUST 19, 1981"],
+    [118.89, 122.03, "CHICAGO AT CHARLOTTE", "NEXT ON DECK  /  SEPTEMBER 1"],
+    [123.03, 129.45, "CHICAGO  1 GB DALLAS", "7–3 IN THE AUGUST CHALLENGE"],
+    [137.55, 144.2, "BOSTON AT HOUSTON", "POSSIBLE THURSDAY SHOWCASE"],
+    [151.47, 158.87, "PHILADELPHIA AT LAS VEGAS", "POSSIBLE THURSDAY SHOWCASE"],
+    [158.87, 163.19, "MIAMI AT PHOENIX", "AUGUST 31, 1981"],
+    [181.19, 184.35, "WATTERS' WALK-OFF SINGLE", "AUG. 30  /  BOTTOM 9TH  /  1–2"]
+  ],
+  "replay": {
+    "file": "Miami walk-off 1561.mp4",
+    "start": 37.5,
+    "end": 42.8,
+    "contact": 39.51,
+    "score": "CHARLOTTE 5  /  MIAMI 6",
+    "label": "AUG. 30, 1981  /  HURRICANES PARK",
+    "fallback": [
+      [38.0, 41.12, "WATTERS SINGLES TO LEFT", "PLAY-BY-PLAY RECAP  /  AUGUST 30"],
+      [41.12, 44.33, "MIAMI 6  /  CHARLOTTE 5", "PLAY-BY-PLAY RECAP  /  AUGUST 30"]
+    ]
+  },
+  "park": {
+    "file": "Phoenix Grounds 1444.mp4",
+    "start": 59.81,
+    "end": 65.25,
+    "name": "PHOENIX GROUNDS"
+  }
+}
