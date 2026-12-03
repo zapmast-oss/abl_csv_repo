@@ -1,0 +1,524 @@
+{
+  "accepted_collection_manifest": "6f68f5e74d8a9ec596c82bd15a5cfea37a0acfa692db8ae180916f6bf284f6cc",
+  "protected_manifest_entries": {
+    "collection_1980": 167,
+    "pilot_v1": 30,
+    "edition_v2": 39
+  },
+  "grand_series": [
+    [
+      1972,
+      "Atlanta Kings",
+      "Denver Rocketeers",
+      4,
+      3
+    ],
+    [
+      1973,
+      "Denver Rocketeers",
+      "Chicago Fire",
+      4,
+      3
+    ],
+    [
+      1974,
+      "Miami Hurricanes",
+      "Pittsburgh Express",
+      4,
+      3
+    ],
+    [
+      1975,
+      "Phoenix Firebirds",
+      "Pittsburgh Express",
+      4,
+      3
+    ],
+    [
+      1976,
+      "New York Aces",
+      "Atlanta Kings",
+      4,
+      1
+    ],
+    [
+      1977,
+      "Dallas Rustlers",
+      "Houston Mavericks",
+      4,
+      3
+    ],
+    [
+      1978,
+      "Miami Hurricanes",
+      "Houston Mavericks",
+      4,
+      3
+    ],
+    [
+      1979,
+      "Houston Mavericks",
+      "Phoenix Firebirds",
+      4,
+      1
+    ],
+    [
+      1980,
+      "Detroit Dukes",
+      "Houston Mavericks",
+      4,
+      3
+    ]
+  ],
+  "correction": "1976 game 9385. Felix Alvarez’s walk-off was in ABC Championship Series Game Two.",
+  "source_files": {
+    "collection_1980/manifest.json": "6f68f5e74d8a9ec596c82bd15a5cfea37a0acfa692db8ae180916f6bf284f6cc",
+    "pilot_v1/manifest.json": "f6fc4d36669b9e4ffc0574c48c90880e8c7b811337e2f8fbb3e7392766353fde",
+    "edition_v2/manifest.json": "20ef5c2615dd9bea4a377764123a86b4a4113a6d95040dd4c220a051684db061",
+    "ACCEPTANCE.md": "26896dfc3578365a18a55d1933ee4671027bd786bf5738e7f580940c157f22f3",
+    "collection_1980/evidence/validation.json": "ffe421acb106ee07c4f9ebd9cd78465f1eca9aa0418f914f8abf84ca71977901",
+    "collection_1980/catalog/players.csv": "152912c64d0bd341c6a3d816abd22b3da20714e3c9b8ce4f64ca2652a0b8ea8f",
+    "collection_1980/catalog/selections.csv": "5084aa3025b0708377ae91d617e79c5a30a8ec7b72778ad3b1b3b9252ac3a750",
+    "collection_1980/catalog/discoveries.csv": "ccda87b45c3659dae9e676f519721f2e4e0876befd7214fe8b2be8b0da793063",
+    "collection_1980/evidence/series.json": "c62937f5660075afb5f790137cbbee1b524c427765db9aca8dbdc8b540890318",
+    "collection_1980/catalog/1981_comparison.csv": "42a30ba24c77ee630f4d722a590f0064d52486ccfc29044a12d0176a0481b732",
+    "collection_1980/METHODOLOGY.md": "05cfa40cf11fb933ce51a9f1c58fcd369bb7a9a7710e547936a93fa1e50c436d",
+    "collection_1980/evidence/games/1972.json": "ac4f65ae0dd09bb3dada9f55e6107b0d2a678745fb5bf97afc96fc3189a31466",
+    "collection_1980/games/1972.md": "7deffaeb3df8b30e743d296f480587b900d1e232ea78ae78e8afa152b48c25e8",
+    "pilot_v1/articles/1972.md": "fb460cd3818136eb19b379d694f2f049317f72b145e412fbf16eed1399c67b99",
+    "collection_1980/seasons/1972.md": "4443f21377e409fffe13bdecaad4c4683e6064e457f686b66834b52f91c6a243",
+    "collection_1980/evidence/games/1973.json": "eb3f3706fd98ad6514ee03449c521e9244d870749b53dfebba2a683c7607b539",
+    "collection_1980/games/1973.md": "2f6637116606cf9d1b60e672e7598cc6eb214a8e7fbfc17a5d640d79b9d7f3eb",
+    "collection_1980/seasons/1973.md": "02002e43e5855a1c0e02c6ba371554c395ec0fcd457f8d95800ce8edf414151b",
+    "collection_1980/evidence/games/1974.json": "764cd9d10bdd1033df409911885eaf87587ecb8e4f2b814b9a444c372fc0ea73",
+    "collection_1980/games/1974.md": "f55b0e84427d4d8f2f6cfbf899f38e5fe5d3933db7e6c30486efa05cfae8af9d",
+    "collection_1980/seasons/1974.md": "fd713dcbc62f16dda43d58982e9e2e5221d8aafac353e33d40c13f180382e69b",
+    "collection_1980/evidence/games/1975.json": "e49f3922d0f94d37583f0de808ba08f7ce98d3791df0e414aa3c789d70592a00",
+    "collection_1980/games/1975.md": "dd46dd87e17b0117e870536ffc4b32acac2a6d253711c18c4ce3a6b21fd0b7f3",
+    "collection_1980/seasons/1975.md": "05e4a9302bc39ec56d9ce858bb9573f2a6af038b398d2c2e3b0e9edd3cb2a77b",
+    "collection_1980/evidence/games/1976.json": "f3a057dba5eaad1e4b615e46721a5b081f903f7841a7d0e7911853264c9ad41b",
+    "collection_1980/games/1976.md": "236519b049e287d74011d0c93fa967383f79bf205b5a5166cc9f0b6b1ed5b90f",
+    "collection_1980/seasons/1976.md": "fb4c45dbe1d17cd0f280380989bf8d6d8926e2ba7d83abf8d9d93fa8efec0be0",
+    "collection_1980/evidence/games/1977.json": "b9c1d011791243850f882eda680d2a5afabd6c73df3f563cd18cfad518b67154",
+    "collection_1980/games/1977.md": "645f97496ee21f567fb04cac7c3e9700cc03b7a68a81230942fbaeb1f0eaacd5",
+    "collection_1980/seasons/1977.md": "678c468120051303278ce18624e2a1355953cdcd9f4530cef902d8ee83362455",
+    "collection_1980/evidence/games/1978.json": "42becdbd3ccaae2dff5ed6ce68db16d5c9d9c207de40407c95f9b118055c054d",
+    "collection_1980/games/1978.md": "65ce8391d188b270bb43f5c7130e2659d8d07819edff8433aaa154b94b7cce5a",
+    "collection_1980/seasons/1978.md": "3dc35074b45a48b9d87518e48cff460fe61030db46841ac55a0c72d01c0670c6",
+    "collection_1980/evidence/games/1979.json": "5c7dca169a150ffbad4cb68de346cbebe1c8eddfeadedd447a26673c24c4b93f",
+    "collection_1980/games/1979.md": "141f78c3b6e9fdf03a3dda01b6ad2847459762e498fe363a5db901583e37d207",
+    "collection_1980/seasons/1979.md": "7f50815da555e5f65a0d46a4ea46e21a4d8cdb186948612231dd14e72a8e8422",
+    "collection_1980/evidence/games/1980.json": "182fa514c9a485d83f7659e31e142852a44a4a0fb51342d097b47885cf70a529",
+    "collection_1980/games/1980.md": "e7cf6c9331bb1e327c7872aefd485a83b570618e0295f312c1d6158a30ebfaf0",
+    "collection_1980/seasons/1980.md": "8e8059e6ac99cf01974019ab9b04f953ed8b86cb2a09d6a86c27b9a2163684b7",
+    "collection_1980/franchises/mia.md": "18d0eb763b31df3f79ee3671af1daaebf4dabf67c93c49439703d65db5f1ca4d",
+    "collection_1980/rushmore/mia.md": "b0505a96876b7ce3a57a5421c4b017a51dc681162704e3057d03ff52c7b03754",
+    "collection_1980/cards/mia.md": "6bcd5a1b68c3fe78504e2d4cbd1e8ab3e343aa6819a6c1d6ca80248b0c32116b",
+    "collection_1980/franchises/atl.md": "f75a713b22afe3377583053b9e6ea532e7dcfcec041982c6d84de7758f41ca08",
+    "collection_1980/rushmore/atl.md": "29adfd0ffeb151b213fef5487c3ceee9a0e76869faa04b5b3c10a85773187b08",
+    "collection_1980/cards/atl.md": "b28b9a0efae08519c3c8592ca58259c88059b1a7aadaaa769d0ad6718c32ab67",
+    "collection_1980/franchises/cha.md": "2b3208b2c4f9273b4247c13f2df9fe8c2556917d7c2c0eb22b50eccb814361c0",
+    "collection_1980/rushmore/cha.md": "596d4b2454c9d44bf6fec37afae7e145f0dcdf9ade7d94f293a4b8cf2653061a",
+    "collection_1980/cards/cha.md": "4db2f48a869624eafd7df929ec86f72447b000116bccd8d8c3e8b702361015c4",
+    "collection_1980/franchises/tb.md": "bcec3db6d39c7db2ed302a96fa110b9919cb73f91c8f491704de96b538dae1de",
+    "collection_1980/rushmore/tb.md": "2068fb2395139201e2972f5f383f2c6799f4d04243ba58c59ec66ae5fcb02aea",
+    "collection_1980/cards/tb.md": "f267fd8212021468d1ded11abfcd507a06330bfa7e5bfc74790161ad8b877141",
+    "collection_1980/franchises/dal.md": "a2ffc7b681ad11916a8918e72d20115de7c568c2227f46715b7526db5493fecb",
+    "collection_1980/rushmore/dal.md": "ac58bc8aa9f26d90900484b585cfcf9964e5c774aa47ec7ba4f3557f6d6a9448",
+    "collection_1980/cards/dal.md": "f809442f3385696a701042b1e06e4b0017b8c27d15c861cfeb7121b6c1b57335",
+    "collection_1980/franchises/det.md": "7c99be7e328a488f0f9458fdbaed0e75787cd30e673d5b30165af708785a6a7c",
+    "collection_1980/rushmore/det.md": "942ba344b75dd6883fb583be8e8d482e6391551f1608a392648df81540b56d6b",
+    "collection_1980/cards/det.md": "3ebf1c0a766315dbf4841ee0b5215c6634f6985ca59fda0f335a9cc25a05af56",
+    "collection_1980/franchises/min.md": "5b80dc228a3d81b91e0e52e30177c918626f24a9be3aa7862bcb786d7b81a6d8",
+    "collection_1980/rushmore/min.md": "d54b4cc58758dc6c4136a2fc2b9285e2cb0888765a87c1ece9a75d5cdf9a7755",
+    "collection_1980/cards/min.md": "a0eab10cd18f795bd34cf249af2b11488eee2eec4d8ad2ac3a9ed1e83e34f4fc",
+    "collection_1980/franchises/chi.md": "54d205a9e7a8946a65b65469c6953bed90c2aa00e3372e11badf0ceefb8a8def",
+    "collection_1980/rushmore/chi.md": "837a022d3d519deea43194d2d87b75bc222f2832da1883fafc33b2a87213ba8c",
+    "collection_1980/cards/chi.md": "792b60404e91984dfa6f1baa1ea64a3ac04b80647e5e3977df1a96bee2953605",
+    "collection_1980/franchises/pho.md": "080fb8119dad97172143be33b72e824bbda8acde55453f1bd3e31fe63c49d0ab",
+    "collection_1980/rushmore/pho.md": "54e9a03cb07e0c7d1f829c0384c41695548cb0f5b44c2bfe79ac0e24e0e7d446",
+    "collection_1980/cards/pho.md": "75cc0966cce0d33854a8530effe56664ad0b881d5771a03a4c1a6f4108ed854a",
+    "collection_1980/franchises/sd.md": "1678bcac41263b8b27ed083ccf4eca2294421a164643920cc7335e3ac7038db8",
+    "collection_1980/rushmore/sd.md": "5bca01c663c43b0b99e45bc86904ce6ed92d9097800f35439642160e07044a5b",
+    "collection_1980/cards/sd.md": "ac902ab458e4bb8f908f5a801be8470e822de2f19f95e0b31d7d81f79be4ada2",
+    "collection_1980/franchises/la.md": "0587c41b1db835149f6f71b5825643c9b85662a253dfb322b02edbc7fa4da009",
+    "collection_1980/rushmore/la.md": "0343eaf54c63c35c28f5f7641e7e79240d5de4a44a24268b48cd360ad76699ef",
+    "collection_1980/cards/la.md": "b1321107cd61cdc1db5cdbe354fa3bde12534a0dbda00cbc8c9074e1c30f0964",
+    "collection_1980/franchises/sf.md": "0e663a358ce8e4e525d68c1b64e3c3f423c7a5e1c91ce47f4ccf5489b535a174",
+    "collection_1980/rushmore/sf.md": "609d4ecbb431402d10c7adbb6a532f93ebbdf8b8d81c1e691e5e25ab60197441",
+    "collection_1980/cards/sf.md": "1e65717f924acf3f069006fbe4d9a301e5c65e3232e9b78287e11b3d2dbc2a45",
+    "collection_1980/franchises/ny.md": "26a15fd253c6c67dfbf7918be42df809887095635488844ccd0bc4763537e183",
+    "collection_1980/rushmore/ny.md": "9d4bfca5f1a4d4bd5b1a6c695ca8d4adbe707e9814c0eb2aa2eea3b870b8f249",
+    "collection_1980/cards/ny.md": "db9d144eb3999d917100176a6e6a843fef821df3d6a0193e5f5d5da4f4bc1bdd",
+    "collection_1980/franchises/bos.md": "30939bd7dcf63f08646a478c0b970af2ad0c55f30e5ba038f34db7a705449f0c",
+    "collection_1980/rushmore/bos.md": "90f95c8adbe64d9e899a28d6c53a793c313866ad02a91e9ab6ce0133074293e3",
+    "collection_1980/cards/bos.md": "49ad7346a5fc666316869ce6dfdf83101d80de4744bed4d09dd04aec6879cc66",
+    "collection_1980/franchises/pit.md": "15f5b5bad77d5d46241203fff9d6a3a91333f34919a1005c79b446711fbe76c0",
+    "collection_1980/rushmore/pit.md": "9705573d83f8585cc5fb1dfa5ca6f0f716965d51f42a87b3c1986b9f35ab9da7",
+    "collection_1980/cards/pit.md": "5e7f4691184516bbd30067a4f7325300bf8999766c83334b15d43eff5bde1e33",
+    "collection_1980/franchises/phi.md": "78d5cb021543675c2412006190451351afc770c118bc8842a26c08eb62c174a9",
+    "collection_1980/rushmore/phi.md": "cbdd36a74bd75a13d05cc6c91d17824a9ab44c0aab4bd3d760199318225492f8",
+    "collection_1980/cards/phi.md": "63d30f210812fd311062a537c194a895a13263ee6343b0b34c3efa8529bb09c0",
+    "collection_1980/franchises/cin.md": "18afa0ae58844be242b11e9a3d3a4e9f5bc5bfb96eb6b13f056e7aa16ddfb6c1",
+    "collection_1980/rushmore/cin.md": "613045c5f462b14d70fc74e4d3f7e32b179b248bf29eb33aa854a45dbe9d2e91",
+    "collection_1980/cards/cin.md": "44e87679f4eb6ad8ce45777d688c2dfa73c88c369cbbcaccddf067b09249bc6b",
+    "collection_1980/franchises/nas.md": "da6a1d9ae6af3f6cb29b8375e50b9c638919f46a00a12bf2e52bbe3be834ce8f",
+    "collection_1980/rushmore/nas.md": "22d8eea85741e42f8478c729aceac46a3829355289b06983fa5dac6bb71c4786",
+    "collection_1980/cards/nas.md": "0349c97d45385b5cb023f6c5213d2b26d4b341fac5ebeb05e64939eb1de8ac7d",
+    "collection_1980/franchises/stl.md": "0bcc62d1c838844891207c0283902b47afd4d3e25a3570a450f225384e684265",
+    "collection_1980/rushmore/stl.md": "2ba21941318f725eb9ca146fb14c2f64ca311babe3e77c836912d015d3a55b6a",
+    "collection_1980/cards/stl.md": "0c5a9666f3259520b31e8a51b84761ca7ba50bfea7c3d1c5c48435bb2f9c6811",
+    "collection_1980/franchises/hou.md": "4f6831bd36b00469d13a4e2103cb989c72f8f87817dc67f38b84790397c0d2d4",
+    "collection_1980/rushmore/hou.md": "97ca15b5700ae6363ec44b79db48367bbd9949970e56146e85475d151617e9c6",
+    "collection_1980/cards/hou.md": "13e13a0de12fe1eafc4cc5ddaeb80deb5d39a1ed41924935a28f60f6e1b2bd05",
+    "collection_1980/franchises/den.md": "a39faebbea2fb9857dba32afca0d31b0ea2980f8d09f251d4eba554a1b6a2202",
+    "collection_1980/rushmore/den.md": "27a9b67c0d6d08ffaa7a5d80140b43f27d6ab8f66af71093ef782539f0e8a172",
+    "collection_1980/cards/den.md": "cfe7f3a8e93baeb126afdedac61e47da5116931f08597ad0db8b0d8e5d86f8d9",
+    "collection_1980/franchises/lv.md": "bff85fb430556c40654717a67caca6fbb7ff3a6dd1544096001513fb8a06a5fb",
+    "collection_1980/rushmore/lv.md": "c023b50108d64aabf2ea422716a67b431b51f3c59840961c7316fd86ee376a3b",
+    "collection_1980/cards/lv.md": "257831c275af11545005641db91c94a7e794a68aeeca203b7251235a00a43f61",
+    "collection_1980/franchises/por.md": "4b57b89606eb1da2af59e0a185ee057272c12ce468d6c4e9ff1a1ad603bfcfab",
+    "collection_1980/rushmore/por.md": "635aa8bfbaa2e4952a19abd5521e57547b603e4dfe2be50decf58ae8041dc063",
+    "collection_1980/cards/por.md": "716ffd84587d2fa6f920657bfb22c8b15ceb6c47e3553f9f7cf64da36cd0353f",
+    "collection_1980/franchises/sea.md": "949bbd1f069dcb4abb4f2316677f6f7fb1d06cb1de2025d5a54121471364c646",
+    "collection_1980/rushmore/sea.md": "74a3d636f65137ca720f881376ea2af83343dd6bdb187c15a59334288d1b73b4",
+    "collection_1980/cards/sea.md": "5da3b191a1968bcb1630854440ebe851dbc3bd06c6a9e8e807b8b3b0ebb729d5",
+    "collection_1980/INTRODUCTION.md": "08b867f057d7d4b16ed385ff4c55ac726d98f40e1d4536624d46afc2dd85ab94",
+    "collection_1980/features/arena.md": "11f5635928cf4dac333668d6f9d73818b6fe7e90f727cc4978331efcd6f6da4d",
+    "collection_1980/features/neuman.md": "bf49bb6bc33b5c7d11796f683920bf2d53cd0250ec3b528f6e6087b63aee93ca",
+    "collection_1980/features/reis.md": "e9bb2e402218e8ac8dd99d67d53478ea37a73173fd8f049db67ce2703b953e81",
+    "collection_1980/features/rick.md": "5aab0856f2a236e3a6afa7ed01c65cd4598cc60eb7c0724ba6e86b6aebe8bab6",
+    "collection_1980/features/sass.md": "5b5da5c8d8e22f2eed332e153194a879f732bf17ed977666fc1867ca1646eb70",
+    "collection_1980/features/two-clinchers.md": "4f72093f06b8b48c74febb6ba69d6fabfccc38dc11f5723b3f19a444e30ad9f9",
+    "collection_1980/features/two-hundred.md": "7c2b73c144685d96cfb7bb2ae4f4ec5818a29743f58fec471cf6c93817c6e3d0",
+    "collection_1980/features/two-no-hitters.md": "ef74942307a1e487285ac861f9b532634749b4633e92c4d54e5efdb4ed5880ba",
+    "pilot_v1/articles/discoveries.md": "ac87b7c3eea80b66b83a4134bf188bf0aa2545860dc707836c1c97d4df135409",
+    "pilot_v1/articles/marroquin.md": "6e20eee6466e83d1c67804ef0d5d13133b2ffbc0a8f38bfcd0d6e095332f9719",
+    "pilot_v1/articles/games.md": "be4d185ebfc209694e7de633493f1fcd3be10f79143f3d8292c7f96325114e34",
+    "edition_v2/articles/philadelphia.md": "bdc508faff14b7ad4c4b1c05a1ea44a1c3495ef7404f53f43caf56a5608e6c9d",
+    "edition_v2/articles/houston.md": "e8498c149195768dd833fb40f7c691c820b5da1354e66473d9205223927157e5",
+    "edition_v2/articles/chicago.md": "41de90399c74abaf38396c99d4d412c580dc906b0754cd32e2c310bb06f76521",
+    "collection_1980/evidence/trades.json": "15497a2f258ec4d8207a21c2d804cc5d05ee8a2a2ef7415bb784995a8ac80609"
+  },
+  "upload_files": {
+    "00-abl-historical-scope-and-method.md": {
+      "title": "ABL historical scope, sources and Mount Rushmore method",
+      "bytes": 5280,
+      "sha256": "64b4588a0ce36ee02d0ff624d6a676a9c838555627debef5381a350e7b3ae3c3",
+      "counts": {}
+    },
+    "10-season-1972.md": {
+      "title": "1972 ABL season, standings, postseason and notable games",
+      "bytes": 27392,
+      "sha256": "7e4fc2fd41c2886a86fd3414af8af7b3d618d7b7412f3e0dcac28cbeef75cca8",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 33
+      }
+    },
+    "10-season-1973.md": {
+      "title": "1973 ABL season, standings, postseason and notable games",
+      "bytes": 24795,
+      "sha256": "c2287bbd983d3c32e5dd602c3a729bf6651259b8b2bcbe41fc229b33272cdc44",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 35
+      }
+    },
+    "10-season-1974.md": {
+      "title": "1974 ABL season, standings, postseason and notable games",
+      "bytes": 27253,
+      "sha256": "8cd6ddaff9de2639837f254a866d3ce307fcc1f0fa2f39adc6fa48c4f56c123c",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 39
+      }
+    },
+    "10-season-1975.md": {
+      "title": "1975 ABL season, standings, postseason and notable games",
+      "bytes": 25548,
+      "sha256": "4a1ded7d9ce474264a4a7bb49b9b97dcd36866af2ddbe917d674773628ba4209",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 36
+      }
+    },
+    "10-season-1976.md": {
+      "title": "1976 ABL season, standings, postseason and notable games",
+      "bytes": 24883,
+      "sha256": "132081e848bc13035e42965059f160c609e36565b654fa3263c28a74f401bee2",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 35
+      }
+    },
+    "10-season-1977.md": {
+      "title": "1977 ABL season, standings, postseason and notable games",
+      "bytes": 24369,
+      "sha256": "791448a92af74a84ae5a908bc2021b64ff34c9b87ca09393044948fb735b7198",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 34
+      }
+    },
+    "10-season-1978.md": {
+      "title": "1978 ABL season, standings, postseason and notable games",
+      "bytes": 25366,
+      "sha256": "19e7f05383175dffaee6887b5a81b0b26d1a5d074022a83f5eef7420e183b793",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 36
+      }
+    },
+    "10-season-1979.md": {
+      "title": "1979 ABL season, standings, postseason and notable games",
+      "bytes": 24234,
+      "sha256": "10618045d0ceaf8b91ff3cc4c6ad4dc71a8db8eec8013dfff873ee59d228bc5e",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 34
+      }
+    },
+    "10-season-1980.md": {
+      "title": "1980 ABL season, standings, postseason and notable games",
+      "bytes": 24920,
+      "sha256": "6476865aeb624d2215f657d66bc60378e96215eabdb39fa52acd0646b495e735",
+      "counts": {
+        "seasons": 1,
+        "series": 7,
+        "games": 35
+      }
+    },
+    "20-nbc-east-franchise-histories-and-mount-rushmore.md": {
+      "title": "NBC EAST franchise histories and Mount Rushmore through 1980",
+      "bytes": 35585,
+      "sha256": "bfe4c75e34a89a284a5ed4ecb2749800755a11861753841c8b2b778608f29834",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "20-nbc-central-franchise-histories-and-mount-rushmore.md": {
+      "title": "NBC CENTRAL franchise histories and Mount Rushmore through 1980",
+      "bytes": 34893,
+      "sha256": "809f9562dcbe58af1c5adcba34886eba2199e92639fbec1cdc42d39385d8aab8",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "20-nbc-west-franchise-histories-and-mount-rushmore.md": {
+      "title": "NBC WEST franchise histories and Mount Rushmore through 1980",
+      "bytes": 35276,
+      "sha256": "503000a505d0e7ef45c99c33a81381c5349c99390b3f8cb2b47bdaeed80bbae3",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "20-abc-east-franchise-histories-and-mount-rushmore.md": {
+      "title": "ABC EAST franchise histories and Mount Rushmore through 1980",
+      "bytes": 34638,
+      "sha256": "a6f63ea611697c8d18d0541a60c331f4c53fbdcf3d7aace57bc311bc2e0c55de",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "20-abc-central-franchise-histories-and-mount-rushmore.md": {
+      "title": "ABC CENTRAL franchise histories and Mount Rushmore through 1980",
+      "bytes": 36096,
+      "sha256": "b2fa5da77e1bfa3bce0285ce154bb4638c0aff35e3e4151e5650234680b35d7b",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "20-abc-west-franchise-histories-and-mount-rushmore.md": {
+      "title": "ABC WEST franchise histories and Mount Rushmore through 1980",
+      "bytes": 34957,
+      "sha256": "f8610221b02d474f99e3f1b495ac72f8096396db60f6951556c7823d25580f06",
+      "counts": {
+        "franchises": 4,
+        "club_seasons": 36,
+        "selections": 16
+      }
+    },
+    "30-players-stories-and-landmark-games.md": {
+      "title": "ABL player profiles, landmark games and historical discoveries",
+      "bytes": 31190,
+      "sha256": "535b1d150477f368f300cee71d64042ae34bbd00d4f67e8dff26f4c409d1653d",
+      "counts": {
+        "stories": 15
+      }
+    },
+    "40-player-directory-01.md": {
+      "title": "ABL historical player directory · A.J. Faust through Chris Frison",
+      "bytes": 86449,
+      "sha256": "430388b6366f993461334fd1a71a98df94e5e0fedf92ce4d4ff11fc7bd1cd00d",
+      "counts": {
+        "players": 400
+      }
+    },
+    "40-player-directory-02.md": {
+      "title": "ABL historical player directory · Chris Fritz through Gary Schuckman",
+      "bytes": 85594,
+      "sha256": "a64ffe41dd539db6ca0c1a84cbf4f3a9851daab6b578883e75efc862f116d23c",
+      "counts": {
+        "players": 400
+      }
+    },
+    "40-player-directory-03.md": {
+      "title": "ABL historical player directory · Gary Thomas through Jose Pina",
+      "bytes": 87100,
+      "sha256": "938baaa7e81d987662f256b537669a60b2ddb2b71621227c07d4cf30b5b0594d",
+      "counts": {
+        "players": 400
+      }
+    },
+    "40-player-directory-04.md": {
+      "title": "ABL historical player directory · Jose Polanco through Miguel Vega",
+      "bytes": 84403,
+      "sha256": "156f948d176ad929425e277af575a23b7f1d4b7eda62650561fc29fd39e2f0ba",
+      "counts": {
+        "players": 400
+      }
+    },
+    "40-player-directory-05.md": {
+      "title": "ABL historical player directory · Miguel Velasquez through Steve Albrecht",
+      "bytes": 86975,
+      "sha256": "1ddc05d515180019128563fbd9f620c72acc9f33adfe987cfddacbb3dee92876",
+      "counts": {
+        "players": 400
+      }
+    },
+    "40-player-directory-06.md": {
+      "title": "ABL historical player directory · Steve Averill through Zakary Ulery",
+      "bytes": 50116,
+      "sha256": "3fe299d71284682425e52f36eb04510dd545fdbe230b95f6d901a0e9dc62fb11",
+      "counts": {
+        "players": 231
+      }
+    },
+    "50-discoveries-games-1972-1974.md": {
+      "title": "ABL discovery catalog · games 1972 1974",
+      "bytes": 128231,
+      "sha256": "64c74a2a3c4f6b532979140ecc4aaeb40d1cd47da06af6f22c08a56235282c7d",
+      "counts": {
+        "discoveries": 248
+      }
+    },
+    "50-discoveries-games-1975-1977.md": {
+      "title": "ABL discovery catalog · games 1975 1977",
+      "bytes": 138048,
+      "sha256": "c028b9e78080ec806d8e7763df78e37355cf39a56e64178f5bfa6ddb13883130",
+      "counts": {
+        "discoveries": 265
+      }
+    },
+    "50-discoveries-games-1978-1980.md": {
+      "title": "ABL discovery catalog · games 1978 1980",
+      "bytes": 143045,
+      "sha256": "7c03d61022e3893e8de953d565e28323e0ce33a6e8e527d8d5a71486bb0eb4cc",
+      "counts": {
+        "discoveries": 275
+      }
+    },
+    "50-discoveries-milestones-franchises-and-features.md": {
+      "title": "ABL discovery catalog · milestones franchises and features",
+      "bytes": 56105,
+      "sha256": "c93fc656c235f2e47599cf4925d413c6fe27c10eb190d7dfe3ef1871d03acbc4",
+      "counts": {
+        "discoveries": 121
+      }
+    },
+    "50-discoveries-player-awards-and-specialists.md": {
+      "title": "ABL discovery catalog · player awards and specialists",
+      "bytes": 147360,
+      "sha256": "5a50afba6f98841668533cc365b023ea2df38f161c93177876f0118e24383479",
+      "counts": {
+        "discoveries": 251
+      }
+    },
+    "50-discoveries-player-careers-and-opportunities.md": {
+      "title": "ABL discovery catalog · player careers and opportunities",
+      "bytes": 163830,
+      "sha256": "5879609efb91a86a0886b3069c6866187db7e5a7c4d59909b6889184a7cc0c8d",
+      "counts": {
+        "discoveries": 288
+      }
+    },
+    "50-discoveries-trades-1972-1974.md": {
+      "title": "ABL discovery catalog · trades 1972 1974",
+      "bytes": 96222,
+      "sha256": "48d4c3c82f846a0942e6c9acd7b76caf22d52bec7e6d0524f3cde3f33ac7e72e",
+      "counts": {
+        "discoveries": 187
+      }
+    },
+    "50-discoveries-trades-1975-1977.md": {
+      "title": "ABL discovery catalog · trades 1975 1977",
+      "bytes": 97210,
+      "sha256": "9624b943e737e6cadfc5c7f05ca8a9e4f9f9703a84a4bc07c82f76642ee74d58",
+      "counts": {
+        "discoveries": 189
+      }
+    },
+    "50-discoveries-trades-1978-1980.md": {
+      "title": "ABL discovery catalog · trades 1978 1980",
+      "bytes": 106248,
+      "sha256": "57669c30d12fa2810ddc6eba005d759b3a8c1cfc43082bbc6ad0eb6966955fed",
+      "counts": {
+        "discoveries": 205
+      }
+    },
+    "90-1981-08-30-franchise-snapshot.md": {
+      "title": "ABL historical snapshot through August 30, 1981 · Franchise briefing cards",
+      "bytes": 38414,
+      "sha256": "462a0a7356c0c625e2c4ec93b7317bab878767c43390da3697cc6aa2462b97aa",
+      "counts": {
+        "franchise_cards": 24
+      }
+    },
+    "91-1981-08-30-player-snapshot.md": {
+      "title": "ABL historical snapshot through August 30, 1981 · Foundational players",
+      "bytes": 234507,
+      "sha256": "10618bcb9400e92ddbb3f3f5bd1a5d5d663fb655fd4c21be87f912f437bfa36d",
+      "counts": {
+        "player_snapshot_rows": 2231
+      }
+    }
+  },
+  "read_back": {
+    "status": "passed",
+    "season_documents": 9,
+    "franchises": 24,
+    "selections": 96,
+    "series": 63,
+    "notable_games": 317,
+    "foundational_player_entries": 2231,
+    "dated_player_entries": 2231,
+    "discoveries": 2029,
+    "dated_franchise_cards": 24,
+    "spot_checks": [
+      "Atlanta editorial choice",
+      "Williamson and Szell",
+      "Schuckman 202 hits",
+      "Marroquin recall and open eligibility",
+      "1976 Alvarez conference series correction"
+    ]
+  }
+}
