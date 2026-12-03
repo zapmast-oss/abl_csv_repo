@@ -1,0 +1,93 @@
+ON DECK — MIAMI AT PHOENIX
+Sim Baseball Vision · Preproduction review
+Narration setting: Monday, August 31, 1981
+Standings cutoff: completed games through August 30, 1981
+
+AUDIO AND RESOLVE
+
+Source: C:\Users\earld\Scripts\SBV Production\ABL-John_On_Deck_Mia_at_Pho.wav
+Duration: 00:03:17.4625 (197.4625 seconds, 9,478,200 audio frames)
+Format: uncompressed 24-bit signed PCM WAV, 48,000 Hz, two channels
+Signal: channels are effectively dual mono. Correlation is 0.999999999998.
+Loudness: −11.2 LUFS integrated, 3.3 LU loudness range, −0.1 dBTP.
+Sample peak: −0.115 dBFS in each channel. Zero full-scale samples.
+The source is loud and has about 0.1 dB of peak headroom. Allow room for music and effects at mix time.
+Below −50 dBFS for approximately the first 6.41 seconds and the last 7.54 seconds.
+SHA-256: 7ab594a825afbd5085f1454f54ec3832e80e5efdb5b44c2d6c9ee6963011a446
+
+DaVinci Resolve Studio 21.2.1.7 responded through the local scripting API.
+The current project was Untitled Project and reported zero timelines.
+The WAV was inspected directly and transcribed offline. The accompanying SRT uses source-relative speech timestamps. Timing is approximate and can be refined at edit time. Proper names were checked against the ABL player export. The file hash matched before and after inspection. Media import, timeline creation and rendering were outside this pass.
+
+SPOKEN PEOPLE, TEAMS AND PLACES
+
+Players
+  00:34–00:39   Pat Watters (ABL ID 1972), Miami batter in the August 30 walk-off.
+  00:39–00:44   Dwayne Postell (9405), Miami runner who scored.
+  01:23–01:27   Daniel Vega (8655), Miami batting sample.
+  01:27–01:33   Alex Monge (5242), Phoenix home-run sample.
+  01:34–01:43   Tony Zacate (1440), Phoenix pitcher. The line describes a completed outing. The narration explicitly leaves tonight’s starter unannounced.
+
+Teams
+  Miami Hurricanes, Phoenix Firebirds, Charlotte Colonels, Detroit Dukes, Chicago Fire, San Francisco Warriors, Dallas Rustlers, Boston Patriots, Houston Mavericks, Philadelphia Fury, Las Vegas Gamblers, St. Louis Stallions, Denver Rocketeers and Seattle Comets.
+
+Ballparks
+  No ballpark name is spoken. Phoenix Grounds is the verified venue for the featured matchup, based on Phoenix’s home designation in game 1575 and its park ID 2 in teams.csv and parks.csv. Miami’s August 30 walk-off and Phoenix’s August 30 win at San Diego are separate games. Label any reconstruction by date and location.
+
+STATISTICS AND ON-SCREEN COPY CHECK
+
+  00:15–00:23   Four division leaders are 1½ games clear or less: Charlotte (1½), Dallas (1), Phoenix (1) and Las Vegas (1).
+  00:29–00:44   Miami swept four from Charlotte. In the August 30 finale, native game 1561, the score was 5–5 in the bottom of the ninth, two outs, count 1–2. Watters singled to left, Postell scored from third, Miami won 6–5. Postell and Jim White were on third and second, respectively, at the final at-bat. The game log verifies the sequence.
+  00:45–00:59   Charlotte led Miami by 1½ in the NBC East. Miami went 7–3 in the August 20–30 challenge, overtook Detroit for the NBC wild card and led Chicago by ½ game. Date the race graphic through August 30.
+  01:00–01:20   Phoenix led San Francisco by one in the NBC West. Both entered the challenge at 64–57. Phoenix took three of four at San Francisco. The 18-run game was San Francisco 18, Tampa Bay 2 on August 19 (game 1446). It preceded the August 20–30 challenge and was against Tampa Bay.
+  01:20–01:33   Vega 13-for-37 and Monge three homers both refer to August 1–19. Label both graphics “August 1–19, 1981.” They are not full-month totals or August 20–30 challenge totals. Monge homered August 19 in Phoenix’s 3–0 win over Dallas (game 1444).
+  01:34–01:48   Zacate allowed one run, earned, in 7⅔ innings at San Diego in a 4–1 win on August 30 (game 1565). Label the past outing by date and opponent. No “probable starter” tag.
+  01:59–02:17   Chicago at Charlotte is the next featured matchup. Chicago went 7–3 and trailed Dallas by one in the NBC Central. Its other route was the NBC wild card if Miami slipped. Charlotte was coming off the four-game sweep by Miami.
+  02:18–02:38   Thursday Showcase candidates are Boston at Houston and Philadelphia at Las Vegas. Boston led the ABC East by three and Houston led the ABC Central by eight. St. Louis won five against Houston in the challenge window, including the completion of a previously unfinished game. Las Vegas was one game ahead of both Denver and Seattle in the ABC West. Treat the broadcast selection as pending.
+  02:39–03:10   August 31 Miami at Phoenix was listed at 7:05 (native game 1575, schedule value 1905). The export supplies no time-zone label. Miami’s two routes are NBC East or NBC wild card. Phoenix’s NBC West margin is one over San Francisco. The closing two-strike reference reprises Watters’s 1–2 single in game 1561.
+
+PRELIMINARY VISUAL CUES
+Times are approximate offsets from the start of the original WAV.
+
+00:00–00:06   Title slate. ON DECK — MIAMI AT PHOENIX, SBV branding, date and two club logos. The quiet lead-in can carry a static or gently animated opening.
+00:06–00:23   Date and calendar graphic. August Division Challenges complete, September call-ups next. Reveal the four tight division leads in the order that best fits the cut.
+00:24–00:34   Matchup stinger, then Miami–Charlotte recap. Use a four-game sweep strip before cutting to the walk-off.
+00:34–00:45   Use the real game capture if available. Otherwise show a labeled play-by-play reconstruction with the 5–5 score, bottom ninth, two outs, 1–2, runners on second and third. Animate the single to left, Postell crossing and the 6–5 final. Hold the result through the pause.
+00:45–00:59   Slide from the NBC East standings to the NBC wild-card board. Keep the 1½-game division deficit and Miami’s ½-game wild-card edge visually separate.
+01:00–01:20   Cut on “Phoenix” to Phoenix Grounds or the Phoenix logo. Show the Phoenix–San Francisco tie before the challenge and then Phoenix +1. If the 18-run final appears, label it SF 18–TB 2, August 19.
+01:20–01:34   Swap player cards on the spoken names. Vega 13-for-37, Monge 3 HR. A common date ribbon identifies August 1–19. A second line can identify Monge’s Dallas game.
+01:34–01:48   Zacate portrait or neutral pitcher silhouette, then August 30 stat card. “At San Diego · 7⅔ IP · 1 R allowed.” Remove the graphic before looking ahead to tonight.
+01:49–01:58   Brief B-roll of a tight count or a bullpen warming. Use generic footage or labeled illustration for an editorial point about long at-bats.
+01:59–02:17   “Next On Deck” card. Chicago at Charlotte. Bring in the Fire’s 7–3 challenge line and 1 GB from Dallas. Return to Charlotte’s logo as the sweep is mentioned.
+02:18–02:38   Two-card Thursday Showcase teaser. Boston at Houston and Philadelphia at Las Vegas. Mark both as possibilities. Build the two division margins, then reveal Denver and Seattle together at 1 GB.
+02:39–02:53   Return to the main matchup and “Listed 7:05.” Split the frame between Miami’s two routes and Phoenix’s one-game division lead.
+02:54–03:10   Runners-on and bullpen imagery, then a brief callback to the verified 1–2 walk-off. End on the matchup card as “two races at once” lands.
+03:10–03:17.463   Quiet tail. Hold the end slate or reserve the space for the final transition and music fade once an edit length is approved.
+
+PRODUCTION MATERIALS
+
+Located
+  Team logos for all spoken clubs and the Action Baseball League emblem in:
+  C:\Users\earld\Scripts\Sim Baseball Vision\ABL Logos
+  Main matchup logos: Miami_Hurricanes_gold.png and Phoenix_Firebirds.png.
+  Existing On Deck title art and a prior Phoenix Alex Monge card in:
+  C:\Users\earld\Scripts\Sim Baseball Vision\Baseball Matters\1981-08-01 Trade Deadline
+  The Monge file is 01 Player Cards\PHO Alex Monge 26 LF PHO.png. Check date-specific age, role and design before reuse.
+  The prior title art is On Deck_ Vintage Baseball Pregame Title Card.png. Check it for baked-in text and opponent-specific design.
+
+Still needed or awaiting approval
+  Phoenix Grounds shot, licensed or approved ABL-style establishing image, or approval to use a logo-based backdrop.
+  Appropriate portraits for Watters, Postell, Vega and Zacate. Confirm the existing Monge card for this edition.
+  Game 1561 footage or approved reconstruction treatment. The local log verifies the play, but matching footage was not located in the folders checked.
+  Final reusable standings, scoreboard, matchup and stat-card artwork. Approve the two date windows and the provisional Showcase framing before production.
+  Music or stinger choices and usage rights, graphics branding assets if the older references are unsuitable, and delivery specs such as aspect ratio, frame rate and target audio loudness. Confirm whether to retain the full lead-in and tail.
+
+REPOSITORY EVIDENCE
+
+csv/ootp_csv/players.csv · official player spellings and IDs
+csv/ootp_csv/teams.csv and parks.csv · Phoenix Grounds
+csv/ootp_csv/games.csv · native games 1444, 1446, 1561, 1565 and 1575
+csv/ootp_csv/game_logs.csv · game 1561, final at-bat and scoring play
+csv/ootp_csv/players_game_batting.csv and players_game_pitching_stats.csv · player lines
+csv/out/story/newsroom/issues/1981-08-30_461bc955c6db88b4/fc869ff001fdb740b151/league/august-31-division-and-wild-card-board.md · challenge and race context
+csv/out/story/newsroom/issues/1981-08-19_2acae29146076f62-special-coverage/fe2087d00dbabd170a1b/league/august-division-challenges-1981.md · August 19 batting sample
