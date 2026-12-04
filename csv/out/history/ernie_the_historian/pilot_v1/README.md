@@ -1,0 +1,36 @@
+# Ernie the Historian · Pilot approval briefing
+
+**Phase Two and Phase Three are complete. The foundation is ready for reuse. The three franchise recommendations are ready for editorial review.** The pilot covers the 1972 season and Houston, Chicago and Philadelphia through the end of 1980. A separate comparison uses completed games through August 30, 1981.
+
+## Proposed franchise selections
+
+| Franchise | Four recommendations through 1980 | Strongest two exclusions | Confidence in the boundary |
+|---|---|---|---|
+| [Houston Mavericks](articles/houston.md) | Warren Ufena, Scott Szell, Brent Keyser, **Felix Alvarez** | Andrew Williamson, Alex Ramirez | The first three appear on all four models. Alvarez’s place is an explicit editorial judgment. [Scores and evidence](boards/houston.md) |
+| [Chicago Fire](articles/chicago.md) | Shane Cobb, Rogelio Pineda, Reynaldo Delgadillo, **Miguel Morales** | Sung-jin Yoo, Alex Fernandez | The first three appear on all four. Morales makes three, and franchise legacy prefers Yoo. [Scores and evidence](boards/chicago.md) |
+| [Philadelphia Fury](articles/philadelphia.md) | Jose Cespedes, Miguel Vasquez, Gary Schuckman, Boboy Nierva | Hiroki Ono, Jorge Bailon | Cespedes, Vasquez and Nierva make all four. Schuckman makes two. His place is provisional. [Scores and evidence](boards/philadelphia.md) |
+
+**The Houston decision.** Williamson’s 199 regular-season saves and 21 postseason saves put him fourth on the balanced board, 86.43 to Alvarez’s 86.12. Three models select Williamson. Alvarez won six successive Golden Gloves at shortstop. In 1979 he was the individually documented MVP of both the ABC Championship Series and Houston’s championship Grand Series. Ernie gives Alvarez the fourth place on the strength of those two series and his sustained defensive work. This is the only departure from balanced top-four membership among the 12 selections. [Dated awards](evidence/award_code_checks.csv) · [Decision ledger](evidence/editorial_decisions.csv)
+
+**The Philadelphia decision.** Schuckman had 187 hits in 1974 and a franchise-record 202 in 1975. He is third balanced and ninth under statistical greatness. That model takes starter Hiroki Ono, while peak dominance takes reliever Agustin Tapia. All Fury candidates received the same October opportunity treatment. The difference comes from how the models value peak, records and length of service. [Philadelphia history and judgment](articles/philadelphia.md)
+
+**The 1981 extension.** Through August 30 all 12 editorial names hold. Houston changes quantitatively. Alvarez moves into the balanced four with either frozen or refreshed club comparisons. With refreshed comparisons he leads Williamson 86.43 to 86.26, and three models now select him. Chicago’s Morales moves from three models to all four. Philadelphia retains the same set of competing selections. [Dated board](data/extension_1981-08-30_boards.csv) · [Frozen comparison](data/extension_1981-08-30_frozen_boards.csv)
+
+## The baseball the pilot recovered
+
+- **Ernesto Marroquin’s order of appearances was Grand Series first, regular season second.** Houston’s transaction ledger records his recall from Double-A Lincoln on October 13, 1980. Fourteen days later he stranded an inherited runner and delivered seven scoreless outs at Detroit. His first regular-season ABL appearance followed on April 8, 1981. [Seven outs before Opening Day](articles/marroquin.md)
+- **Philadelphia took a two-game lead into four games at New York in 1972.** The Aces swept the Fury to win the East. Across the league, Atlanta finished one game behind Miami and still won the first championship. [The inaugural season](articles/1972.md)
+- **Two October Game Fives survive outside the daily scoreboard index.** One contains Alex Monge’s go-ahead three-run homer for Houston. The other contains Jack Griffin’s three-hit shutout for Pittsburgh. Their boxes and both clubs’ calendars agree. [Games worth reopening](articles/games.md)
+- **Chicago’s Gia-Long Mac won 100 games for the Fire without a scored individual honor.** Philadelphia’s Pete Rick supplied a different way into the record, with the strongest qualifying cumulative native fielding value at a single non-pitching position for the club and a contemporary Golden Glove. [Two player discoveries](articles/discoveries.md)
+
+## Foundation and limitations
+
+The canonical ledger contains **17,497 regular-season games and 370 postseason games** for 1972–1980. All eleven calendar recoveries occur once. The player universe includes 2,231 people and 4,554 franchise–player pairs, with five pairs represented only in October. Official outcomes reproduce W–L and runs on both sides for all 216 completed club-seasons and all 24 current 1981 clubs. The three foundation boards contain **533** candidates and the 1981 boards contain **567**. Raw franchise totals reconcile across stints and competitions. A fresh build reproduced the analytical tables and exported results. [Validation results](evidence/pilot_validation.json) · [Validated SQLite database](data/history.sqlite) · [All candidate scores](data/foundation_1980_boards.csv)
+
+The pilot identified the local meanings of the weekly and monthly awards, Futures Game designation, championship membership and postseason series MVP code. Ten individual records remain without a matching dated player-page entry. The primary and RA9 pitching WAR implementations remain separate. Defensive value is assessed with position, innings, native zone figures and verified honors. The conversion to wins and incremental value beyond WAR remain open. St. Louis and Houston each show two fewer at-bats in the 1981 team summary than in the player lines. All opposing pitcher AB agree with the batter lines game by game. Houston’s four balanced names held in all 21 one-player PA sensitivity tests. [Methods and amendments](METHODOLOGY.md) · [Additional stress tests](data/foundation_stress_tests.csv)
+
+## Expansion decision and preservation
+
+**Recommendation:** approve the game and participant foundation for future historical work. Before using the scoring method for the other 21 clubs, decide how series MVP evidence should enter editorial review, and broaden the regular-season impact test beyond five-hit and 12-strikeout games. The Houston and Philadelphia decisions show where that policy can affect a monument. Keep the two 1981 batting denominators provisional and the 1980 boards frozen. Phase Four awaits creator approval.
+
+A fresh replay used **49.3 seconds across the four child processes** and peaked at **224.1 MiB** of working memory in verification. The warehouse occupies 5,689,344 bytes. These observations reflect a local machine with source archives already available. The edition adds a database, full boards, stress tests, award and game evidence, a roster dossier, three decision tables, seven articles, research scripts, queries, the methodology amendment and manifests. The original audit, live OOTP league and existing production infrastructure remain unchanged. The work stayed local, with no commit, push or publication. [File inventory and hashes](manifest.json) · [Replay checkpoint](run.json) · [Phase One index](../README.md)

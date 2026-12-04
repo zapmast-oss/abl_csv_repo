@@ -1,0 +1,81 @@
+ON DECK — MIAMI AT PHOENIX | REVIEW 02
+Editorial date: August 31, 1981 | Standings through August 30, 1981
+
+DELIVERABLES
+
+Resolve library project: On Deck - Miami at Phoenix (1981-08-31)
+Timeline: On Deck - Miami at Phoenix
+Portable project: On Deck - Miami at Phoenix.drp
+Review render: review\On Deck - Miami at Phoenix - Review 02.mp4
+Relinkable local media: media\
+Verified SRT: ..\narration_transcript.srt
+
+Resolve saved one timeline. It has 11,848 video frames at 60 fps,
+35 marked beats including the transcript cues and the handoff, separate
+voice and music tracks, and 47 verified local media links with zero missing.
+The DRP archive passed its integrity check. Keep all staged media with
+the DRP. The Resolve MP4 has 1920 × 1080 H.264 Main progressive video,
+60 fps, square pixels, Rec.709 video range and AAC-LC stereo at 48 kHz /
+320 kb/s. Picture runtime is 03:17.467. File runtime including audio
+packet padding is 03:17.483. Audio and video passed a complete decode.
+
+PICTURE AND EDITORIAL CHECKS
+
+Reviewed the rendered opening, closing, feature cards, race graphics
+and every reference-driven scene type. The opening SBV mark sharpens and
+holds, then the original gold title reads before the first narration line.
+The show artwork, centered medallions and framing follow ABPF 14.
+The shorter reveal takes its pacing from ABPF 15. Paired medallions,
+short dated footers and the replay insert are the deliberate editorial
+additions. The review ends on black around 03:16.57 without a Ballpark
+Feed title, game or league-logo transition.
+
+Verified the 2D native walk-off excerpt via the captured OOTP highlight
+for game 1561, Charlotte at Miami on August 30 at Hurricanes Park. The
+source shows the 5–5 tie, bottom ninth, two outs and 1–2 delivery. The
+shortened excerpt shows Watters's hit and the native call for Postell
+scoring, then the edit supplies the verified 6–5 Miami result. The native
+scoreboard was still showing 5–5 at the moment of the scoring call, so
+the final appears on Postell's card rather than an altered replay HUD.
+The four-game sweep graphic was checked against games 1525, 1537, 1549
+and 1561 (August 27–30).
+
+Phoenix Grounds was confirmed in game 1444, Dallas at Phoenix on August 19.
+The available OOTP 2D field backdrop also appeared in the Miami replay,
+so it could not verify venue-specific imagery. The edit uses the existing
+Firebirds medallion. Capture work ceased at the user's direction.
+
+Verified the graphic figures and dates against the existing sourcing notes,
+the game records and the rendered copy. Charlotte was 1½ games up in the
+NBC East. Miami was ½ game ahead of Chicago for the NBC wild card. Phoenix
+was one game up on San Francisco in the NBC West. The San Francisco 18–2
+result was against Tampa Bay on August 19. Vega's 13-for-37 and Monge's
+three home runs are labeled August 1–19. Zacate's 7⅔ IP and one run are
+labeled August 30 at San Diego. The narration and graphic frame it as a
+recent outing. The two Thursday Showcase matchups remain possibilities.
+The WAV says “listed for 7:05,” matching the raw schedule's 1905 field
+without a time zone. The OOTP scores UI displays 8:05 PM CT. The original
+narration is retained and the picture carries no separate start-time claim.
+
+AUDIO AND PRESERVATION
+
+Narration and the verified Diamond bed remain on independent tracks.
+The 48 kHz render measures −16.4 LUFS integrated, 3.8 LU range and
+−4.3 dBTP. Sampled speech passages run 14.2–16.6 dB RMS above the bed.
+The rendered mono sum matches the summed editorial stems with a 0.999967
+waveform correlation. Audio remains below −64 dBFS after about
+03:15.29. The title gains a brief music lead and the music comes forward
+after the final sentence for the SBV exit. The current Fairlight bed is a
+replaceable stereo edit with the fades and gain envelope in that media.
+
+Original WAV and Diamond copies passed SHA-256 comparison to their sources.
+Original WAV: 7ab594a825afbd5085f1454f54ec3832e80e5efdb5b44c2d6c9ee6963011a446
+Original Diamond: ddc9ca7467cdf529e8b95efda02f942d4741dbc667f0fe54786c2365755a43c0
+Finished DRP: a6ad53954cd9204ba4bef1c38bb3eabae032f5024bc5fee298817ab6dc517f46a
+Review 02: bf077b0d3ed4eaf8ce218313ee14e4e3f478939daade702451fb2d57a36e7650
+
+The verified picture uses separate type clips because the headless
+Resolve render did not show live Text+ in testing. Editable alternate
+Text+ nodes are included, and the source text and renderer are supplied.
+The project, captures and render are local. The H: production masters,
+original narration and music, and live OOTP league files were preserved.

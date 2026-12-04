@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search the ABL historical collection</title>
+<style>
+:root{color-scheme:light;--ink:#1e302a;--green:#234e3a;--rule:#becac0}*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:var(--ink);font:16px/1.5 "Source Sans 3","Segoe UI",sans-serif}main{max-width:940px;margin:auto;padding:28px 24px 80px}h1,h2{font:normal 2.4rem/1.1 Georgia,serif;margin:18px 0}h2{font-size:1.3rem}a{color:var(--green);text-underline-offset:3px}header{border-bottom:3px solid var(--green)}form{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;padding:22px 0}label{display:block;font-weight:600}input,select,button{font:inherit;padding:8px 10px;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:3px}input,select{width:100%}article{border-top:1px solid var(--rule);padding:16px 0}article h2{margin:4px 0}article p{margin:6px 0}small{color:#4d5d53;overflow-wrap:anywhere}nav a{margin-right:16px}button{cursor:pointer}#status{font-variant-numeric:tabular-nums}@media(max-width:600px){form{grid-template-columns:1fr}h1{font-size:1.9rem}main{padding:18px 14px 50px}}
+</style>
+<style>.scroll{overflow:auto}table{border-collapse:collapse;font-size:.94rem}td,th{padding:7px 10px;border-bottom:1px solid var(--rule);text-align:left}#reading{max-width:800px}#reading>p{font:1.08rem/1.65 Georgia,serif}#reading h2{margin-top:1.5em}#reading code{overflow-wrap:anywhere}#reading pre{overflow:auto}#reading h1{font-size:2.25rem}#readerNav{padding:15px 0;border-bottom:1px solid var(--rule)}[hidden]{display:none!important}</style>
+<main><div id="searchPanel"><header><a href="#read/README.md">Collection index</a> · <a href="#read/INTRODUCTION.md">Read Ernie’s introduction</a><h1>The ABL historical catalog</h1></header>
+<form onsubmit="return false"><label>Search<input id="query" type="search" placeholder="Player, game ID, year, or subject"></label><label>Collection<select id="kind"><option value="">All collections</option><option>Player</option><option>Game</option><option>Discovery</option></select></label><label>Franchise<select id="team"><option value="">All franchises</option></select></label></form>
+<p id="status" aria-live="polite"></p><div id="results"></div><button id="more" type="button">Show more</button></div><div id="readerPanel" hidden><nav id="readerNav"><a href="#search">Search the catalog</a><a href="#read/README.md">Collection index</a></nav><section id="reading"></section></div></main>
+<script>
+const catalog=/*CATALOG*/[],teams=/*TEAMS*/{},q=document.querySelector("#query"),kind=document.querySelector("#kind"),team=document.querySelector("#team"),results=document.querySelector("#results"),more=document.querySelector("#more"),statusLine=document.querySelector("#status");
+for(const [id,name] of Object.entries(teams).sort((a,b)=>a[1].localeCompare(b[1]))) team.add(new Option(name,id));
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const keys=catalog.map(r=>fold([r[0],r[1],r[2],r[3].map(i=>teams[i]).join(" "),r[4],r[5],r[7]].join(" ")));
+const filters=new URLSearchParams(location.search);q.value=filters.get("q")||"";if(filters.has("kind"))kind.value=filters.get("kind");if(filters.has("team"))team.value=filters.get("team");let visible=30;
+function el(tag,s){const n=document.createElement(tag);n.textContent=s;return n}
+function show(){const words=fold(q.value.trim()).split(/\s+/).filter(Boolean);const matches=[];
+catalog.forEach((r,i)=>{if((!kind.value||r[0]===kind.value)&&(!team.value||r[3].includes(Number(team.value)))&&words.every(w=>keys[i].includes(w)))matches.push(r)});
+results.replaceChildren();for(const r of matches.slice(0,visible)){const item=el("article","");item.append(el("small",r[0]+" · "+r[2]),el("h2",r[1]),el("p",r[4]),el("small",r[5]));const nav=el("nav","");for(const [label,href] of r[6]){const a=el("a",label);a.href=href;nav.append(a)}item.append(nav);results.append(item)}
+statusLine.textContent=matches.length.toLocaleString()+" results · "+Math.min(visible,matches.length)+" shown";more.hidden=visible>=matches.length}
+for(const field of [q,kind,team])field.addEventListener("input",()=>{visible=30;show()});more.onclick=()=>{visible+=30;show()};show();
+const library=/*LIBRARY*/{},readerPanel=document.querySelector("#readerPanel"),searchPanel=document.querySelector("#searchPanel"),reading=document.querySelector("#reading");
+function navigate(){const route=location.hash.startsWith("#read/")?decodeURIComponent(location.hash.slice(6)):"";const [key,anchor]=route.split("!");const present=Object.hasOwn(library,key);readerPanel.hidden=!present;searchPanel.hidden=present;if(present){reading.innerHTML=library[key];document.title=(reading.querySelector("h1")?.textContent||"ABL")+" · Ernie Bewell";if(anchor)document.getElementById(anchor)?.scrollIntoView();else window.scrollTo(0,0)}else{document.title="Search the ABL historical collection";window.scrollTo(0,0)}}
+results.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const [file,anchor]=a.getAttribute("href").split("#");if(Object.hasOwn(library,file)){e.preventDefault();location.hash="read/"+file+(anchor?"!"+anchor:"")}});addEventListener("hashchange",navigate);navigate();
+</script></html>

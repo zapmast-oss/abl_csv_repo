@@ -1,0 +1,294 @@
+{
+  "edition": "2.0",
+  "status": "Targeted editorial approval required before Phase Four",
+  "scope": "1972-1980 method amendment and three-franchise review; separate 1981-08-30 comparison",
+  "git_head": "e45ca0600a8fbaf85cde3b0e459d6c54da9be8fd",
+  "protected_pilot_manifest_sha256": "f6fc4d36669b9e4ffc0574c48c90880e8c7b811337e2f8fbb3e7392766353fde",
+  "protected_audit_manifest_sha256": "90ca8a1f58331412c1704115107ab6e4e355c473a022436e33d1ae5dbe7b72b2",
+  "source_fingerprint_manifest_sha256": "af1f0d80f78026a117f3c216be145b2c1ed81f25fecbdfc11bc8b149f90871ee",
+  "protected_source_count": 221,
+  "protected_pilot_files_including_manifest": 31,
+  "completed": [
+    "native game evidence by year",
+    "method 2.0 pilot boards",
+    "four weighting models and twelve additional sensitivity tests",
+    "frozen and refreshed 1981 comparisons",
+    "independent game and score calculation",
+    "clean replay",
+    "Houston and Philadelphia editorial decisions and Chicago review"
+  ],
+  "decisions": [
+    {
+      "team": 22,
+      "incoming": 736,
+      "outgoing": 153
+    },
+    {
+      "team": 23,
+      "incoming": 7,
+      "outgoing": 2383
+    }
+  ],
+  "pending": [
+    "creator decisions on the two substitutions",
+    "Phase Four remaining 21 franchises and all nine season retrospectives, league-wide catalog and briefing cards",
+    "Phase Five league-wide editorial pass",
+    "Phase Six collection-wide verification and final editorial approval"
+  ],
+  "preserved_discovery": {
+    "player": 7142,
+    "title": "Seven Outs Before Opening Day",
+    "profile": "../pilot_v1/articles/marroquin.md"
+  },
+  "limitations": [
+    "10 insufficiently corroborated award entries including postseason series row 1169 for St. Louis",
+    "1981 Houston and St. Louis team AB are two lower than player lines",
+    "native zone rating and defensive overlap with WAR",
+    "no numerical leverage inference; historical selection and current benchmarks remain distinct"
+  ],
+  "validation": {
+    "game_lines": 510452,
+    "canonical_recovered_games": 11,
+    "protected_sources": 221,
+    "files_fresh_replay": 24,
+    "local_markdown_links": 64,
+    "completed_seasons": 9,
+    "league_club_seasons": 216,
+    "foundation_people": 2231,
+    "foundation_candidates": 533,
+    "amended_team_slots": 12
+  },
+  "fresh_resources": {
+    "all_analytical_files_byte_identical": true,
+    "checked_files": 24,
+    "fresh_wall_seconds": 87.066,
+    "peak_child_working_set_bytes": 234635264,
+    "stages": {
+      "events": {
+        "peak_working_set_bytes": 138653696,
+        "wall_seconds": 22.759
+      },
+      "pa_sensitivity": {
+        "peak_working_set_bytes": 100204544,
+        "wall_seconds": 21.797
+      },
+      "scoring": {
+        "peak_working_set_bytes": 106557440,
+        "wall_seconds": 5.473
+      },
+      "story_checks": {
+        "peak_working_set_bytes": 206401536,
+        "wall_seconds": 9.924
+      },
+      "tables": {
+        "peak_working_set_bytes": 33783808,
+        "wall_seconds": 0.122
+      },
+      "verify_events": {
+        "peak_working_set_bytes": 231890944,
+        "wall_seconds": 18.157
+      },
+      "verify_scores": {
+        "peak_working_set_bytes": 234635264,
+        "wall_seconds": 5.636
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "articles/chicago.md",
+      "sha256": "41de90399c74abaf38396c99d4d412c580dc906b0754cd32e2c310bb06f76521",
+      "bytes": 2623
+    },
+    {
+      "path": "articles/houston.md",
+      "sha256": "e8498c149195768dd833fb40f7c691c820b5da1354e66473d9205223927157e5",
+      "bytes": 3926
+    },
+    {
+      "path": "articles/philadelphia.md",
+      "sha256": "bdc508faff14b7ad4c4b1c05a1ea44a1c3495ef7404f53f43caf56a5608e6c9d",
+      "bytes": 4925
+    },
+    {
+      "path": "evidence/1981_pa_sensitivity.json",
+      "sha256": "408f45b2d0e82785e226c5100f752f6076de423da83cb1ad964ca49ff6a60cad",
+      "bytes": 4180
+    },
+    {
+      "path": "evidence/event_validation.json",
+      "sha256": "fc641027a58d5d26034fd489c0d9cdcc49dd26d9aa269b0e6a7f682cc0bb5bc7",
+      "bytes": 712
+    },
+    {
+      "path": "evidence/games_1972.json",
+      "sha256": "3e512caf9f607103ccd31b3b8cfc54cbd60c69f0f46b3ca5959010bdf8ca708f",
+      "bytes": 180086
+    },
+    {
+      "path": "evidence/games_1973.json",
+      "sha256": "0edd725d3a6f1f4e09213a66e7311be0ab79e1da007b9ec363d36f901343de97",
+      "bytes": 180866
+    },
+    {
+      "path": "evidence/games_1974.json",
+      "sha256": "2eba4636940efd4a0bf306c9d329afef2df6844c636b41353ddff782f9345058",
+      "bytes": 189657
+    },
+    {
+      "path": "evidence/games_1975.json",
+      "sha256": "92cfb94318dc10f2f6637b767104496918131334ed72d70595dac7bf752da830",
+      "bytes": 174547
+    },
+    {
+      "path": "evidence/games_1976.json",
+      "sha256": "21eb6eda709fd2f2941f40d5fdc3edf42593910196aae4281399e17e2acd8ac8",
+      "bytes": 186877
+    },
+    {
+      "path": "evidence/games_1977.json",
+      "sha256": "8ab1c6abb27a469e9cdbb12ce88e30f7315eb99281f07dbc70989a9b2aefa864",
+      "bytes": 188192
+    },
+    {
+      "path": "evidence/games_1978.json",
+      "sha256": "d474047f4d32f86066c34e162678ee56b73eb5d4cd40cd14366f2a5fbb7d6685",
+      "bytes": 189746
+    },
+    {
+      "path": "evidence/games_1979.json",
+      "sha256": "2d404c1ba10d6e1350ae1f684b99afe5537ab8859ca5fd2bdd75da48b01313f3",
+      "bytes": 193397
+    },
+    {
+      "path": "evidence/games_1980.json",
+      "sha256": "1838ff7fc64a981477a62c88aff988add82bc81a16f9ccd6fd4bca9332883c42",
+      "bytes": 188501
+    },
+    {
+      "path": "evidence/games_1981.json",
+      "sha256": "bde8f34e30e5fa4659c005c32a69fa8f7a6bb9cb5281a97a7edb01aa2989e8b1",
+      "bytes": 78419
+    },
+    {
+      "path": "evidence/reproduction.json",
+      "sha256": "a39371eb58328438710342b4faebfbc0e8dbd72c2adb36c9ac5fcd9840ed6949",
+      "bytes": 645
+    },
+    {
+      "path": "evidence/score_validation.json",
+      "sha256": "7c38a9ebf30493c4340f953ad977eb053877378fafbddfc622519bd7763daabd",
+      "bytes": 557
+    },
+    {
+      "path": "evidence/story_checks.json",
+      "sha256": "4e18588a06d29fcdd8f7de7f02e9be9065303104ea15451873b2663201514716",
+      "bytes": 23195
+    },
+    {
+      "path": "gate/candidate_changes.csv",
+      "sha256": "1f844a4947598f5dbf295177716341e2b3d58365c2253447221d9f037bff1b68",
+      "bytes": 146756
+    },
+    {
+      "path": "gate/chicago.md",
+      "sha256": "1e90f0f7a1b1da28c2dfde747fd0be8d7c3a461add0e747fa8384a2a42df7412",
+      "bytes": 3766
+    },
+    {
+      "path": "gate/decisions.csv",
+      "sha256": "4a0494bdc124d2c8eda309b471ed79a81f58f94a35ac3ae22f437e39c5734f65",
+      "bytes": 1491
+    },
+    {
+      "path": "gate/extension.csv",
+      "sha256": "2be70d1b66e0dfb469615ebcc045b4ae69ee91fe0084ec01421eea51530e87d3",
+      "bytes": 393421
+    },
+    {
+      "path": "gate/fairness.csv",
+      "sha256": "b444ef75d14101e3a7ade4b43eeec63dbea7785114aa25dfc31ee642025a3b39",
+      "bytes": 2972
+    },
+    {
+      "path": "gate/foundation.csv",
+      "sha256": "efb5d675c3c1dea4a1d9b759618aa3ccbfd310284236b296517f0695f3e1bd12",
+      "bytes": 368750
+    },
+    {
+      "path": "gate/frozen.csv",
+      "sha256": "3a25a6a708efb2d8a3328a1b5e116c93a68f3afb341c680cf0af7e0b2f7b47e4",
+      "bytes": 393336
+    },
+    {
+      "path": "gate/houston.md",
+      "sha256": "00daf0a35cb5bfc83b1a848136ea96105d2a378d9bb9c230e9a3f86660d9596c",
+      "bytes": 3650
+    },
+    {
+      "path": "gate/philadelphia.md",
+      "sha256": "a4f8ed657dfbd570d0a75cadc6d3786af3e8176163b67ba80e7f89523e9f0a6f",
+      "bytes": 3635
+    },
+    {
+      "path": "gate/stress.csv",
+      "sha256": "4236b22e9003b72555344feefbce45bdf02c67d90e52b311e18ab3ca8b5753c5",
+      "bytes": 316825
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "sha256": "90b516df75606e053266d9c97c3b28c740b7f8e7babd25e42ef8e38a575701c2",
+      "bytes": 12574
+    },
+    {
+      "path": "README.md",
+      "sha256": "cb9b40e141007c4bc112dd51684f222f66a2bfe21fb38e4f07d3c51401ebe925",
+      "bytes": 7332
+    },
+    {
+      "path": "research/events.py",
+      "sha256": "32a03e9fa6823a220b9d1c2f627df4465f718702ac48496a5be5db0d5bab9fea",
+      "bytes": 8982
+    },
+    {
+      "path": "research/pa_sensitivity.py",
+      "sha256": "40b628477cda93502756c844162b684bd66956e3abcb7a3e5bb95fb0db966ba8",
+      "bytes": 1081
+    },
+    {
+      "path": "research/reproduce.py",
+      "sha256": "cdfbeca6dbb6b2e4f2170e5af82efcc43b5a92a40b9c5727149213fe7513d77c",
+      "bytes": 3317
+    },
+    {
+      "path": "research/scoring.py",
+      "sha256": "0294e3b789b91ddd98c22e4364f0ab783f3891048dadd455dc2c35cdf4c57f3b",
+      "bytes": 6447
+    },
+    {
+      "path": "research/story_checks.py",
+      "sha256": "50cfb3a75ff0a4da94c25a2fe4bba9cad4a43f635f40a05d0178e2b996fef3e7",
+      "bytes": 6081
+    },
+    {
+      "path": "research/tables.py",
+      "sha256": "11f51505216992c0cf86a80245227250710cf7e57e8f3c99aec23393d79bd9ba",
+      "bytes": 4582
+    },
+    {
+      "path": "research/verify_events.py",
+      "sha256": "5f3ce12a048545a6ba780d45c8e950d1b1a1991a7b5e54e2b1493ad95eed4e6f",
+      "bytes": 5460
+    },
+    {
+      "path": "research/verify_scores.py",
+      "sha256": "40648390982bd29e70497d2762f0d5fe975e851db7d3c6a5232b25a50a076915",
+      "bytes": 10525
+    },
+    {
+      "path": "run.json",
+      "sha256": "fc8cbd3542affafc0eb3048a90493f774d0b255b372459bc55bcc56879aca256",
+      "bytes": 3053
+    }
+  ]
+}

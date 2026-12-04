@@ -1,0 +1,259 @@
+ON DECK — MIAMI AT PHOENIX
+Revised production plan for the ABL Ballpark Feed pregame
+Monday, August 31, 1981 | Standings through games completed August 30
+Review copy | Awaiting approval before timeline assembly, capture or export
+
+This revision governs picture, music and the handoff. Preserve production_plan.txt
+and music_cues.txt as records of the earlier A411 review. Preserve the existing
+narration_transcript.srt and production_review_and_cue_sheet.txt for narration,
+facts and evidence. Use the visual cues in this revision for the ABPF format.
+
+1. REFERENCE ANALYSIS
+
+Read-only reference folder
+H:\SBV Video Backup\Production Masters\1981_Prod_Mast
+Primary: The Baseball Observer ABPF14.mp4 — original On Deck.
+Secondary: The Baseball Observer ABPF15.mp4.
+The times below are approximate player offsets from the start of each MP4,
+based on frame samples and inspection of the audio.
+
+OPENING AND PACING
+Both begin on black, then reveal the centered gold-and-silver SBV emblem with
+a soft focus-to-sharp reveal. The gold On Deck art replaces it by about 0:05.
+ABPF14 brings up the title much more slowly, keeps it clean through 0:25, then
+introduces San Francisco by 0:30 and Chicago by 0:40. ABPF15 has the title
+readable by about 0:07 and Vegas visible by 0:16, followed by Boston around
+0:30. Follow ABPF14 for composition and the order of reveals. Borrow ABPF15's
+shorter title reveal to fit the Miami–Phoenix WAV, whose script opens at 0:06.
+
+PICTURE, TYPE AND COLOR
+The existing full-bleed night stadium artwork is the recurring background.
+It has bronze/gold serif display lettering, spaced uppercase supporting type,
+warm banks of floodlights, an almost-black field and a centered title aligned
+with the field. Reuse the art with its original lettering. Font families
+cannot be determined from the flattened references. Large, centered, round
+team medallions occupy about 95% of frame height, with the underlying stadium
+visible at the sides. ABPF14's emblems sit cleanly on the plate. Some ABPF15
+marks show a rectangular black backing. Use the ABPF14 treatment and key
+or mask any backing while preserving the logo rim.
+
+The player cards are also centered, about 39% of frame width and nearly full
+height in the examples. They use a team-colored border, compact sans-serif
+team heading, jersey and position in the top corners, a framed chest-up image
+and a short name footer. The club badge remains visible behind the card.
+ABPF14 holds Vic Hernandez over the Warriors logo around 1:45–2:15 and
+shows Chicago's Justin Bowen around 3:00. Boston's Victor Hernandez also
+appears over a Chicago badge in ABPF14. Preserve each player's actual club
+on the card and use the matching badge underneath for this production.
+ABPF15 confirms the treatment across Nate Souza, Bill Hall and Victor
+Hernandez. Retain the existing baseball-card design for the high-quality
+sources. Adjust the frame and keep the names large enough to read where
+the only available portrait is 90 × 135.
+
+MOTION, STATISTICS AND SYNC
+The visuals mainly hold in place. Editorial movement comes from the SBV
+reveal, opacity/brightness fades, neutral dissolves and substitutions of
+centered cards or medallions. Several player and team treatments hold
+across whole stretches of narration. Sampled voice arrives around 0:21–0:24
+in ABPF14 during the title-to-first-team passage, and by 0:10 in ABPF15 on
+the title, ahead of the first team badge. Team cards and player cards carry
+the subject across sentences. The sampled On Deck frames show names,
+numbers and positions as identity cues and little numerical overlay
+information. The dense OOTP lineups appear later in the Ballpark Feed.
+For Miami–Phoenix, use the verified SRT to time the visual changes. Change
+the badge when the narrative subject changes, bring the player card in on
+the named player and hold it through the related stat. Use an occasional
+one-line statistic or a compact dated replay score when a figure needs an
+on-screen anchor. Keep framing stable. Limit camera movement to the source
+replay or a single restrained move on an authentic park shot if necessary.
+
+MUSIC AND MIX
+Both On Deck segments use “Diamond” by Black Scorpion Music, Pixabay 123319.
+Local source:
+E:\Pixabay Music\Broadcast Music\black-scorpion-music-diamond-123319.mp3
+3:00.088 | 44.1 kHz stereo MP3 | 5,762,821 bytes
+SHA-256: ddc9ca7467cdf529e8b95efda02f942d4741dbc667f0fe54786c2365755a43c0
+
+I compared decoded audio waveforms against 13 tracks in the local Broadcast
+Music folder. Stereo-difference fingerprints match Diamond through both
+intros, across the spoken sections and into the exit. The references share
+the same edited bed: 0:09 in each maps to 0:18.085 in Diamond, 1:31 maps to
+0:53.990, 2:25 maps to 0:15.774, and 4:08 maps to 2:43.717. Sampled side-channel
+correlations at 0:09 and 4:08 exceed 0.98 in both references. The music is
+audible by about 0:06, runs under both narrators, plays alone after the last
+line, and fades near 4:13–4:14. The sampled gain relationship varies by
+passage and episode. “Quantum” and “Savage” yielded no consistent match in
+either pregame. A different track, “Santorini” (124116), matches the
+Ballpark Feed opening at about 4:28 in both masters. Use Diamond for On
+Deck. Leave Santorini to the downstream Ballpark Feed.
+
+Measured from 0:00 to 4:18, ABPF14 is −19.4 LUFS integrated, peak −1.6 dBTP.
+ABPF15 is −15.0 LUFS, peak +0.1 dBTP. The flattened mixes show the relative
+balance, with centered voice clearly forward, and music exposed on the
+graphics-only beats. Exact source fader automation is unavailable. Set the
+approved original Diamond on an independent stereo track. The source is
+shorter than the WAV. Build a clean phrase-length repeat in the interior
+and reserve an ending phrase for the bumper. Use a subtle opening beat
+accent, lower it smoothly before the first line and lift it as the last
+line ends. Leave a short clean tail at the handoff. Match the feel by
+audition. Provisional review target: approximately −16 LUFS integrated
+and at or below −1 dBTP.
+
+PREGAME EXIT AND BALLPARK FEED BOUNDARY
+Both references return to clean On Deck art around 4:04–4:08, dip the art,
+then bring back the SBV emblem around 4:12. Around 4:18 the green ABL
+emblem is already coming over the SBV mark, and by 4:20 the ABL emblem is
+established. By roughly 4:26 the separate “THE LEAGUE IS ON THE AIR /
+ABL BALLPARK FEED” card is established, with matchup text underneath.
+The game presentation follows. Miami–Phoenix ends after the SBV exit and
+before the green ABL emblem begins to enter. Give the assembly editor a
+clean black handoff and preserve the ability to add the downstream dissolve.
+Deliver the pregame segment only.
+
+2. ASSET INVENTORY
+
+VERIFIED AND AVAILABLE
+• Narration WAV: C:\Users\earld\Scripts\SBV Production\ABL-John_On_Deck_Mia_at_Pho.wav
+  197.4625 seconds, 48 kHz 24-bit PCM stereo with effectively dual-mono speech.
+  Original measurement: −11.2 LUFS integrated, −0.1 dBTP. Use the existing
+  34-caption SRT and sourcing notes as the timing and fact references.
+• SBV bumper: C:\Users\earld\Scripts\mp4\SBV Stinger - Blur.mp4
+  Visually matched the gold-and-silver SBV mark and focus reveal. This is a
+  two-second 1920 × 1080, 30 fps video-only source. Use it and hold or reuse
+  its sharp frame as needed in the 60 fps edit. Run Diamond independently.
+• Show plate: C:\Users\earld\Scripts\Sim Baseball Vision\Baseball Matters\1981-08-01 Trade Deadline\On Deck_ Vintage Baseball Pregame Title Card.png
+  Existing 1672 × 941 art matches the reference title, brand and background.
+• Team medallions: C:\Users\earld\Scripts\Sim Baseball Vision\ABL Logos
+  Miami_Hurricanes_gold.png (1254 × 1254 RGB) and Phoenix_Firebirds.png
+  (1024 × 1024 RGBA) are the verified team artwork and follow the reference's
+  beveled circular treatment. The other narrated teams have marks in the
+  same folder. Inspect any black backing and preserve the native aspect ratio.
+• Music: original Diamond source identified above. Stage a working copy
+  after approval and keep the original read-only.
+• Player portraits are identity-checked, with stable OOTP IDs. In the OOTP
+  save root below, use news\html\images\person_pictures\player_<ID>.png:
+  Miami — Pat Watters 1972, Dwayne Postell 9405, Daniel Vega 8655.
+  Phoenix — Alex Monge 5242, Tony Zacate 1440.
+• Existing card art:
+  C:\Users\earld\Documents\ABL Players Baseball Cards Fronts\Pat Watters 91 1B MIA.jpg
+  C:\Users\earld\Scripts\Sim Baseball Vision\Baseball Matters\1981-08-01 Trade Deadline\01 Player Cards\PHO Alex Monge 26 LF PHO.png
+  Both are roughly 240 × 340. Try them at a readable scale in the reference
+  layout and verify any number and position displayed against the intended
+  date. No higher-resolution card was confirmed for Vega, Zacate or Postell.
+  Their verified PNGs can support a slightly smaller portrait inside an
+  editable card. Omit unverified card fields.
+
+NATIVE SOURCES LOCATED | CAPTURE PENDING
+OOTP save root:
+C:\Users\earld\OneDrive\Documents\Out of the Park Developments\OOTP Baseball 26\saved_games\Action Baseball League.lg
+• Miami walk-off: replays\replay_1561.rpl and replays\highlight_1561.rpl.
+  Both identify Charlotte at Miami, August 30, 1981. The log confirms the
+  tie, bottom nine, two outs, a 1–2 count, Watters's single to left and Postell
+  scoring for the 6–5 Miami final at Hurricanes Park. No finished video of
+  the exact play was confirmed. After approval, capture from an isolated
+  local OOTP save copy or the established replay workflow, checking the
+  game headers, count, contact and run. If capture fails, use portraits
+  and a labeled, dated play-by-play recap sourced to game 1561.
+• Phoenix Grounds: 3d_ballparks\compositions\sc\phoenix_grounds.sc and
+  3d_ballparks\compositions\ootp3d\phoenix_grounds.ootp3d. The August 19
+  Dallas–Phoenix replay (replays\replay_1444.rpl) names Phoenix Grounds.
+  Capture a clean neutral angle in the authentic park without dated game
+  action or score. Fall back to the Phoenix medallion if a verified shot
+  cannot be captured. The August 31 schedule record cites game ID 1575, but
+  the available replay with that same number is 1980 Atlanta–Chicago. Verify
+  date, clubs and venue as well as native ID before using any replay.
+
+PENDING
+• Native OOTP captures of the Miami walk-off and Phoenix Grounds.
+• Editable On Deck team, card and stat layouts in Resolve. The masters
+  supply the visual reference as a flattened export. No editable source
+  composition was confirmed.
+• Production approval of timing, replay fallbacks and export preset.
+
+3. COMPLETE EDIT MAP
+
+Times are offsets in the original WAV. Fit the opening and closing into its
+existing lead-in and tail for a provisional runtime of 3:17.463. Use the SRT
+to mark the edit, then confirm all cuts against the voice waveform.
+
+00:00–00:06   Black to SBV focus reveal. Use a Diamond musical accent near
+              the turn into the gold title, then settle the music before
+              “Welcome to On Deck.” Hold the clean title into the voice.
+00:06–00:23   Establish Monday, August 31 and the completed challenges.
+              Keep the gold plate dominant. If a date line is needed,
+              use discreet type. Let the narration carry the four-race
+              overview.
+00:23–00:34   Miami at Phoenix. Briefly pair the club medallions on the
+              plate, then feature Miami and Charlotte on the sweep line.
+              Matchup pair is an editorial addition for this pregame.
+00:34–00:45   Cue Watters at his name. At “singles to left,” use the native
+              replay insert, if captured, through Postell crossing. Show
+              5–5, two outs and the 1–2 count before contact. Change to
+              6–5 on the run. With no verified clip, use the dated recap.
+00:45–00:59   Charlotte badge on the 1½-game NBC East lead, then Miami
+              badge on the 7–3 challenge and ½-game wild-card margin over
+              Chicago, with Miami having passed Detroit. Present the two
+              races as sequential beats.
+00:59–01:20   Phoenix badge or verified neutral park shot on “Phoenix.”
+              Alternate Phoenix and San Francisco for the pre-challenge
+              tie and one-game Phoenix lead. An optional dated score line
+              is “Aug. 19 • San Francisco 18, Tampa Bay 2.” The 18-run
+              game preceded the challenge.
+01:20–01:34   Vega, then Monge, with their matching card and badge on
+              each spoken name. If figures are on screen, show Vega
+              13-for-37 and Monge 3 HR, both labeled Aug. 1–19. Monge's
+              Dallas home run was Aug. 19.
+01:34–01:48   Zacate against the Phoenix badge. The compact line is
+              “Aug. 30 at San Diego • 7⅔ IP • 1 R.” This is a recent
+              outing. The scheduled starter for tonight is unconfirmed.
+01:49–01:58   Hold the Phoenix medallion or a neutral ballpark angle
+              through the point about long at-bats and the bullpen.
+01:59–02:17   Chicago, then Charlotte, to introduce tomorrow's feature.
+              Optional Chicago line “7–3 in challenge • 1 GB Dallas.”
+              Hold Charlotte for the post-sweep reset.
+02:17–02:38   Two prospective Thursday Showcase matchups in spoken order.
+              Boston at Houston, then Philadelphia at Las Vegas. Keep
+              “Possible Showcase” visible. Use short date-aware callouts
+              only where needed: Boston +3, Houston +8 and five losses
+              to St. Louis, then Denver and Seattle each 1 GB of Vegas.
+02:38–02:53   Return to the Miami–Phoenix pairing and “Listed 7:05.”
+              The schedule has no time-zone label. Give Miami's two
+              postseason routes and Phoenix's one-game West lead room
+              to land separately under their badges.
+02:53–03:10   Finish on matchup and baseball. If the verified walk-off
+              insert is available, a brief dated callback can land around
+              03:01. Return to the clean gold art by the final sentence.
+03:10–03:17   Let the Diamond ending phrase come forward. Dip gold art
+              back through black to SBV. Fade Diamond smoothly, then
+              finish on clean black for the downstream feed join.
+
+4. RESOLVE STUDIO AND FUSION | AFTER APPROVAL
+
+Use a new production project and a working media folder outside H:. Set
+1080p60 before importing. Use the WAV as the timing spine and the SRT as a
+cue guide. Picture layers should keep the full-bleed gold plate, team badges,
+player cards, verified clips and timing fades independently editable. Reuse
+the existing SBV clip. Build the logo and card overlays with Transform,
+Merge and Text+ so each badge, name, team, portrait and optional dated
+stat can change independently. Match the ABPF14 scale, dark background and
+club colors, with slight title and overlay dissolves at the spoken turns.
+
+In Fairlight, separate narration, Diamond and optional replay ambience.
+After initial voice trim, use smooth track or clip automation for music.
+Check the opening beat against the title, the intelligibility of every name
+and figure, mono playback, fades at the seam and the final loudness and peak.
+Use the approved Diamond copy or link to its original. Preserve the WAV,
+music and replay originals. Verify labels against the SRT and repository
+before export, especially both batting sample dates, the Zacate date, the
+Miami and Phoenix margins, the provisional Thursday pairings and 7:05.
+
+Both reference masters are 1920 × 1080, 60 fps progressive, 16:9 square
+pixels, Rec.709 video range, H.264 Main and 48 kHz AAC-LC stereo at 320 kb/s.
+Their video streams are about 50.23 and 49.84 Mb/s respectively. Proposed
+handoff is a matching 1080p60 Rec.709 segment, with the codec and final
+bitrate chosen for the downstream Ballpark Feed workflow. Preserve the
+editorial end before the green ABL emblem or any Ballpark Feed title or lineup.
+
+The only production deliverable at this stage is this revised plan. The
+backup drive and existing assets were read-only. No timeline was created
+or edited and no video was rendered.

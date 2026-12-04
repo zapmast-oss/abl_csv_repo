@@ -1,0 +1,157 @@
+{
+  "project": "Ernie the Historian",
+  "organization": "Sim Baseball Vision",
+  "editorial_authority": "Ernie Bewell",
+  "league_id": 200,
+  "audit_version": "2026-11-30_v1",
+  "methodology_version": "1.0-proposed",
+  "audit_date": "2026-11-30",
+  "status": "Phase One complete, awaiting creator approval",
+  "verdict": "READY WITH LIMITATIONS",
+  "repository": {
+    "root": "C:/sbv_repo/abl_csv_repo",
+    "branch": "add-star-schema",
+    "head": "46ab645456c5031fcbbd262b1224e70b95920242"
+  },
+  "foundation": {
+    "first_season": 1972,
+    "last_season": 1980,
+    "last_game": "1980-11-01",
+    "honors": "1980-season honors admitted on actual award dates",
+    "franchises": 24,
+    "franchise_seasons": 216,
+    "regular_games": 17497,
+    "postseason_games": 370
+  },
+  "current": {
+    "season": 1981,
+    "as_of_completed": "1981-08-30",
+    "calendar": "1981-08-31",
+    "completed_regular_games": 1571,
+    "materiality": "Deferred until a baseline board is approved and a separate 1981 comparison is authorized"
+  },
+  "participation": {
+    "regular_people": 2230,
+    "all_official_people": 2231,
+    "franchise_player_pairs": 4554,
+    "retired_in_capture": 823
+  },
+  "limitations": [
+    {
+      "id": "DEF",
+      "status": "open",
+      "issue": "DP participation and all-position steal/throwout totals have different team semantics. Validate positional opportunity and advanced defense before scoring."
+    },
+    {
+      "id": "WAR",
+      "status": "open",
+      "issue": "WAR internals and cross-provider equivalence remain unproven. Test native pitching WAR and RA9-WAR separately."
+    },
+    {
+      "id": "HONORS",
+      "status": "partial",
+      "issue": "396 named conference award slots and 622 all-star entries matched. Other award codes, non-winning finishes and some historical definitions need dated evidence."
+    },
+    {
+      "id": "SEED",
+      "status": "partial",
+      "issue": "1974 deciding game and actual DCS opponents are verified. The tie-priority rule behind the 1975 NBC top seed remains undocumented."
+    },
+    {
+      "id": "MOVEMENT",
+      "status": "partial",
+      "issue": "Trade rows are identifiable. Exhaustiveness of signings, waivers, releases and promotions remains unverified."
+    },
+    {
+      "id": "PAGES",
+      "status": "partial",
+      "issue": "229 season-club contributor page references lack an individual profile in that annual archive. All participating IDs resolve in the master."
+    },
+    {
+      "id": "EVENTS",
+      "status": "partial",
+      "issue": "Official game boxes and log members exist. Individual event claims and narratives require the cited log and an eligible comparison universe."
+    },
+    {
+      "id": "AB81",
+      "status": "open",
+      "issue": "Current St. Louis and Houston player and game AB totals each exceed the corresponding team batting figure by two."
+    },
+    {
+      "id": "BATCH",
+      "status": "ongoing",
+      "issue": "Annual archive labels can contain later history. Enforce effective dates and rerun dependent checks on any changed source hash."
+    }
+  ],
+  "verification": {
+    "runtime": "3.12.6",
+    "files_fingerprinted": 221,
+    "algorithm": "SHA-256",
+    "replay": "Two standard-library programs rerun in a fresh directory. All seven delivered machine evidence files matched the final replay.",
+    "observed_replay_seconds": 28.5,
+    "claims": "Verified and derived results are in AUDIT.md and evidence. Pilot scores, weights, resource budgets and future structure in METHODOLOGY.md are proposals."
+  },
+  "next_gate": "Creator approval of the audit and methodology before Phase Two. A second approval follows the complete pilot before league-wide expansion.",
+  "artifacts": [
+    {
+      "path": "audits/2026-11-30_v1/AUDIT.md",
+      "bytes": 20886,
+      "sha256": "69b9ca719354271181f5dfd80180a22d7bb9b5167bc2a1b72c59e6df0773c1a0"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/award_crosschecks.csv",
+      "bytes": 36771,
+      "sha256": "7d105fa7def740dbc13a5aa54b0a539ef4c1a95e9f8c0131401beb7191de8975"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/current_1981_team_checks.csv",
+      "bytes": 589,
+      "sha256": "040c7bede26c3bd00049a5de7d518f602e3bb7c4cd6bd0f5123eb7bc0349f2b1"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/franchise_season_coverage.csv",
+      "bytes": 28708,
+      "sha256": "7f9fe3cc653b1f7caf4476cd491ead07ee330cb0c6c6af9fd6112efefa3f1564"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/input_fingerprints.csv",
+      "bytes": 25795,
+      "sha256": "af1f0d80f78026a117f3c216be145b2c1ed81f25fecbdfc11bc8b149f90871ee"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/regular_player_crosschecks.json",
+      "bytes": 8004,
+      "sha256": "3da4d72fefaca80ea00ccd43f576237921aaccb694cfc31c74fc380e03740f2e"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/source_inventory.csv",
+      "bytes": 1158,
+      "sha256": "e5fafc8760027f849be676df3227512037ee41f0f3ff562fe610ea1b4b8fa200"
+    },
+    {
+      "path": "audits/2026-11-30_v1/evidence/validation.json",
+      "bytes": 69791,
+      "sha256": "47ef43db71b95e90057fefe1c5dab07946b4a1b334d3c7690f806fdd35f6cddf"
+    },
+    {
+      "path": "audits/2026-11-30_v1/METHODOLOGY.md",
+      "bytes": 18008,
+      "sha256": "934408c9103182bb670689a8e480e812afca5b92a4192cc783f9d4e0343b5ad4"
+    },
+    {
+      "path": "audits/2026-11-30_v1/verify_audit.py",
+      "bytes": 34766,
+      "sha256": "00cb32bcdd63083623f8bbdc45e262e7c8bbcbdd832587fddbd3bb0857968c27"
+    },
+    {
+      "path": "audits/2026-11-30_v1/verify_regular_lines.py",
+      "bytes": 7235,
+      "sha256": "31e720c31f76cc823f12558e223f270092a78213fbfb53778c5084eb8abd30c5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2762,
+      "sha256": "956fc67d54b385366d7dca4b3576a42554cd88b32f8e913e0a67869ca9ab31f1"
+    }
+  ]
+}

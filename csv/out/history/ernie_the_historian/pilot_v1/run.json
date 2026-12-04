@@ -1,0 +1,42 @@
+{
+  "signature": "d17d270e8db98f65185d03d82d6b797788d02b37586789ee4bdd6dba73a7b286",
+  "stages": {
+    "foundation": {
+      "elapsed_seconds": 2.59,
+      "peak_process_working_set_bytes": 25878528,
+      "sha256": {
+        "data/history.sqlite": "39ffe6713f6b33a7054470ec8e8ff2ac464a5bc22a03162e9bd8a2e8a0b3e962"
+      }
+    },
+    "boards": {
+      "elapsed_seconds": 2.639,
+      "peak_process_working_set_bytes": 94162944,
+      "sha256": {
+        "data/extension_1981-08-30_boards.csv": "1e42b0546228bffa0cf089eef4f8e8ae24a45d24f6e6078f7ba19818f9819125",
+        "data/extension_1981-08-30_frozen_boards.csv": "9d72e567f509647e291c1d44340bbce5f8e10a6133cdffd2f7b986afb4c9a049",
+        "data/foundation_1980_boards.csv": "247fb90932a76ba2a8279e7cb8f70186f38ad5c509652570423864bfe1bccaaa",
+        "data/foundation_stress_tests.csv": "7c54ea8422e38679fae4c967a16ba85b7389fb6ade3f33cbbbe97fd3800d25af"
+      }
+    },
+    "verify_pilot": {
+      "elapsed_seconds": 22.752,
+      "peak_process_working_set_bytes": 236146688,
+      "sha256": {
+        "evidence/award_code_checks.csv": "310f2db236c4743e312a0f25ebace2576e267ee2b362c7c389a3cecc0a555b99",
+        "evidence/game_evidence.json": "c99dfd29dd4b04437328fc27cf4d82e1fda2d713cb1393418061d02d609e7493",
+        "evidence/marroquin.json": "4a847880a55454af0d64cc0ac4d0f0d46c7fb0d4d3588a417444752d6dcc906d",
+        "evidence/pilot_validation.json": "32ba67d52c5a346ece7f4a44084329580ac735b6ee67230775407c5c9bdabaab"
+      }
+    },
+    "pilot_tables": {
+      "elapsed_seconds": 0.092,
+      "peak_process_working_set_bytes": 29888512,
+      "sha256": {
+        "boards/chicago.md": "f950699a13d502522aa737e83b85e4ca20630b188fe9e6ca2e4f845ca371f62b",
+        "boards/houston.md": "f442df564be4f03fc241b58e6a52113e4a7720d612e7e8fecfb328063411dfb2",
+        "boards/philadelphia.md": "f05f301000c09926a31ac68beb5e238d4f3408962445646b4216a5bd5f07050a",
+        "evidence/editorial_decisions.csv": "c8d37dd7f3c31149304396e548dd76b6a7c9a10a1afb2757fa7c660b8c278b8f"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+ON DECK — MIAMI AT PHOENIX
+Music cue addendum · Quantum approved
+
+Music source
+Quantum by Black Scorpion Music · Pixabay ID 124117
+Original: E:\Pixabay Music\Broadcast Music\black-scorpion-music-quantum-124117.mp3
+Working copy: assets\music\black-scorpion-music-quantum-124117.mp3
+Duration: 4:01.006 decoded. The 3:17.463 provisional program can use one continuous excerpt from source time zero.
+SHA-256 for original and working copy: b0ef398c53b8e73625cc5817c8d322c2d5bea623115f7693d3f129b0f12cfce4
+
+Reference match
+The Baseball Observer A411 Trade Deadline.mp4 aligned at program 00:20, 00:50, 01:40 and 03:00 with the track near 00:18.688, 00:48.688, 01:38.688 and 02:58.686, respectively. Independent matches were found later in the body and at 20:17 in the closing section. Savage 125209 produced no consistent alignment.
+
+Opening sync · elapsed from WAV and music start
+The dominant measured pulse is about 126 BPM. Use the identified accents as starting points and verify against playback before committing keyframes. At the proposed 60 fps, the numbers in parentheses are approximate elapsed frames.
+
+00:00.000   Start Quantum on its own stereo track. Apply a short click-safe fade-in. Hold the ABL emblem.
+00:00.412   Optional first accent for the emblem reveal (frame 25).
+00:01.620   Start the lateral push into the existing gold On Deck title on the strong entrance accent (frame 97).
+00:04.330   Reveal the Miami–Phoenix lockup on the music accent (frame 260).
+00:05.930   Settle the graphic on the final pre-voice accent (frame 356). Begin the narration duck around 00:05.4, reaching the quieter level by the first subtitle at 00:06.030.
+
+Editable Fairlight mix · apply after production plan approval
+Place John’s centered narration on A1, Quantum on a separate stereo A2 marked MUSIC, and any approved replay effects on A3. Keep A2 as a single editable clip, with gain automation and handles. The original MP3 is the archival source and the verified working copy is the edit source.
+
+Set the voice first. Lower Quantum beneath it with a smooth automation ramp. Start about 12–18 dB below narration during the body and tune by ear, especially under player names and numbers. Keep short speech pauses at the body level to avoid pumping. Scoop the bed further for the walk-off or date-heavy cards if needed. The higher lead-in and closing levels should stay below the final peak ceiling.
+
+The last subtitle ends at 03:09.650. The measured quiet tail starts near 03:09.920. Lift the bed after the last word and bring in the final slate near 03:10. Start an eased fade around 03:14 and reach silence at the provisional endpoint, 03:17.463. Check the transition against picture and keep a short inaudible tail.
+
+Verify speech intelligibility, mono fold-down and final true peak. The earlier production plan’s provisional program target is approximately −16 LUFS integrated and at or below −1 dBTP, subject to delivery approval. Use program measurements after the mix, rather than interpreting the MP3 gain relative to the flattened reference as isolated stem levels.
