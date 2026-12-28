@@ -1,0 +1,4621 @@
+{
+  "1": {
+    "leads": {
+      "October honor": [
+        779,
+        302,
+        195
+      ],
+      "fielding honors": [
+        4570,
+        2173,
+        2191
+      ],
+      "relief specialist": [
+        6734,
+        955,
+        1087
+      ],
+      "early departure": [
+        302,
+        989,
+        2191
+      ],
+      "retired at capture": [
+        989,
+        2191,
+        195
+      ],
+      "no scored individual honor": [
+        2131,
+        4791,
+        302
+      ],
+      "one club season": [
+        1972,
+        3034,
+        1734
+      ],
+      "no October opportunity": [
+        1972,
+        3034,
+        1563
+      ]
+    },
+    "trade": [
+      12.6824,
+      68,
+      4791,
+      "1973-07-17",
+      4
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.3803,
+        "holders": [
+          [
+            1973,
+            779
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 195,
+        "holders": [
+          [
+            1975,
+            1052
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 36,
+        "holders": [
+          [
+            1976,
+            832
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 57,
+        "holders": [
+          [
+            1972,
+            977
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.9232,
+        "holders": [
+          [
+            1978,
+            3032
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 313,
+        "holders": [
+          [
+            1980,
+            6734
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 43,
+        "holders": [
+          [
+            1977,
+            6734
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 1045,
+        "value": 37,
+        "stat": "s",
+        "mark": 43,
+        "holders": [
+          [
+            1977,
+            6734
+          ]
+        ]
+      },
+      {
+        "pid": 1972,
+        "value": 121,
+        "stat": "h",
+        "mark": 195,
+        "holders": [
+          [
+            1975,
+            1052
+          ]
+        ]
+      },
+      {
+        "pid": 6734,
+        "value": 194,
+        "stat": "k",
+        "mark": 313,
+        "holders": [
+          [
+            1980,
+            6734
+          ]
+        ]
+      },
+      {
+        "pid": 2876,
+        "value": 13,
+        "stat": "hr",
+        "mark": 36,
+        "holders": [
+          [
+            1976,
+            832
+          ]
+        ]
+      },
+      {
+        "pid": 1697,
+        "value": 11,
+        "stat": "sb",
+        "mark": 57,
+        "holders": [
+          [
+            1972,
+            977
+          ]
+        ]
+      }
+    ]
+  },
+  "2": {
+    "leads": {
+      "October honor": [
+        2025,
+        2040,
+        1014
+      ],
+      "early departure": [
+        301,
+        331,
+        1615
+      ],
+      "retired at capture": [
+        301,
+        331,
+        1615
+      ],
+      "fielding honors": [
+        483,
+        1353,
+        430
+      ],
+      "relief specialist": [
+        5751,
+        536,
+        1533
+      ],
+      "no scored individual honor": [
+        398,
+        1440,
+        1615
+      ],
+      "one club season": [
+        1005,
+        4169,
+        2865
+      ],
+      "no October opportunity": [
+        890,
+        372,
+        744
+      ]
+    },
+    "trade": [
+      30.2496,
+      41,
+      398,
+      "1973-02-18",
+      4
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 9.9631,
+        "holders": [
+          [
+            1973,
+            301
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 183,
+        "holders": [
+          [
+            1979,
+            105
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 55,
+        "holders": [
+          [
+            1973,
+            301
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 60,
+        "holders": [
+          [
+            1976,
+            2025
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 8.997,
+        "holders": [
+          [
+            1980,
+            6730
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 320,
+        "holders": [
+          [
+            1979,
+            6730
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 45,
+        "holders": [
+          [
+            1980,
+            5751
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 5751,
+        "value": 34,
+        "stat": "s",
+        "mark": 45,
+        "holders": [
+          [
+            1980,
+            5751
+          ]
+        ]
+      },
+      {
+        "pid": 2025,
+        "value": 138,
+        "stat": "h",
+        "mark": 183,
+        "holders": [
+          [
+            1979,
+            105
+          ]
+        ]
+      },
+      {
+        "pid": 2025,
+        "value": 39,
+        "stat": "sb",
+        "mark": 60,
+        "holders": [
+          [
+            1976,
+            2025
+          ]
+        ]
+      },
+      {
+        "pid": 6730,
+        "value": 180,
+        "stat": "k",
+        "mark": 320,
+        "holders": [
+          [
+            1979,
+            6730
+          ]
+        ]
+      },
+      {
+        "pid": 4169,
+        "value": 13,
+        "stat": "hr",
+        "mark": 55,
+        "holders": [
+          [
+            1973,
+            301
+          ]
+        ]
+      }
+    ]
+  },
+  "3": {
+    "leads": {
+      "relief specialist": [
+        728,
+        44,
+        405
+      ],
+      "retired at capture": [
+        856,
+        379,
+        966
+      ],
+      "fielding honors": [
+        4545,
+        856,
+        479
+      ],
+      "October honor": [
+        25,
+        599,
+        877
+      ],
+      "early departure": [
+        379,
+        479,
+        1734
+      ],
+      "one club season": [
+        706,
+        140,
+        567
+      ],
+      "no October opportunity": [
+        7613,
+        785,
+        5557
+      ],
+      "no scored individual honor": [
+        5812,
+        7392,
+        966
+      ]
+    },
+    "trade": [
+      23.9569,
+      171,
+      4545,
+      "1974-12-02",
+      18
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.384,
+        "holders": [
+          [
+            1973,
+            739
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 184,
+        "holders": [
+          [
+            1975,
+            706
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 34,
+        "holders": [
+          [
+            1980,
+            785
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 53,
+        "holders": [
+          [
+            1972,
+            739
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.6311,
+        "holders": [
+          [
+            1975,
+            856
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 210,
+        "holders": [
+          [
+            1979,
+            7613
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 48,
+        "holders": [
+          [
+            1977,
+            728
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 9409,
+        "value": 49,
+        "stat": "sb",
+        "mark": 53,
+        "holders": [
+          [
+            1972,
+            739
+          ]
+        ]
+      },
+      {
+        "pid": 6333,
+        "value": 169,
+        "stat": "k",
+        "mark": 210,
+        "holders": [
+          [
+            1979,
+            7613
+          ]
+        ]
+      },
+      {
+        "pid": 4545,
+        "value": 147,
+        "stat": "h",
+        "mark": 184,
+        "holders": [
+          [
+            1975,
+            706
+          ]
+        ]
+      },
+      {
+        "pid": 4545,
+        "value": 22,
+        "stat": "hr",
+        "mark": 34,
+        "holders": [
+          [
+            1980,
+            785
+          ]
+        ]
+      },
+      {
+        "pid": 11341,
+        "value": 23,
+        "stat": "s",
+        "mark": 48,
+        "holders": [
+          [
+            1977,
+            728
+          ]
+        ]
+      }
+    ]
+  },
+  "4": {
+    "leads": {
+      "early departure": [
+        1433,
+        702,
+        1021
+      ],
+      "October honor": [
+        238,
+        2876,
+        4622
+      ],
+      "fielding honors": [
+        4691,
+        1131,
+        872
+      ],
+      "no October opportunity": [
+        1131,
+        702,
+        5136
+      ],
+      "no scored individual honor": [
+        5873,
+        6782,
+        1021
+      ],
+      "retired at capture": [
+        702,
+        1021,
+        835
+      ],
+      "relief specialist": [
+        8693,
+        1663,
+        5825
+      ],
+      "one club season": [
+        1857,
+        555,
+        1070
+      ]
+    },
+    "trade": [
+      3.9321,
+      71,
+      1021,
+      "1973-07-22",
+      13
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 3.7478,
+        "holders": [
+          [
+            1972,
+            238
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 156,
+        "holders": [
+          [
+            1976,
+            1021
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 24,
+        "holders": [
+          [
+            1980,
+            438
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 43,
+        "holders": [
+          [
+            1974,
+            872
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.7578,
+        "holders": [
+          [
+            1972,
+            1131
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 212,
+        "holders": [
+          [
+            1978,
+            5873
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 38,
+        "holders": [
+          [
+            1978,
+            4622
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 7537,
+        "value": 135,
+        "stat": "h",
+        "mark": 156,
+        "holders": [
+          [
+            1976,
+            1021
+          ]
+        ]
+      },
+      {
+        "pid": 5873,
+        "value": 164,
+        "stat": "k",
+        "mark": 212,
+        "holders": [
+          [
+            1978,
+            5873
+          ]
+        ]
+      },
+      {
+        "pid": 841,
+        "value": 16,
+        "stat": "hr",
+        "mark": 24,
+        "holders": [
+          [
+            1980,
+            438
+          ]
+        ]
+      },
+      {
+        "pid": 4691,
+        "value": 27,
+        "stat": "sb",
+        "mark": 43,
+        "holders": [
+          [
+            1974,
+            872
+          ]
+        ]
+      },
+      {
+        "pid": 716,
+        "value": 17,
+        "stat": "s",
+        "mark": 38,
+        "holders": [
+          [
+            1978,
+            4622
+          ]
+        ]
+      }
+    ]
+  },
+  "5": {
+    "leads": {
+      "early departure": [
+        968,
+        93,
+        768
+      ],
+      "retired at capture": [
+        365,
+        968,
+        93
+      ],
+      "October honor": [
+        926,
+        1857
+      ],
+      "relief specialist": [
+        1490,
+        677,
+        817
+      ],
+      "one club season": [
+        736,
+        2135,
+        242
+      ],
+      "fielding honors": [
+        5981,
+        736
+      ],
+      "no October opportunity": [
+        768,
+        166,
+        34
+      ],
+      "no scored individual honor": [
+        365,
+        1184,
+        83
+      ]
+    },
+    "trade": [
+      21.747899999999998,
+      43,
+      365,
+      "1973-02-24",
+      12
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.1834,
+        "holders": [
+          [
+            1977,
+            914
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 194,
+        "holders": [
+          [
+            1974,
+            926
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 42,
+        "holders": [
+          [
+            1977,
+            914
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 44,
+        "holders": [
+          [
+            1975,
+            5870
+          ],
+          [
+            1976,
+            5870
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 6.3482,
+        "holders": [
+          [
+            1978,
+            365
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 224,
+        "holders": [
+          [
+            1979,
+            7361
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 43,
+        "holders": [
+          [
+            1975,
+            1490
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 2135,
+        "value": 148,
+        "stat": "k",
+        "mark": 224,
+        "holders": [
+          [
+            1979,
+            7361
+          ]
+        ]
+      },
+      {
+        "pid": 2865,
+        "value": 26,
+        "stat": "s",
+        "mark": 43,
+        "holders": [
+          [
+            1975,
+            1490
+          ]
+        ]
+      },
+      {
+        "pid": 4854,
+        "value": 114,
+        "stat": "h",
+        "mark": 194,
+        "holders": [
+          [
+            1974,
+            926
+          ]
+        ]
+      },
+      {
+        "pid": 4648,
+        "value": 19,
+        "stat": "sb",
+        "mark": 44,
+        "holders": [
+          [
+            1975,
+            5870
+          ],
+          [
+            1976,
+            5870
+          ]
+        ]
+      },
+      {
+        "pid": 649,
+        "value": 10,
+        "stat": "hr",
+        "mark": 42,
+        "holders": [
+          [
+            1977,
+            914
+          ]
+        ]
+      }
+    ]
+  },
+  "6": {
+    "leads": {
+      "relief specialist": [
+        6048,
+        999,
+        4448
+      ],
+      "no October opportunity": [
+        2279,
+        1309,
+        734
+      ],
+      "fielding honors": [
+        286,
+        2279,
+        7568
+      ],
+      "no scored individual honor": [
+        8725,
+        1906,
+        6845
+      ],
+      "early departure": [
+        734,
+        271,
+        603
+      ],
+      "retired at capture": [
+        734,
+        271,
+        603
+      ],
+      "one club season": [
+        969,
+        8635,
+        1834
+      ]
+    },
+    "trade": [
+      11.26,
+      162,
+      148,
+      "1974-11-03",
+      11
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 6.155,
+        "holders": [
+          [
+            1980,
+            5463
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 181,
+        "holders": [
+          [
+            1976,
+            5078
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 31,
+        "holders": [
+          [
+            1973,
+            734
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 90,
+        "holders": [
+          [
+            1975,
+            5078
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.302,
+        "holders": [
+          [
+            1980,
+            8725
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 262,
+        "holders": [
+          [
+            1980,
+            8725
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 41,
+        "holders": [
+          [
+            1980,
+            6048
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 7208,
+        "value": 137,
+        "stat": "h",
+        "mark": 181,
+        "holders": [
+          [
+            1976,
+            5078
+          ]
+        ]
+      },
+      {
+        "pid": 6048,
+        "value": 31,
+        "stat": "s",
+        "mark": 41,
+        "holders": [
+          [
+            1980,
+            6048
+          ]
+        ]
+      },
+      {
+        "pid": 5463,
+        "value": 20,
+        "stat": "hr",
+        "mark": 31,
+        "holders": [
+          [
+            1973,
+            734
+          ]
+        ]
+      },
+      {
+        "pid": 8725,
+        "value": 163,
+        "stat": "k",
+        "mark": 262,
+        "holders": [
+          [
+            1980,
+            8725
+          ]
+        ]
+      },
+      {
+        "pid": 5735,
+        "value": 29,
+        "stat": "sb",
+        "mark": 90,
+        "holders": [
+          [
+            1975,
+            5078
+          ]
+        ]
+      }
+    ]
+  },
+  "7": {
+    "leads": {
+      "fielding honors": [
+        2178,
+        1217,
+        201
+      ],
+      "one club season": [
+        969,
+        967,
+        860
+      ],
+      "no October opportunity": [
+        2614,
+        4,
+        969
+      ],
+      "no scored individual honor": [
+        1697,
+        1839,
+        253
+      ],
+      "early departure": [
+        253,
+        2084,
+        1422
+      ],
+      "retired at capture": [
+        253,
+        2084,
+        860
+      ],
+      "relief specialist": [
+        4,
+        5041,
+        1836
+      ]
+    },
+    "trade": [
+      9.1971,
+      146,
+      294,
+      "1974-07-20",
+      5
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 10.0969,
+        "holders": [
+          [
+            1974,
+            2178
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 182,
+        "holders": [
+          [
+            1974,
+            2178
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 44,
+        "holders": [
+          [
+            1976,
+            294
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 38,
+        "holders": [
+          [
+            1976,
+            2178
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.2017,
+        "holders": [
+          [
+            1975,
+            2135
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 189,
+        "holders": [
+          [
+            1976,
+            1380
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 34,
+        "holders": [
+          [
+            1980,
+            486
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 6504,
+        "value": 139,
+        "stat": "h",
+        "mark": 182,
+        "holders": [
+          [
+            1974,
+            2178
+          ]
+        ]
+      },
+      {
+        "pid": 5041,
+        "value": 114,
+        "stat": "k",
+        "mark": 189,
+        "holders": [
+          [
+            1976,
+            1380
+          ]
+        ]
+      },
+      {
+        "pid": 504,
+        "value": 17,
+        "stat": "s",
+        "mark": 34,
+        "holders": [
+          [
+            1980,
+            486
+          ]
+        ]
+      },
+      {
+        "pid": 5085,
+        "value": 14,
+        "stat": "hr",
+        "mark": 44,
+        "holders": [
+          [
+            1976,
+            294
+          ]
+        ]
+      },
+      {
+        "pid": 4595,
+        "value": 11,
+        "stat": "sb",
+        "mark": 38,
+        "holders": [
+          [
+            1976,
+            2178
+          ]
+        ]
+      }
+    ]
+  },
+  "8": {
+    "leads": {
+      "October honor": [
+        4573,
+        1006
+      ],
+      "retired at capture": [
+        257,
+        1006,
+        1002
+      ],
+      "fielding honors": [
+        2039,
+        5907,
+        969
+      ],
+      "no October opportunity": [
+        1656,
+        690,
+        5311
+      ],
+      "early departure": [
+        257,
+        358,
+        1002
+      ],
+      "one club season": [
+        690,
+        977,
+        137
+      ],
+      "no scored individual honor": [
+        358,
+        1540,
+        5683
+      ],
+      "relief specialist": [
+        5311,
+        1212,
+        1045
+      ]
+    },
+    "trade": [
+      19.299400000000002,
+      77,
+      4573,
+      "1973-07-27",
+      14
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.2778,
+        "holders": [
+          [
+            1977,
+            4573
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 181,
+        "holders": [
+          [
+            1977,
+            4573
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 33,
+        "holders": [
+          [
+            1974,
+            257
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 45,
+        "holders": [
+          [
+            1978,
+            7350
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.4429,
+        "holders": [
+          [
+            1978,
+            1656
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 187,
+        "holders": [
+          [
+            1972,
+            1086
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 46,
+        "holders": [
+          [
+            1980,
+            4552
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 1005,
+        "value": 163,
+        "stat": "h",
+        "mark": 181,
+        "holders": [
+          [
+            1977,
+            4573
+          ]
+        ]
+      },
+      {
+        "pid": 4645,
+        "value": 139,
+        "stat": "k",
+        "mark": 187,
+        "holders": [
+          [
+            1972,
+            1086
+          ]
+        ]
+      },
+      {
+        "pid": 7350,
+        "value": 33,
+        "stat": "sb",
+        "mark": 45,
+        "holders": [
+          [
+            1978,
+            7350
+          ]
+        ]
+      },
+      {
+        "pid": 1005,
+        "value": 22,
+        "stat": "hr",
+        "mark": 33,
+        "holders": [
+          [
+            1974,
+            257
+          ]
+        ]
+      },
+      {
+        "pid": 7943,
+        "value": 19,
+        "stat": "s",
+        "mark": 46,
+        "holders": [
+          [
+            1980,
+            4552
+          ]
+        ]
+      }
+    ]
+  },
+  "9": {
+    "leads": {
+      "no October opportunity": [
+        1656,
+        361,
+        1184
+      ],
+      "one club season": [
+        607,
+        5683,
+        252
+      ],
+      "early departure": [
+        2996,
+        1008,
+        4598
+      ],
+      "retired at capture": [
+        2996,
+        1008,
+        5683
+      ],
+      "fielding honors": [
+        261,
+        2996,
+        1087
+      ],
+      "relief specialist": [
+        3973,
+        3805,
+        5158
+      ],
+      "no scored individual honor": [
+        1987,
+        1184,
+        5928
+      ]
+    },
+    "trade": [
+      12.8906,
+      19,
+      4522,
+      "1972-12-11",
+      8
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.8553,
+        "holders": [
+          [
+            1972,
+            607
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 163,
+        "holders": [
+          [
+            1980,
+            4922
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 29,
+        "holders": [
+          [
+            1972,
+            832
+          ],
+          [
+            1980,
+            4922
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 29,
+        "holders": [
+          [
+            1978,
+            4692
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 6.07,
+        "holders": [
+          [
+            1979,
+            4719
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 258,
+        "holders": [
+          [
+            1980,
+            8027
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 35,
+        "holders": [
+          [
+            1977,
+            3973
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 4922,
+        "value": 135,
+        "stat": "h",
+        "mark": 163,
+        "holders": [
+          [
+            1980,
+            4922
+          ]
+        ]
+      },
+      {
+        "pid": 1239,
+        "value": 28,
+        "stat": "s",
+        "mark": 35,
+        "holders": [
+          [
+            1977,
+            3973
+          ]
+        ]
+      },
+      {
+        "pid": 8027,
+        "value": 178,
+        "stat": "k",
+        "mark": 258,
+        "holders": [
+          [
+            1980,
+            8027
+          ]
+        ]
+      },
+      {
+        "pid": 4922,
+        "value": 19,
+        "stat": "hr",
+        "mark": 29,
+        "holders": [
+          [
+            1972,
+            832
+          ],
+          [
+            1980,
+            4922
+          ]
+        ]
+      },
+      {
+        "pid": 5893,
+        "value": 17,
+        "stat": "sb",
+        "mark": 29,
+        "holders": [
+          [
+            1978,
+            4692
+          ]
+        ]
+      }
+    ]
+  },
+  "10": {
+    "leads": {
+      "October honor": [
+        160,
+        840
+      ],
+      "early departure": [
+        186,
+        840,
+        1051
+      ],
+      "retired at capture": [
+        186,
+        803,
+        840
+      ],
+      "fielding honors": [
+        186,
+        827,
+        879
+      ],
+      "relief specialist": [
+        4677,
+        847,
+        137
+      ],
+      "one club season": [
+        860,
+        8897,
+        673
+      ],
+      "no October opportunity": [
+        8036,
+        832,
+        5575
+      ],
+      "no scored individual honor": [
+        4169,
+        2537,
+        8036
+      ]
+    },
+    "trade": [
+      12.3859,
+      184,
+      2381,
+      "1974-12-14",
+      8
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 6.6053,
+        "holders": [
+          [
+            1979,
+            4707
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 185,
+        "holders": [
+          [
+            1974,
+            827
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 42,
+        "holders": [
+          [
+            1977,
+            832
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 41,
+        "holders": [
+          [
+            1972,
+            334
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.2674,
+        "holders": [
+          [
+            1972,
+            186
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 246,
+        "holders": [
+          [
+            1980,
+            5575
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 30,
+        "holders": [
+          [
+            1974,
+            847
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 5575,
+        "value": 204,
+        "stat": "k",
+        "mark": 246,
+        "holders": [
+          [
+            1980,
+            5575
+          ]
+        ]
+      },
+      {
+        "pid": 8897,
+        "value": 146,
+        "stat": "h",
+        "mark": 185,
+        "holders": [
+          [
+            1974,
+            827
+          ]
+        ]
+      },
+      {
+        "pid": 4707,
+        "value": 27,
+        "stat": "hr",
+        "mark": 42,
+        "holders": [
+          [
+            1977,
+            832
+          ]
+        ]
+      },
+      {
+        "pid": 9346,
+        "value": 19,
+        "stat": "s",
+        "mark": 30,
+        "holders": [
+          [
+            1974,
+            847
+          ]
+        ]
+      },
+      {
+        "pid": 8897,
+        "value": 18,
+        "stat": "sb",
+        "mark": 41,
+        "holders": [
+          [
+            1972,
+            334
+          ]
+        ]
+      }
+    ]
+  },
+  "11": {
+    "leads": {
+      "early departure": [
+        319,
+        381,
+        1630
+      ],
+      "retired at capture": [
+        319,
+        381,
+        1630
+      ],
+      "no October opportunity": [
+        319,
+        381,
+        2051
+      ],
+      "fielding honors": [
+        1630,
+        1595,
+        2051
+      ],
+      "relief specialist": [
+        1406,
+        536,
+        6159
+      ],
+      "one club season": [
+        59,
+        724,
+        675
+      ],
+      "no scored individual honor": [
+        4786,
+        1236,
+        1406
+      ]
+    },
+    "trade": [
+      5.4422,
+      75,
+      1588,
+      "1973-07-26",
+      13
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.191,
+        "holders": [
+          [
+            1974,
+            381
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 186,
+        "holders": [
+          [
+            1978,
+            4495
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 35,
+        "holders": [
+          [
+            1974,
+            381
+          ],
+          [
+            1974,
+            914
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 50,
+        "holders": [
+          [
+            1973,
+            2051
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.8485,
+        "holders": [
+          [
+            1974,
+            319
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 206,
+        "holders": [
+          [
+            1974,
+            1588
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 21,
+        "holders": [
+          [
+            1976,
+            536
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 5899,
+        "value": 26,
+        "stat": "s",
+        "mark": 21,
+        "holders": [
+          [
+            1976,
+            536
+          ]
+        ]
+      },
+      {
+        "pid": 6956,
+        "value": 176,
+        "stat": "h",
+        "mark": 186,
+        "holders": [
+          [
+            1978,
+            4495
+          ]
+        ]
+      },
+      {
+        "pid": 8698,
+        "value": 138,
+        "stat": "k",
+        "mark": 206,
+        "holders": [
+          [
+            1974,
+            1588
+          ]
+        ]
+      },
+      {
+        "pid": 6450,
+        "value": 12,
+        "stat": "hr",
+        "mark": 35,
+        "holders": [
+          [
+            1974,
+            381
+          ],
+          [
+            1974,
+            914
+          ]
+        ]
+      },
+      {
+        "pid": 6450,
+        "value": 9,
+        "stat": "sb",
+        "mark": 50,
+        "holders": [
+          [
+            1973,
+            2051
+          ]
+        ]
+      }
+    ]
+  },
+  "12": {
+    "leads": {
+      "October honor": [
+        8025,
+        31,
+        4347
+      ],
+      "fielding honors": [
+        196,
+        1736,
+        5044
+      ],
+      "early departure": [
+        995,
+        1736,
+        966
+      ],
+      "retired at capture": [
+        995,
+        1736,
+        966
+      ],
+      "relief specialist": [
+        8125,
+        1262,
+        728
+      ],
+      "no scored individual honor": [
+        2439,
+        3086,
+        1615
+      ],
+      "one club season": [
+        988,
+        748,
+        365
+      ],
+      "no October opportunity": [
+        53,
+        1013,
+        2132
+      ]
+    },
+    "trade": [
+      3.6969000000000003,
+      427,
+      4549,
+      "1978-12-10",
+      16
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 6.7467,
+        "holders": [
+          [
+            1978,
+            8025
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 201,
+        "holders": [
+          [
+            1972,
+            966
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 36,
+        "holders": [
+          [
+            1973,
+            748
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 76,
+        "holders": [
+          [
+            1973,
+            2901
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.5666,
+        "holders": [
+          [
+            1973,
+            995
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 254,
+        "holders": [
+          [
+            1980,
+            4518
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 35,
+        "holders": [
+          [
+            1980,
+            4663
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 8125,
+        "value": 202,
+        "stat": "k",
+        "mark": 254,
+        "holders": [
+          [
+            1980,
+            4518
+          ]
+        ]
+      },
+      {
+        "pid": 4868,
+        "value": 27,
+        "stat": "s",
+        "mark": 35,
+        "holders": [
+          [
+            1980,
+            4663
+          ]
+        ]
+      },
+      {
+        "pid": 5585,
+        "value": 136,
+        "stat": "h",
+        "mark": 201,
+        "holders": [
+          [
+            1972,
+            966
+          ]
+        ]
+      },
+      {
+        "pid": 8025,
+        "value": 20,
+        "stat": "hr",
+        "mark": 36,
+        "holders": [
+          [
+            1973,
+            748
+          ]
+        ]
+      },
+      {
+        "pid": 4627,
+        "value": 13,
+        "stat": "sb",
+        "mark": 76,
+        "holders": [
+          [
+            1973,
+            2901
+          ]
+        ]
+      }
+    ]
+  },
+  "13": {
+    "leads": {
+      "early departure": [
+        425,
+        71,
+        1041
+      ],
+      "retired at capture": [
+        425,
+        1434,
+        71
+      ],
+      "October honor": [
+        71,
+        303,
+        874
+      ],
+      "no October opportunity": [
+        6906,
+        4830,
+        1335
+      ],
+      "fielding honors": [
+        2026,
+        286,
+        2293
+      ],
+      "relief specialist": [
+        4830,
+        53,
+        716
+      ],
+      "one club season": [
+        373,
+        122,
+        1014
+      ],
+      "no scored individual honor": [
+        1041,
+        4632,
+        1588
+      ]
+    },
+    "trade": [
+      15.6456,
+      123,
+      1733,
+      "1974-06-08",
+      17
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.1957,
+        "holders": [
+          [
+            1980,
+            6906
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 172,
+        "holders": [
+          [
+            1972,
+            874
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 36,
+        "holders": [
+          [
+            1974,
+            425
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 32,
+        "holders": [
+          [
+            1972,
+            1151
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.6043,
+        "holders": [
+          [
+            1974,
+            812
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 163,
+        "holders": [
+          [
+            1976,
+            1335
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 42,
+        "holders": [
+          [
+            1978,
+            716
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 122,
+        "value": 142,
+        "stat": "h",
+        "mark": 172,
+        "holders": [
+          [
+            1972,
+            874
+          ]
+        ]
+      },
+      {
+        "pid": 1733,
+        "value": 134,
+        "stat": "k",
+        "mark": 163,
+        "holders": [
+          [
+            1976,
+            1335
+          ]
+        ]
+      },
+      {
+        "pid": 6049,
+        "value": 19,
+        "stat": "hr",
+        "mark": 36,
+        "holders": [
+          [
+            1974,
+            425
+          ]
+        ]
+      },
+      {
+        "pid": 1386,
+        "value": 18,
+        "stat": "s",
+        "mark": 42,
+        "holders": [
+          [
+            1978,
+            716
+          ]
+        ]
+      },
+      {
+        "pid": 6906,
+        "value": 13,
+        "stat": "sb",
+        "mark": 32,
+        "holders": [
+          [
+            1972,
+            1151
+          ]
+        ]
+      }
+    ]
+  },
+  "14": {
+    "leads": {
+      "fielding honors": [
+        988,
+        609,
+        5798
+      ],
+      "October honor": [
+        977
+      ],
+      "one club season": [
+        1054,
+        25,
+        674
+      ],
+      "early departure": [
+        213,
+        988,
+        140
+      ],
+      "retired at capture": [
+        213,
+        988,
+        659
+      ],
+      "no scored individual honor": [
+        851,
+        7584,
+        4409
+      ],
+      "no October opportunity": [
+        659,
+        140,
+        451
+      ],
+      "relief specialist": [
+        4409,
+        140,
+        1537
+      ]
+    },
+    "trade": [
+      28.2452,
+      66,
+      851,
+      "1973-07-12",
+      21
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 11.439,
+        "holders": [
+          [
+            1977,
+            609
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 196,
+        "holders": [
+          [
+            1974,
+            1021
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 35,
+        "holders": [
+          [
+            1972,
+            609
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 50,
+        "holders": [
+          [
+            1972,
+            122
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.9643,
+        "holders": [
+          [
+            1980,
+            7584
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 286,
+        "holders": [
+          [
+            1980,
+            5798
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 39,
+        "holders": [
+          [
+            1976,
+            1537
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 5590,
+        "value": 145,
+        "stat": "h",
+        "mark": 196,
+        "holders": [
+          [
+            1974,
+            1021
+          ]
+        ]
+      },
+      {
+        "pid": 2178,
+        "value": 35,
+        "stat": "sb",
+        "mark": 50,
+        "holders": [
+          [
+            1972,
+            122
+          ]
+        ]
+      },
+      {
+        "pid": 7584,
+        "value": 173,
+        "stat": "k",
+        "mark": 286,
+        "holders": [
+          [
+            1980,
+            5798
+          ]
+        ]
+      },
+      {
+        "pid": 5798,
+        "value": 19,
+        "stat": "s",
+        "mark": 39,
+        "holders": [
+          [
+            1976,
+            1537
+          ]
+        ]
+      },
+      {
+        "pid": 609,
+        "value": 15,
+        "stat": "hr",
+        "mark": 35,
+        "holders": [
+          [
+            1972,
+            609
+          ]
+        ]
+      }
+    ]
+  },
+  "15": {
+    "leads": {
+      "October honor": [
+        949,
+        704,
+        2144
+      ],
+      "fielding honors": [
+        704,
+        564,
+        741
+      ],
+      "relief specialist": [
+        321,
+        2284,
+        811
+      ],
+      "early departure": [
+        857,
+        1382,
+        1335
+      ],
+      "retired at capture": [
+        857,
+        1382,
+        1335
+      ],
+      "no scored individual honor": [
+        4422,
+        6644,
+        1323
+      ],
+      "one club season": [
+        4381,
+        840,
+        255
+      ],
+      "no October opportunity": [
+        4381,
+        536,
+        7955
+      ]
+    },
+    "trade": [
+      28.3213,
+      179,
+      622,
+      "1974-12-13",
+      24
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.8896,
+        "holders": [
+          [
+            1979,
+            564
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 195,
+        "holders": [
+          [
+            1979,
+            706
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 33,
+        "holders": [
+          [
+            1974,
+            301
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 53,
+        "holders": [
+          [
+            1972,
+            564
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.5992,
+        "holders": [
+          [
+            1979,
+            949
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 212,
+        "holders": [
+          [
+            1979,
+            949
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 38,
+        "holders": [
+          [
+            1978,
+            1490
+          ],
+          [
+            1979,
+            577
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 564,
+        "value": 52,
+        "stat": "sb",
+        "mark": 53,
+        "holders": [
+          [
+            1972,
+            564
+          ]
+        ]
+      },
+      {
+        "pid": 8732,
+        "value": 127,
+        "stat": "h",
+        "mark": 195,
+        "holders": [
+          [
+            1979,
+            706
+          ]
+        ]
+      },
+      {
+        "pid": 8707,
+        "value": 134,
+        "stat": "k",
+        "mark": 212,
+        "holders": [
+          [
+            1979,
+            949
+          ]
+        ]
+      },
+      {
+        "pid": 2144,
+        "value": 18,
+        "stat": "hr",
+        "mark": 33,
+        "holders": [
+          [
+            1974,
+            301
+          ]
+        ]
+      },
+      {
+        "pid": 4921,
+        "value": 15,
+        "stat": "s",
+        "mark": 38,
+        "holders": [
+          [
+            1978,
+            1490
+          ],
+          [
+            1979,
+            577
+          ]
+        ]
+      }
+    ]
+  },
+  "16": {
+    "leads": {
+      "no October opportunity": [
+        812,
+        1057,
+        1
+      ],
+      "early departure": [
+        932,
+        419,
+        606
+      ],
+      "retired at capture": [
+        932,
+        419,
+        606
+      ],
+      "fielding honors": [
+        827,
+        4549,
+        2089
+      ],
+      "relief specialist": [
+        5895,
+        90,
+        368
+      ],
+      "one club season": [
+        816,
+        2865,
+        9363
+      ],
+      "no scored individual honor": [
+        1972,
+        4738,
+        860
+      ]
+    },
+    "trade": [
+      9.1874,
+      255,
+      4738,
+      "1975-12-15",
+      1
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.7559,
+        "holders": [
+          [
+            1979,
+            1057
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 204,
+        "holders": [
+          [
+            1972,
+            932
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 35,
+        "holders": [
+          [
+            1973,
+            419
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 45,
+        "holders": [
+          [
+            1975,
+            346
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.0092,
+        "holders": [
+          [
+            1973,
+            679
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 137,
+        "holders": [
+          [
+            1979,
+            1
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 38,
+        "holders": [
+          [
+            1977,
+            5895
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 1057,
+        "value": 46,
+        "stat": "sb",
+        "mark": 45,
+        "holders": [
+          [
+            1975,
+            346
+          ]
+        ]
+      },
+      {
+        "pid": 6643,
+        "value": 135,
+        "stat": "k",
+        "mark": 137,
+        "holders": [
+          [
+            1979,
+            1
+          ]
+        ]
+      },
+      {
+        "pid": 5914,
+        "value": 154,
+        "stat": "h",
+        "mark": 204,
+        "holders": [
+          [
+            1972,
+            932
+          ]
+        ]
+      },
+      {
+        "pid": 1788,
+        "value": 25,
+        "stat": "s",
+        "mark": 38,
+        "holders": [
+          [
+            1977,
+            5895
+          ]
+        ]
+      },
+      {
+        "pid": 9363,
+        "value": 18,
+        "stat": "hr",
+        "mark": 35,
+        "holders": [
+          [
+            1973,
+            419
+          ]
+        ]
+      }
+    ]
+  },
+  "17": {
+    "leads": {
+      "October honor": [
+        923
+      ],
+      "relief specialist": [
+        6052,
+        682,
+        4907
+      ],
+      "no scored individual honor": [
+        2614,
+        3978,
+        682
+      ],
+      "early departure": [
+        2809,
+        1823,
+        1013
+      ],
+      "retired at capture": [
+        1823,
+        1013,
+        849
+      ],
+      "fielding honors": [
+        1823,
+        2809,
+        1733
+      ],
+      "one club season": [
+        387,
+        9399,
+        926
+      ],
+      "no October opportunity": [
+        4907,
+        1039,
+        2132
+      ]
+    },
+    "trade": [
+      2.4408000000000003,
+      441,
+      6066,
+      "1978-12-27",
+      7
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.7961,
+        "holders": [
+          [
+            1975,
+            883
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 192,
+        "holders": [
+          [
+            1972,
+            926
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 33,
+        "holders": [
+          [
+            1974,
+            923
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 38,
+        "holders": [
+          [
+            1979,
+            5257
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 9.8915,
+        "holders": [
+          [
+            1980,
+            8003
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 288,
+        "holders": [
+          [
+            1980,
+            8003
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 36,
+        "holders": [
+          [
+            1978,
+            682
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 8713,
+        "value": 35,
+        "stat": "s",
+        "mark": 36,
+        "holders": [
+          [
+            1978,
+            682
+          ]
+        ]
+      },
+      {
+        "pid": 9399,
+        "value": 27,
+        "stat": "sb",
+        "mark": 38,
+        "holders": [
+          [
+            1979,
+            5257
+          ]
+        ]
+      },
+      {
+        "pid": 8003,
+        "value": 184,
+        "stat": "k",
+        "mark": 288,
+        "holders": [
+          [
+            1980,
+            8003
+          ]
+        ]
+      },
+      {
+        "pid": 923,
+        "value": 121,
+        "stat": "h",
+        "mark": 192,
+        "holders": [
+          [
+            1972,
+            926
+          ]
+        ]
+      },
+      {
+        "pid": 923,
+        "value": 17,
+        "stat": "hr",
+        "mark": 33,
+        "holders": [
+          [
+            1974,
+            923
+          ]
+        ]
+      }
+    ]
+  },
+  "18": {
+    "leads": {
+      "fielding honors": [
+        4701,
+        884,
+        3743
+      ],
+      "no scored individual honor": [
+        726,
+        5811,
+        111
+      ],
+      "one club season": [
+        1309,
+        803,
+        294
+      ],
+      "no October opportunity": [
+        1309,
+        803,
+        294
+      ],
+      "early departure": [
+        588,
+        1432,
+        175
+      ],
+      "retired at capture": [
+        1432,
+        803,
+        175
+      ],
+      "relief specialist": [
+        1432,
+        1812,
+        5208
+      ],
+      "October honor": [
+        121
+      ]
+    },
+    "trade": [
+      4.8974,
+      178,
+      1309,
+      "1974-12-12",
+      6
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.6257,
+        "holders": [
+          [
+            1974,
+            1057
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 199,
+        "holders": [
+          [
+            1975,
+            111
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 55,
+        "holders": [
+          [
+            1976,
+            2955
+          ],
+          [
+            1977,
+            2955
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 45,
+        "holders": [
+          [
+            1973,
+            1057
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.8788,
+        "holders": [
+          [
+            1978,
+            5811
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 189,
+        "holders": [
+          [
+            1978,
+            5811
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 21,
+        "holders": [
+          [
+            1978,
+            5208
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 1815,
+        "value": 19,
+        "stat": "s",
+        "mark": 21,
+        "holders": [
+          [
+            1978,
+            5208
+          ]
+        ]
+      },
+      {
+        "pid": 2955,
+        "value": 42,
+        "stat": "hr",
+        "mark": 55,
+        "holders": [
+          [
+            1976,
+            2955
+          ],
+          [
+            1977,
+            2955
+          ]
+        ]
+      },
+      {
+        "pid": 726,
+        "value": 142,
+        "stat": "k",
+        "mark": 189,
+        "holders": [
+          [
+            1978,
+            5811
+          ]
+        ]
+      },
+      {
+        "pid": 7585,
+        "value": 128,
+        "stat": "h",
+        "mark": 199,
+        "holders": [
+          [
+            1975,
+            111
+          ]
+        ]
+      },
+      {
+        "pid": 6752,
+        "value": 22,
+        "stat": "sb",
+        "mark": 45,
+        "holders": [
+          [
+            1973,
+            1057
+          ]
+        ]
+      }
+    ]
+  },
+  "19": {
+    "leads": {
+      "no October opportunity": [
+        6733,
+        5832,
+        1788
+      ],
+      "retired at capture": [
+        616,
+        1456,
+        373
+      ],
+      "early departure": [
+        1456,
+        373,
+        1796
+      ],
+      "fielding honors": [
+        373,
+        837,
+        1076
+      ],
+      "one club season": [
+        1162,
+        747,
+        33
+      ],
+      "relief specialist": [
+        2036,
+        1788,
+        270
+      ],
+      "no scored individual honor": [
+        1732,
+        1990,
+        2036
+      ]
+    },
+    "trade": [
+      12.6871,
+      29,
+      1456,
+      "1972-12-29",
+      20
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 8.5358,
+        "holders": [
+          [
+            1973,
+            785
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 199,
+        "holders": [
+          [
+            1972,
+            747
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 40,
+        "holders": [
+          [
+            1973,
+            616
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 49,
+        "holders": [
+          [
+            1972,
+            837
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.5855,
+        "holders": [
+          [
+            1978,
+            6733
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 302,
+        "holders": [
+          [
+            1979,
+            5832
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 25,
+        "holders": [
+          [
+            1980,
+            1788
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 7,
+        "value": 27,
+        "stat": "s",
+        "mark": 25,
+        "holders": [
+          [
+            1980,
+            1788
+          ]
+        ]
+      },
+      {
+        "pid": 5832,
+        "value": 213,
+        "stat": "k",
+        "mark": 302,
+        "holders": [
+          [
+            1979,
+            5832
+          ]
+        ]
+      },
+      {
+        "pid": 6680,
+        "value": 137,
+        "stat": "h",
+        "mark": 199,
+        "holders": [
+          [
+            1972,
+            747
+          ]
+        ]
+      },
+      {
+        "pid": 785,
+        "value": 24,
+        "stat": "hr",
+        "mark": 40,
+        "holders": [
+          [
+            1973,
+            616
+          ]
+        ]
+      },
+      {
+        "pid": 6834,
+        "value": 8,
+        "stat": "sb",
+        "mark": 49,
+        "holders": [
+          [
+            1972,
+            837
+          ]
+        ]
+      }
+    ]
+  },
+  "20": {
+    "leads": {
+      "fielding honors": [
+        2816,
+        1176,
+        1321
+      ],
+      "no October opportunity": [
+        1,
+        499,
+        939
+      ],
+      "early departure": [
+        499,
+        939,
+        1321
+      ],
+      "retired at capture": [
+        499,
+        939,
+        1176
+      ],
+      "relief specialist": [
+        724,
+        1687,
+        577
+      ],
+      "no scored individual honor": [
+        499,
+        6693,
+        6706
+      ],
+      "one club season": [
+        2026,
+        1456,
+        1732
+      ]
+    },
+    "trade": [
+      20.6151,
+      169,
+      4943,
+      "1974-11-28",
+      8
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.8916,
+        "holders": [
+          [
+            1975,
+            841
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 210,
+        "holders": [
+          [
+            1972,
+            706
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 42,
+        "holders": [
+          [
+            1975,
+            841
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 26,
+        "holders": [
+          [
+            1972,
+            62
+          ],
+          [
+            1978,
+            292
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.7267,
+        "holders": [
+          [
+            1972,
+            939
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 167,
+        "holders": [
+          [
+            1976,
+            4943
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 49,
+        "holders": [
+          [
+            1978,
+            577
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 2051,
+        "value": 49,
+        "stat": "sb",
+        "mark": 26,
+        "holders": [
+          [
+            1972,
+            62
+          ],
+          [
+            1978,
+            292
+          ]
+        ]
+      },
+      {
+        "pid": 4829,
+        "value": 130,
+        "stat": "k",
+        "mark": 167,
+        "holders": [
+          [
+            1976,
+            4943
+          ]
+        ]
+      },
+      {
+        "pid": 837,
+        "value": 125,
+        "stat": "h",
+        "mark": 210,
+        "holders": [
+          [
+            1972,
+            706
+          ]
+        ]
+      },
+      {
+        "pid": 160,
+        "value": 24,
+        "stat": "hr",
+        "mark": 42,
+        "holders": [
+          [
+            1975,
+            841
+          ]
+        ]
+      },
+      {
+        "pid": 854,
+        "value": 18,
+        "stat": "s",
+        "mark": 49,
+        "holders": [
+          [
+            1978,
+            577
+          ]
+        ]
+      }
+    ]
+  },
+  "21": {
+    "leads": {
+      "October honor": [
+        965,
+        4410,
+        2855
+      ],
+      "fielding honors": [
+        2576,
+        1848,
+        1054
+      ],
+      "relief specialist": [
+        997,
+        408,
+        1163
+      ],
+      "early departure": [
+        1163,
+        946,
+        567
+      ],
+      "no scored individual honor": [
+        2756,
+        6002,
+        4935
+      ],
+      "no October opportunity": [
+        438,
+        679,
+        6694
+      ],
+      "retired at capture": [
+        946,
+        567,
+        2191
+      ],
+      "one club season": [
+        946,
+        679,
+        137
+      ]
+    },
+    "trade": [
+      10.0775,
+      274,
+      7322,
+      "1976-02-27",
+      24
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 6.6025,
+        "holders": [
+          [
+            1975,
+            4410
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 207,
+        "holders": [
+          [
+            1974,
+            965
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 32,
+        "holders": [
+          [
+            1972,
+            438
+          ],
+          [
+            1972,
+            965
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 23,
+        "holders": [
+          [
+            1972,
+            574
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.6091,
+        "holders": [
+          [
+            1975,
+            946
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 194,
+        "holders": [
+          [
+            1979,
+            6002
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 41,
+        "holders": [
+          [
+            1975,
+            997
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 6002,
+        "value": 168,
+        "stat": "k",
+        "mark": 194,
+        "holders": [
+          [
+            1979,
+            6002
+          ]
+        ]
+      },
+      {
+        "pid": 5955,
+        "value": 19,
+        "stat": "sb",
+        "mark": 23,
+        "holders": [
+          [
+            1972,
+            574
+          ]
+        ]
+      },
+      {
+        "pid": 9397,
+        "value": 30,
+        "stat": "s",
+        "mark": 41,
+        "holders": [
+          [
+            1975,
+            997
+          ]
+        ]
+      },
+      {
+        "pid": 5255,
+        "value": 23,
+        "stat": "hr",
+        "mark": 32,
+        "holders": [
+          [
+            1972,
+            438
+          ],
+          [
+            1972,
+            965
+          ]
+        ]
+      },
+      {
+        "pid": 965,
+        "value": 146,
+        "stat": "h",
+        "mark": 207,
+        "holders": [
+          [
+            1974,
+            965
+          ]
+        ]
+      }
+    ]
+  },
+  "22": {
+    "leads": {
+      "no October opportunity": [
+        4940,
+        6140,
+        8636
+      ],
+      "fielding honors": [
+        736,
+        259,
+        2026
+      ],
+      "early departure": [
+        259,
+        1232,
+        153
+      ],
+      "retired at capture": [
+        259,
+        1305,
+        1232
+      ],
+      "relief specialist": [
+        4705,
+        853,
+        8121
+      ],
+      "one club season": [
+        677,
+        500,
+        706
+      ],
+      "no scored individual honor": [
+        1305,
+        4776,
+        1440
+      ]
+    },
+    "trade": [
+      5.1915,
+      100,
+      4705,
+      "1973-12-13",
+      13
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 5.2653,
+        "holders": [
+          [
+            1978,
+            6140
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 202,
+        "holders": [
+          [
+            1975,
+            153
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 30,
+        "holders": [
+          [
+            1972,
+            515
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 39,
+        "holders": [
+          [
+            1973,
+            122
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.8453,
+        "holders": [
+          [
+            1980,
+            4859
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 227,
+        "holders": [
+          [
+            1979,
+            4518
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 37,
+        "holders": [
+          [
+            1977,
+            4705
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 4859,
+        "value": 152,
+        "stat": "k",
+        "mark": 227,
+        "holders": [
+          [
+            1979,
+            4518
+          ]
+        ]
+      },
+      {
+        "pid": 3201,
+        "value": 125,
+        "stat": "h",
+        "mark": 202,
+        "holders": [
+          [
+            1975,
+            153
+          ]
+        ]
+      },
+      {
+        "pid": 1052,
+        "value": 23,
+        "stat": "sb",
+        "mark": 39,
+        "holders": [
+          [
+            1973,
+            122
+          ]
+        ]
+      },
+      {
+        "pid": 4363,
+        "value": 14,
+        "stat": "hr",
+        "mark": 30,
+        "holders": [
+          [
+            1972,
+            515
+          ]
+        ]
+      },
+      {
+        "pid": 1076,
+        "value": 17,
+        "stat": "s",
+        "mark": 37,
+        "holders": [
+          [
+            1977,
+            4705
+          ]
+        ]
+      }
+    ]
+  },
+  "23": {
+    "leads": {
+      "October honor": [
+        5828,
+        19,
+        4532
+      ],
+      "fielding honors": [
+        4532,
+        688
+      ],
+      "relief specialist": [
+        7,
+        506,
+        90
+      ],
+      "one club season": [
+        1656,
+        1111,
+        440
+      ],
+      "early departure": [
+        445,
+        226,
+        1111
+      ],
+      "retired at capture": [
+        445,
+        94,
+        1111
+      ],
+      "no October opportunity": [
+        1972,
+        1111,
+        440
+      ],
+      "no scored individual honor": [
+        226,
+        94,
+        3246
+      ]
+    },
+    "trade": [
+      34.0414,
+      118,
+      4532,
+      "1974-03-15",
+      20
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.2939,
+        "holders": [
+          [
+            1975,
+            4532
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 198,
+        "holders": [
+          [
+            1972,
+            19
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 23,
+        "holders": [
+          [
+            1979,
+            1989
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 37,
+        "holders": [
+          [
+            1972,
+            741
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 7.1996,
+        "holders": [
+          [
+            1975,
+            2383
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 331,
+        "holders": [
+          [
+            1979,
+            6729
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 35,
+        "holders": [
+          [
+            1978,
+            7
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 4495,
+        "value": 138,
+        "stat": "h",
+        "mark": 198,
+        "holders": [
+          [
+            1972,
+            19
+          ]
+        ]
+      },
+      {
+        "pid": 506,
+        "value": 24,
+        "stat": "s",
+        "mark": 35,
+        "holders": [
+          [
+            1978,
+            7
+          ]
+        ]
+      },
+      {
+        "pid": 5828,
+        "value": 12,
+        "stat": "hr",
+        "mark": 23,
+        "holders": [
+          [
+            1979,
+            1989
+          ]
+        ]
+      },
+      {
+        "pid": 2314,
+        "value": 154,
+        "stat": "k",
+        "mark": 331,
+        "holders": [
+          [
+            1979,
+            6729
+          ]
+        ]
+      },
+      {
+        "pid": 4495,
+        "value": 16,
+        "stat": "sb",
+        "mark": 37,
+        "holders": [
+          [
+            1972,
+            741
+          ]
+        ]
+      }
+    ]
+  },
+  "24": {
+    "leads": {
+      "fielding honors": [
+        464,
+        926,
+        1857
+      ],
+      "no October opportunity": [
+        622,
+        841,
+        464
+      ],
+      "relief specialist": [
+        7340,
+        1911,
+        5895
+      ],
+      "early departure": [
+        1372,
+        464,
+        946
+      ],
+      "retired at capture": [
+        464,
+        946,
+        346
+      ],
+      "one club season": [
+        16,
+        5895,
+        737
+      ],
+      "October honor": [
+        4686
+      ],
+      "no scored individual honor": [
+        677,
+        111,
+        1372
+      ]
+    },
+    "trade": [
+      7.5569,
+      205,
+      334,
+      "1975-03-03",
+      10
+    ],
+    "records": [
+      {
+        "family": "batting",
+        "stat": "war",
+        "value": 7.2631,
+        "holders": [
+          [
+            1975,
+            59
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "h",
+        "value": 198,
+        "holders": [
+          [
+            1972,
+            16
+          ],
+          [
+            1975,
+            334
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "hr",
+        "value": 36,
+        "holders": [
+          [
+            1975,
+            59
+          ]
+        ]
+      },
+      {
+        "family": "batting",
+        "stat": "sb",
+        "value": 48,
+        "holders": [
+          [
+            1974,
+            5735
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "war",
+        "value": 5.0779,
+        "holders": [
+          [
+            1980,
+            6735
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "k",
+        "value": 169,
+        "holders": [
+          [
+            1979,
+            7340
+          ]
+        ]
+      },
+      {
+        "family": "pitching",
+        "stat": "s",
+        "value": 28,
+        "holders": [
+          [
+            1972,
+            132
+          ]
+        ]
+      }
+    ],
+    "current": [
+      {
+        "pid": 5988,
+        "value": 171,
+        "stat": "k",
+        "mark": 169,
+        "holders": [
+          [
+            1979,
+            7340
+          ]
+        ]
+      },
+      {
+        "pid": 8049,
+        "value": 39,
+        "stat": "sb",
+        "mark": 48,
+        "holders": [
+          [
+            1974,
+            5735
+          ]
+        ]
+      },
+      {
+        "pid": 1490,
+        "value": 20,
+        "stat": "s",
+        "mark": 28,
+        "holders": [
+          [
+            1972,
+            132
+          ]
+        ]
+      },
+      {
+        "pid": 7886,
+        "value": 139,
+        "stat": "h",
+        "mark": 198,
+        "holders": [
+          [
+            1972,
+            16
+          ],
+          [
+            1975,
+            334
+          ]
+        ]
+      },
+      {
+        "pid": 6611,
+        "value": 15,
+        "stat": "hr",
+        "mark": 36,
+        "holders": [
+          [
+            1975,
+            59
+          ]
+        ]
+      }
+    ]
+  }
+}

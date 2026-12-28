@@ -1,0 +1,40 @@
+[
+  {
+    "file": "data_raw/ootp_html/almanac_1980.zip",
+    "member": "almanac_1980/teams/team_23_transactions_0_0.html",
+    "bytes_sha256": "c143632433b1f07f46ff9c9fe7935ed198e07c23590409a56d4a4b3453f620fe",
+    "player_id": 7142,
+    "method": "Exact player_7142.html link in a transaction row, joined to its preceding dated heading in the same report.",
+    "rows": [
+      {
+        "date": "Wednesday, November 26th , 1980",
+        "entry": "RP Ernesto Marroquin received a 1-year contract through automatic renewal worth a total of $66,000."
+      },
+      {
+        "date": "Monday, October 13th , 1980",
+        "entry": "Recalled SP Ernesto Marroquin from Double A Lincoln ."
+      },
+      {
+        "date": "Monday, April 7th , 1980",
+        "entry": "Optioned RP Ernesto Marroquin to Double A Lincoln ."
+      }
+    ]
+  },
+  {
+    "file": "data_raw/ootp_html/teams/team_23_transactions_0_0.html",
+    "member": null,
+    "bytes_sha256": "f8dfc9fd3e07f65207274de3bac0bf39f84fba5697bc50627402ac5613737358",
+    "player_id": 7142,
+    "method": "Exact player_7142.html link in a transaction row, joined to its preceding dated heading in the same report.",
+    "rows": [
+      {
+        "date": "Wednesday, April 8th , 1981",
+        "entry": "Recalled SP Ernesto Marroquin from Triple A Arlington ."
+      },
+      {
+        "date": "Monday, April 6th , 1981",
+        "entry": "Optioned RP Ernesto Marroquin to Triple A Arlington ."
+      }
+    ]
+  }
+]

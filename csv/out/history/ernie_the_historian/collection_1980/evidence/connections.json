@@ -1,0 +1,348 @@
+{
+  "8": {
+    "game": 1337,
+    "day": "1981-08-09",
+    "club": 8,
+    "pid": 1005,
+    "opponent_pid": 6730,
+    "opponent": 2,
+    "former_club": 2,
+    "former_year": 1980,
+    "former_game": 9351,
+    "returns": [
+      33
+    ]
+  },
+  "2": {
+    "game": 1337,
+    "day": "1981-08-09",
+    "club": 2,
+    "pid": 6730,
+    "opponent_pid": 1005,
+    "opponent": 8,
+    "former_club": 2,
+    "former_year": 1980,
+    "former_game": 9351,
+    "returns": [
+      137,
+      129
+    ]
+  },
+  "20": {
+    "game": 1278,
+    "day": "1981-08-03",
+    "club": 20,
+    "pid": 6731,
+    "opponent_pid": 2816,
+    "opponent": 18,
+    "former_club": 20,
+    "former_year": 1978,
+    "former_game": 9349,
+    "returns": [
+      1,
+      166,
+      854
+    ]
+  },
+  "14": {
+    "game": 1161,
+    "day": "1981-07-23",
+    "club": 14,
+    "pid": 1380,
+    "opponent_pid": 5828,
+    "opponent": 23,
+    "former_club": 23,
+    "former_year": 1978,
+    "former_game": 9390,
+    "returns": []
+  },
+  "15": {
+    "game": 1018,
+    "day": "1981-07-08",
+    "club": 15,
+    "pid": 791,
+    "opponent_pid": 609,
+    "opponent": 14,
+    "former_club": 14,
+    "former_year": 1979,
+    "former_game": 9344,
+    "returns": [
+      1791,
+      536,
+      2284
+    ]
+  },
+  "23": {
+    "game": 1161,
+    "day": "1981-07-23",
+    "club": 23,
+    "pid": 5828,
+    "opponent_pid": 1380,
+    "opponent": 14,
+    "former_club": 23,
+    "former_year": 1978,
+    "former_game": 9390,
+    "returns": [
+      1547
+    ]
+  },
+  "22": {
+    "game": 1269,
+    "day": "1981-08-02",
+    "club": 22,
+    "pid": 1052,
+    "opponent_pid": 779,
+    "opponent": 19,
+    "former_club": 1,
+    "former_year": 1977,
+    "former_game": 1142,
+    "returns": [
+      1076,
+      75
+    ]
+  },
+  "13": {
+    "game": 1518,
+    "day": "1981-08-25",
+    "club": 13,
+    "pid": 1733,
+    "opponent_pid": 923,
+    "opponent": 17,
+    "former_club": 17,
+    "former_year": 1972,
+    "former_game": 9357,
+    "returns": [
+      4632
+    ]
+  },
+  "21": {
+    "game": 1350,
+    "day": "1981-08-10",
+    "club": 21,
+    "pid": 3032,
+    "opponent_pid": 779,
+    "opponent": 19,
+    "former_club": 1,
+    "former_year": 1975,
+    "former_game": 9321,
+    "returns": [
+      997
+    ]
+  },
+  "17": {
+    "game": 1518,
+    "day": "1981-08-25",
+    "club": 17,
+    "pid": 923,
+    "opponent_pid": 1733,
+    "opponent": 13,
+    "former_club": 17,
+    "former_year": 1972,
+    "former_game": 9357,
+    "returns": [
+      784
+    ]
+  },
+  "19": {
+    "game": 1350,
+    "day": "1981-08-10",
+    "club": 19,
+    "pid": 779,
+    "opponent_pid": 3032,
+    "opponent": 21,
+    "former_club": 1,
+    "former_year": 1975,
+    "former_game": 9321,
+    "returns": [
+      785,
+      2237,
+      671
+    ]
+  },
+  "24": {
+    "game": 1032,
+    "day": "1981-07-09",
+    "club": 24,
+    "pid": 111,
+    "opponent_pid": 1057,
+    "opponent": 16,
+    "former_club": 18,
+    "former_year": 1974,
+    "former_game": 9351,
+    "returns": [
+      1906,
+      952
+    ]
+  },
+  "6": {
+    "game": 1309,
+    "day": "1981-08-07",
+    "club": 6,
+    "pid": 148,
+    "opponent_pid": 914,
+    "opponent": 4,
+    "former_club": 11,
+    "former_year": 1974,
+    "former_game": 1697,
+    "returns": [
+      999
+    ]
+  },
+  "4": {
+    "game": 974,
+    "day": "1981-07-04",
+    "club": 4,
+    "pid": 914,
+    "opponent_pid": 1656,
+    "opponent": 8,
+    "former_club": 23,
+    "former_year": 1976,
+    "former_game": 9390,
+    "returns": [
+      2859
+    ]
+  },
+  "11": {
+    "game": 160,
+    "day": "1981-04-21",
+    "club": 11,
+    "pid": 361,
+    "opponent_pid": 607,
+    "opponent": 5,
+    "former_club": 14,
+    "former_year": 1977,
+    "former_game": 9377,
+    "returns": []
+  },
+  "10": {
+    "game": 479,
+    "day": "1981-05-20",
+    "club": 10,
+    "pid": 883,
+    "opponent_pid": 926,
+    "opponent": 5,
+    "former_club": 17,
+    "former_year": 1972,
+    "former_game": 9357,
+    "returns": []
+  },
+  "16": {
+    "game": 1344,
+    "day": "1981-08-09",
+    "club": 16,
+    "pid": 1057,
+    "opponent_pid": 2955,
+    "opponent": 18,
+    "former_club": 18,
+    "former_year": 1978,
+    "former_game": 9355,
+    "returns": [
+      408,
+      38
+    ]
+  },
+  "18": {
+    "game": 1344,
+    "day": "1981-08-09",
+    "club": 18,
+    "pid": 2955,
+    "opponent_pid": 1057,
+    "opponent": 16,
+    "former_club": 18,
+    "former_year": 1978,
+    "former_game": 9355,
+    "returns": []
+  },
+  "3": {
+    "game": 1441,
+    "day": "1981-08-19",
+    "club": 3,
+    "pid": 1054,
+    "opponent_pid": 607,
+    "opponent": 5,
+    "former_club": 14,
+    "former_year": 1980,
+    "former_game": 9366,
+    "returns": [
+      1984,
+      4827,
+      416
+    ]
+  },
+  "12": {
+    "game": 1396,
+    "day": "1981-08-15",
+    "club": 12,
+    "pid": 2039,
+    "opponent_pid": 4645,
+    "opponent": 8,
+    "former_club": 8,
+    "former_year": 1976,
+    "former_game": 9382,
+    "returns": [
+      3086,
+      446,
+      854
+    ]
+  },
+  "1": {
+    "game": 1118,
+    "day": "1981-07-20",
+    "club": 1,
+    "pid": 3032,
+    "opponent_pid": 977,
+    "opponent": 8,
+    "former_club": 1,
+    "former_year": 1975,
+    "former_game": 9321,
+    "returns": [
+      2026,
+      252,
+      671
+    ]
+  },
+  "9": {
+    "game": 1281,
+    "day": "1981-08-04",
+    "club": 9,
+    "pid": 1534,
+    "opponent_pid": 607,
+    "opponent": 5,
+    "former_club": 14,
+    "former_year": 1979,
+    "former_game": 9344,
+    "returns": [
+      1534
+    ]
+  },
+  "5": {
+    "game": 1441,
+    "day": "1981-08-19",
+    "club": 5,
+    "pid": 607,
+    "opponent_pid": 1054,
+    "opponent": 3,
+    "former_club": 14,
+    "former_year": 1980,
+    "former_game": 9366,
+    "returns": [
+      1000
+    ]
+  },
+  "7": {
+    "game": 1059,
+    "day": "1981-07-12",
+    "club": 7,
+    "pid": 5085,
+    "opponent_pid": 1697,
+    "opponent": 1,
+    "former_club": 7,
+    "former_year": 1976,
+    "former_game": 590,
+    "returns": [
+      681,
+      1836,
+      557
+    ]
+  }
+}

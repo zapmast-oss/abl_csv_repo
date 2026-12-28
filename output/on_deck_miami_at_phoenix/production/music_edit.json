@@ -1,0 +1,22 @@
+{
+  "source": "Diamond original 123319.mp3",
+  "source_segments_seconds": [
+    [
+      0,
+      57.15,
+      13.85
+    ],
+    [
+      57.15,
+      156.0,
+      32.312
+    ],
+    [
+      156.0,
+      197.46666666666667,
+      129.56699999999998
+    ]
+  ],
+  "first_repeat_waveform_match": 0.1861,
+  "automation": "Quiet black head, crest/title lift, steady dialogue bed, logo lift and fade"
+}

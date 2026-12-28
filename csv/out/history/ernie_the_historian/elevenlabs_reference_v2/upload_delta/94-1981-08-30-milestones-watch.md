@@ -1,0 +1,82 @@
+# ABL regular-season career milestones approaching on August 30, 1981
+
+ABL league 200. Completed games through 1981-08-30. The 1981 season is incomplete. Roster status comes from the associated August 31, 1981 capture.
+
+The watch lists players within 10 of a defined counting-stat benchmark, five wins or saves, or ten innings. The list includes players who appeared in 1981 or are documented on the active ABL roster, excluding captured retirees. Each total comes from the completed-game cutoff. The distance to a threshold supplies no forecast.
+
+## Approaching thresholds
+
+- David Villarreal (ID 4549) needs 1 more doubles to reach 200; as-of total 199.
+- Jeff Jackson (ID 121) needs 2 more doubles to reach 200; as-of total 198.
+- Alejandro Rosado (ID 473) needs 2 more doubles to reach 200; as-of total 198.
+- Jesus Vasquez (ID 4495) needs 2 more doubles to reach 200; as-of total 198.
+- Jeff Smith (ID 747) needs 3 more doubles to reach 200; as-of total 197.
+- Warren Ufena (ID 5828) needs 3 more doubles to reach 200; as-of total 197.
+- Juan Perez (ID 160) needs 4 more doubles to reach 200; as-of total 196.
+- Ricardo Espinosa (ID 59) needs 5 more doubles to reach 300; as-of total 295.
+- Jordan Santistevan (ID 4545) needs 5 more doubles to reach 200; as-of total 195.
+- Sam Ashworth (ID 238) needs 8 more doubles to reach 200; as-of total 192.
+- Barry Wilson (ID 294) needs 10 more doubles to reach 200; as-of total 190.
+- Jonathan Mestas (ID 564) needs 1 more hits to reach 1,500; as-of total 1,499.
+- Joe Marriott (ID 827) needs 3 more hits to reach 1,500; as-of total 1,497.
+- Luis Sanchez (ID 5255) needs 3 more hits to reach 500; as-of total 497.
+- Ricky Chavez (ID 3246) needs 4 more hits to reach 500; as-of total 496.
+- Luis Rodriguez (ID 2330) needs 6 more hits to reach 500; as-of total 494.
+- Brandon Barclay (ID 4595) needs 7 more hits to reach 500; as-of total 493.
+- Roberto Rodriguez (ID 5981) needs 9 more hits to reach 500; as-of total 491.
+- Bunichi Nakamura (ID 2040) needs 1 more home runs to reach 100; as-of total 99.
+- Jorge Montoya (ID 2279) needs 1 more home runs to reach 100; as-of total 99.
+- Ricardo Espinosa (ID 59) needs 3 more home runs to reach 200; as-of total 197.
+- Jose Martinez (ID 25) needs 4 more home runs to reach 100; as-of total 96.
+- Juan Perez (ID 160) needs 5 more home runs to reach 250; as-of total 245.
+- Adam Wilson (ID 1952) needs 5 more home runs to reach 100; as-of total 95.
+- Victor Torres (ID 2178) needs 6 more home runs to reach 200; as-of total 194.
+- Bobby Jackson (ID 2580) needs 7 more home runs to reach 200; as-of total 193.
+- Adan Reid Jr. (ID 4410) needs 7 more home runs to reach 100; as-of total 93.
+- Bill Martenson (ID 1014) needs 9 more home runs to reach 100; as-of total 91.
+- Ron Stout (ID 3201) needs 9 more home runs to reach 100; as-of total 91.
+- Joe Turner (ID 438) needs 10 more home runs to reach 200; as-of total 190.
+- Eric Behan (ID 1045) needs 1 more pitching strikeouts to reach 500; as-of total 499.
+- Freddy Zuniga (ID 5891) needs 3 more pitching strikeouts to reach 500; as-of total 497.
+- Jordan Allison (ID 2865) needs 5.0 more innings pitched to reach 2,000; as-of total 1995.0.
+- Luis Rios (ID 649) needs 1 more runs batted in to reach 500; as-of total 499.
+- Adan Reid Jr. (ID 4410) needs 5 more runs batted in to reach 500; as-of total 495.
+- Pete Rick (ID 2026) needs 7 more runs batted in to reach 500; as-of total 493.
+- Alex Ramirez (ID 4753) needs 7 more runs batted in to reach 500; as-of total 493.
+- Eddie Rodriguez (ID 4522) needs 8 more runs batted in to reach 500; as-of total 492.
+- Rogelio Hidalgo (ID 4554) needs 2 more saves to reach 50; as-of total 48.
+- Chris Stella (ID 620) needs 5 more saves to reach 50; as-of total 45.
+- Anthony Jackson (ID 985) needs 5 more saves to reach 50; as-of total 45.
+- Raul Rodriguez (ID 252) needs 2 more stolen bases to reach 100; as-of total 98.
+- Santiago Castro (ID 5735) needs 3 more stolen bases to reach 200; as-of total 197.
+- Gary Schuckman (ID 153) needs 4 more stolen bases to reach 100; as-of total 96.
+- Felix Alvarez (ID 4532) needs 4 more stolen bases to reach 100; as-of total 96.
+- Jorge Montoya (ID 2279) needs 5 more stolen bases to reach 100; as-of total 95.
+- Pedro Medina (ID 111) needs 8 more stolen bases to reach 300; as-of total 292.
+- Eric Gray (ID 1054) needs 8 more stolen bases to reach 100; as-of total 92.
+- Scott Reis (ID 609) needs 9 more stolen bases to reach 200; as-of total 191.
+- Xavier Little (ID 6906) needs 9 more stolen bases to reach 100; as-of total 91.
+- Tony Villalta (ID 4935) needs 10 more stolen bases to reach 100; as-of total 90.
+- Joe Rogers (ID 129) needs 1 more wins to reach 50; as-of total 49.
+- Brian Manchester (ID 1656) needs 1 more wins to reach 125; as-of total 124.
+- David Rodriguez (ID 5178) needs 1 more wins to reach 50; as-of total 49.
+- Edwin Martinez (ID 6048) needs 1 more wins to reach 50; as-of total 49.
+- Bryan Filoteo (ID 53) needs 2 more wins to reach 50; as-of total 48.
+- Damian Serano (ID 1733) needs 2 more wins to reach 100; as-of total 98.
+- Chris Stella (ID 620) needs 3 more wins to reach 50; as-of total 47.
+- Jose Contreras (ID 677) needs 3 more wins to reach 150; as-of total 147.
+- Daniel Buckley (ID 1087) needs 3 more wins to reach 50; as-of total 47.
+- Omar Garcia (ID 1184) needs 3 more wins to reach 100; as-of total 97.
+- Juan Mederos (ID 454) needs 4 more wins to reach 50; as-of total 46.
+- Pablo Magana (ID 622) needs 4 more wins to reach 150; as-of total 146.
+- Dave Payton (ID 1034) needs 4 more wins to reach 50; as-of total 46.
+- Bill Borden (ID 1987) needs 4 more wins to reach 125; as-of total 121.
+- Tony Espinal (ID 3086) needs 4 more wins to reach 50; as-of total 46.
+- Cameron Jones (ID 4776) needs 4 more wins to reach 100; as-of total 96.
+- Roberto Umana (ID 6717) needs 4 more wins to reach 100; as-of total 96.
+- Bert Lopez (ID 6733) needs 4 more wins to reach 100; as-of total 96.
+- Tony Oubre (ID 949) needs 5 more wins to reach 150; as-of total 145.
+- Arthur Blin (ID 1162) needs 5 more wins to reach 125; as-of total 120.
+- Jahiem Bryant (ID 1906) needs 5 more wins to reach 100; as-of total 95.
+- Brian Angelini (ID 3973) needs 5 more wins to reach 50; as-of total 45.
+- Oscar Herrera (ID 8695) needs 5 more wins to reach 50; as-of total 45.

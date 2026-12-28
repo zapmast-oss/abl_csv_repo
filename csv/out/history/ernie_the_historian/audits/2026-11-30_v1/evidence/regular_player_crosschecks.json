@@ -1,0 +1,436 @@
+{
+  "seasons": [
+    {
+      "year": 1972,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 34061,
+        "player_links": 109,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 593,
+        "box_keys": 593,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 386,
+        "box_keys": 386,
+        "differences": []
+      }
+    },
+    {
+      "year": 1973,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 33560,
+        "player_links": 102,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 693,
+        "box_keys": 693,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 444,
+        "box_keys": 444,
+        "differences": []
+      }
+    },
+    {
+      "year": 1974,
+      "games": 1945,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 31324,
+        "player_links": 91,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 677,
+        "box_keys": 677,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 470,
+        "box_keys": 470,
+        "differences": []
+      }
+    },
+    {
+      "year": 1975,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 37269,
+        "player_links": 136,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 679,
+        "box_keys": 679,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 460,
+        "box_keys": 460,
+        "differences": []
+      }
+    },
+    {
+      "year": 1976,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 33140,
+        "player_links": 106,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 676,
+        "box_keys": 676,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 471,
+        "box_keys": 471,
+        "differences": []
+      }
+    },
+    {
+      "year": 1977,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 49792,
+        "player_links": 167,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 667,
+        "box_keys": 667,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 480,
+        "box_keys": 480,
+        "differences": []
+      }
+    },
+    {
+      "year": 1978,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 36658,
+        "player_links": 120,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 703,
+        "box_keys": 703,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 484,
+        "box_keys": 484,
+        "differences": []
+      }
+    },
+    {
+      "year": 1979,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 36940,
+        "player_links": 125,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 697,
+        "box_keys": 697,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 461,
+        "box_keys": 461,
+        "differences": []
+      }
+    },
+    {
+      "year": 1980,
+      "games": 1944,
+      "opening_log_sample": {
+        "game": 1,
+        "bytes": 47019,
+        "player_links": 151,
+        "has_first_inning": true,
+        "has_pitch_count": true
+      },
+      "batting": {
+        "fields": [
+          "ab",
+          "r",
+          "h",
+          "rbi",
+          "bb",
+          "k"
+        ],
+        "raw_keys": 713,
+        "box_keys": 713,
+        "differences": []
+      },
+      "pitching": {
+        "fields": [
+          "outs",
+          "ha",
+          "r",
+          "er",
+          "bb",
+          "k",
+          "hra"
+        ],
+        "raw_keys": 490,
+        "box_keys": 490,
+        "differences": []
+      }
+    }
+  ],
+  "participation": {
+    "regular_only_scope_people": 2230,
+    "both_scopes_people": 2231,
+    "both_scopes_franchise_player_pairs": 4554,
+    "unmatched_master": [],
+    "retired_at_capture": 823,
+    "postseason_only_people": [
+      7142
+    ],
+    "postseason_only_club_pairs": [
+      [
+        2,
+        173
+      ],
+      [
+        2,
+        364
+      ],
+      [
+        14,
+        638
+      ],
+      [
+        18,
+        241
+      ],
+      [
+        23,
+        7142
+      ]
+    ],
+    "postseason_only_club_seasons": [
+      [
+        1972,
+        10,
+        2509
+      ],
+      [
+        1972,
+        17,
+        784
+      ],
+      [
+        1973,
+        2,
+        173
+      ],
+      [
+        1973,
+        2,
+        2025
+      ],
+      [
+        1973,
+        19,
+        624
+      ],
+      [
+        1973,
+        19,
+        991
+      ],
+      [
+        1975,
+        2,
+        364
+      ],
+      [
+        1976,
+        14,
+        638
+      ],
+      [
+        1976,
+        18,
+        241
+      ],
+      [
+        1976,
+        23,
+        6102
+      ],
+      [
+        1980,
+        23,
+        7142
+      ]
+    ],
+    "pitching_war_and_ra9war_differ": 4135
+  }
+}

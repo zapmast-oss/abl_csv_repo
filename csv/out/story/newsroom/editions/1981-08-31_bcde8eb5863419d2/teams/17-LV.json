@@ -1,0 +1,879 @@
+{
+  "team_id": 17,
+  "team": "Las Vegas Gamblers",
+  "abbr": "LV",
+  "division": "ABC Western Division",
+  "conference": "ABC",
+  "wins": 72,
+  "losses": 59,
+  "gb": 0.0,
+  "priority": 0,
+  "division_leaders_change": false,
+  "division_leaders": [
+    17
+  ],
+  "intensity": "reference",
+  "headline": "Las Vegas holds at 72-59",
+  "brief": "Las Vegas is 72-59 and leads Denver by 0.5 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]",
+  "sections": [
+    {
+      "title": "Reporting focus",
+      "paragraphs": [
+        "No newly admitted completed result for Las Vegas in this cycle. [games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17]"
+      ]
+    },
+    {
+      "title": "Division and recent form",
+      "paragraphs": [
+        "Las Vegas is 72-59 and leads Denver by 0.5 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]",
+        "Division records — Las Vegas 72-59, Denver 72-60, Seattle 72-60, Portland 54-78. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]",
+        "Over its last 7 games the club went 3-4, scoring 24 runs and allowing 28. Season totals are 552 scored and 503 allowed. [games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17. Recent game IDs 1500, 1507, 1518, 1535, 1547, 1559, 1571]"
+      ]
+    },
+    {
+      "title": "Division opponents and next fixture",
+      "paragraphs": [
+        "Against Denver Rocketeers, Las Vegas is 9-7 with 74 runs scored and 64 allowed. [games.csv 1981 completed regular season, team IDs 17/13, latest game #1518, 1981-08-25]",
+        "Against Seattle Comets, Las Vegas is 10-9 with 69 runs scored and 61 allowed. [games.csv 1981 completed regular season, team IDs 17/24, latest game #1500, 1981-08-23]",
+        "Against Portland Lumberjacks, Las Vegas is 10-8 with 88 runs scored and 74 allowed. [games.csv 1981 completed regular season, team IDs 17/18, latest game #1571, 1981-08-30]",
+        "Las Vegas hosts Philadelphia Fury in the next listed game on 1981-09-01. [games.csv game_id=1590, played=0]"
+      ]
+    },
+    {
+      "title": "Season performances",
+      "paragraphs": [
+        "Mike Rabel (#923) leads the club with 121 hits in 469 at-bats, including 17 home runs. [players_game_batting.csv joined to played games.csv, team_id=17, year=1981, through 1981-08-31]",
+        "Oscar Herrera (#8695) leads the staff in innings pitched (204), with 164 strikeouts, 105 walks and a 3.71 ERA. [players_game_pitching_stats.csv joined to played games.csv, team_id=17, year=1981, through 1981-08-31]"
+      ]
+    },
+    {
+      "title": "Franchise record",
+      "paragraphs": [
+        "Seasons 1972–1980 cover 9 recorded campaigns. Tournament appearances (2) — 1972, 1980. League titles (0) — none. [team_history.csv, team_id=17, league_id=200, year=1972–1980]",
+        "The club finished 89-73 in 1980, division place 1. [team_history_record.csv, team_id=17, league_id=200, year=1980]"
+      ]
+    },
+    {
+      "title": "Active roster",
+      "paragraphs": [
+        "The 1981-09-01 export lists 37 active players. [players_roster_status.csv team_id=17 is_active=1 joined to players.csv player_id, export league date 1981-09-01]",
+        "P — Bill Hall (#535), Bobby Rodriguez (#8003), Derrek Sanders (#8713), Fred O'Connell (#813), Jaylen Taylor (#5417), Jonathan Patterson (#3978), Kyle Marks (#521), Miguel Fernandez (#6192), Miguel Martinez (#6388), Nate Souza (#1688), Oscar Herrera (#8695), Rogelio Cole (#6052).",
+        "C — Jerry Viveros (#6490), Jon Dominguez (#1217), Pedro Blas (#7296).",
+        "1B — Eddie Rodriguez (#4522), Gary Reardon (#6179), Jose Charon (#6487), Justin Poole (#7472), Mike Rabel (#923), Omar Padilla (#335).",
+        "2B — Chris Dye (#784), Matt Hurd (#6878), Vinny Lopez (#6639).",
+        "3B — Edgar Munoz (#6694), Edgar Velo (#2874), Jeff Smith (#747).",
+        "SS — Danny Herrera (#1896), David Avila (#62), Henry Meloche (#8793), Javier Barajas (#6194).",
+        "LF — Ignacio Lopez (#5257), Nelson Narvaez (#245).",
+        "CF — Carlos Pineda (#6552), Charles Crane (#9399).",
+        "RF — David Jimenez (#5089), Jon Martinez (#5019)."
+      ]
+    },
+    {
+      "title": "Organization and draft watch",
+      "paragraphs": [
+        "Development watch follows up to three affiliate players age 25 or younger drafted by the club in the current or previous three draft years, ordered by earliest overall pick.",
+        "Juan Riviera (#8942), 20, 3B at Lexington Black Dogs — drafted in 1979 with overall pick 4. [players.csv player_id=8942, team_affiliations.csv team_id=17 affiliated_team_id=77, teams.csv, export 1981-09-01]",
+        "Aidan Carroll (#9113), 19, C at Des Moines Caribou — drafted in 1980 with overall pick 13. [players.csv player_id=9113, team_affiliations.csv team_id=17 affiliated_team_id=41, teams.csv, export 1981-09-01]",
+        "Alejandro Ortega (#9664), 19, RF at Arabi Superstars — drafted in 1981 with overall pick 24. [players.csv player_id=9664, team_affiliations.csv team_id=17 affiliated_team_id=119, teams.csv, export 1981-09-01]"
+      ]
+    },
+    {
+      "title": "Recent front-office record",
+      "paragraphs": [
+        "1981-01-02 — In a trade with Seattle, Las Vegas received Trevon Washington (#5361), Georber Alvarez (#6092) and sent Danny Sanchez (#4811). [trade_history.csv date=1981-01-02 team_id_0=24 team_id_1=17 message_id=18870]",
+        "1981-07-27 — In a trade with Portland, Las Vegas received Nate Souza (#1688) and sent Manny Moran (#7215), Luis Gortarez (#8610). [trade_history.csv date=1981-07-27 team_id_0=17 team_id_1=18 message_id=19854]",
+        "1981-07-29 — In a trade with Pittsburgh, Las Vegas received Bill Hall (#535) and sent Carlos Beltran (#9832), Marcelino Bacardi (#8525). [trade_history.csv date=1981-07-29 team_id_0=17 team_id_1=21 message_id=19878]",
+        "Bill Hall (#535) has 0 batting PA and 4 2/3 pitching innings for Las Vegas in completed major-league games this season. [players_game_batting.csv and players_game_pitching_stats.csv, player_id=535, games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17]"
+      ]
+    },
+    {
+      "title": "Continuing questions",
+      "paragraphs": [
+        "Where does Las Vegas stand against its division opponents? Las Vegas is 72-59 and leads Denver by 0.5 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]",
+        "Will the next series change Las Vegas's recent scoring margin? Over its last 7 games the club went 3-4, scoring 24 runs and allowing 28. Season totals are 552 scored and 503 allowed. [games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17. Recent game IDs 1500, 1507, 1518, 1535, 1547, 1559, 1571]",
+        "What role will Bill Hall (#535) earn with Las Vegas? Bill Hall (#535) has 0 batting PA and 4 2/3 pitching innings for Las Vegas in completed major-league games this season. [players_game_batting.csv and players_game_pitching_stats.csv, player_id=535, games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17] [trade_history.csv date=1981-07-29 team_id_0=17 team_id_1=21 message_id=19878]"
+      ]
+    },
+    {
+      "title": "Prior coverage",
+      "paragraphs": [
+        "The league's 1981-07-20 publication checkpoint records completed coverage for Baseball Observer video, Baseball Observer forum post, ABL forum post. [csv/out/story/manifests/july20_publication_checkpoint_1981_07_20_asof_1981-07-19.md]",
+        "Earlier internal coverage naming Las Vegas Gamblers is filed at baseball_observer_showcase_hou_at_lv_1981_08_19_pregame_desk.md.",
+        "Earlier internal coverage naming Las Vegas Gamblers is filed at ernie_bewell_conference_challenges_1981_08_18_asof_1981-08-18.md."
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "key": "17:1981:division",
+      "question": "Where does Las Vegas stand against its division opponents?",
+      "evidence": "Las Vegas is 72-59 and leads Denver by 0.5 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]"
+    },
+    {
+      "key": "17:1981:runs",
+      "question": "Will the next series change Las Vegas's recent scoring margin?",
+      "evidence": "Over its last 7 games the club went 3-4, scoring 24 runs and allowing 28. Season totals are 552 scored and 503 allowed. [games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17. Recent game IDs 1500, 1507, 1518, 1535, 1547, 1559, 1571]"
+    },
+    {
+      "key": "17:1981:trade:19878:535",
+      "question": "What role will Bill Hall (#535) earn with Las Vegas?",
+      "evidence": "Bill Hall (#535) has 0 batting PA and 4 2/3 pitching innings for Las Vegas in completed major-league games this season. [players_game_batting.csv and players_game_pitching_stats.csv, player_id=535, games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17] [trade_history.csv date=1981-07-29 team_id_0=17 team_id_1=21 message_id=19878]"
+    }
+  ],
+  "games": [],
+  "game_ids": [],
+  "transactions": [
+    {
+      "id": "trade:18870",
+      "date": "1981-01-02",
+      "partner_id": 24,
+      "incoming_ids": [
+        5361,
+        6092
+      ],
+      "outgoing_ids": [
+        4811
+      ],
+      "summary": "In a trade with Seattle, Las Vegas received Trevon Washington (#5361), Georber Alvarez (#6092) and sent Danny Sanchez (#4811)",
+      "source": "trade_history.csv date=1981-01-02 team_id_0=24 team_id_1=17 message_id=18870"
+    },
+    {
+      "id": "trade:19854",
+      "date": "1981-07-27",
+      "partner_id": 18,
+      "incoming_ids": [
+        1688
+      ],
+      "outgoing_ids": [
+        7215,
+        8610
+      ],
+      "summary": "In a trade with Portland, Las Vegas received Nate Souza (#1688) and sent Manny Moran (#7215), Luis Gortarez (#8610)",
+      "source": "trade_history.csv date=1981-07-27 team_id_0=17 team_id_1=18 message_id=19854"
+    },
+    {
+      "id": "trade:19878",
+      "date": "1981-07-29",
+      "partner_id": 21,
+      "incoming_ids": [
+        535
+      ],
+      "outgoing_ids": [
+        9832,
+        8525
+      ],
+      "summary": "In a trade with Pittsburgh, Las Vegas received Bill Hall (#535) and sent Carlos Beltran (#9832), Marcelino Bacardi (#8525)",
+      "source": "trade_history.csv date=1981-07-29 team_id_0=17 team_id_1=21 message_id=19878"
+    }
+  ],
+  "roster_ids": [
+    62,
+    245,
+    335,
+    521,
+    535,
+    747,
+    784,
+    813,
+    923,
+    1217,
+    1688,
+    1896,
+    2874,
+    3978,
+    4522,
+    5019,
+    5089,
+    5257,
+    5417,
+    6052,
+    6179,
+    6192,
+    6194,
+    6388,
+    6487,
+    6490,
+    6552,
+    6639,
+    6694,
+    6878,
+    7296,
+    7472,
+    8003,
+    8695,
+    8713,
+    8793,
+    9399
+  ],
+  "roster": [
+    {
+      "player_id": 4522,
+      "name": "Eddie Rodriguez (#4522)",
+      "age": 31,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6179,
+      "name": "Gary Reardon (#6179)",
+      "age": 27,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6487,
+      "name": "Jose Charon (#6487)",
+      "age": 24,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 7472,
+      "name": "Justin Poole (#7472)",
+      "age": 27,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 923,
+      "name": "Mike Rabel (#923)",
+      "age": 31,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 335,
+      "name": "Omar Padilla (#335)",
+      "age": 29,
+      "position": "1B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 784,
+      "name": "Chris Dye (#784)",
+      "age": 33,
+      "position": "2B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6878,
+      "name": "Matt Hurd (#6878)",
+      "age": 27,
+      "position": "2B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6639,
+      "name": "Vinny Lopez (#6639)",
+      "age": 25,
+      "position": "2B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6694,
+      "name": "Edgar Munoz (#6694)",
+      "age": 28,
+      "position": "3B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 2874,
+      "name": "Edgar Velo (#2874)",
+      "age": 31,
+      "position": "3B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 747,
+      "name": "Jeff Smith (#747)",
+      "age": 37,
+      "position": "3B",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6490,
+      "name": "Jerry Viveros (#6490)",
+      "age": 24,
+      "position": "C",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 1217,
+      "name": "Jon Dominguez (#1217)",
+      "age": 30,
+      "position": "C",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 7296,
+      "name": "Pedro Blas (#7296)",
+      "age": 24,
+      "position": "C",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6552,
+      "name": "Carlos Pineda (#6552)",
+      "age": 24,
+      "position": "CF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 9399,
+      "name": "Charles Crane (#9399)",
+      "age": 24,
+      "position": "CF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 5257,
+      "name": "Ignacio Lopez (#5257)",
+      "age": 28,
+      "position": "LF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 245,
+      "name": "Nelson Narvaez (#245)",
+      "age": 35,
+      "position": "LF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 535,
+      "name": "Bill Hall (#535)",
+      "age": 33,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 8003,
+      "name": "Bobby Rodriguez (#8003)",
+      "age": 26,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 8713,
+      "name": "Derrek Sanders (#8713)",
+      "age": 27,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 813,
+      "name": "Fred O'Connell (#813)",
+      "age": 31,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 5417,
+      "name": "Jaylen Taylor (#5417)",
+      "age": 24,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 3978,
+      "name": "Jonathan Patterson (#3978)",
+      "age": 28,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 521,
+      "name": "Kyle Marks (#521)",
+      "age": 37,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6192,
+      "name": "Miguel Fernandez (#6192)",
+      "age": 27,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6388,
+      "name": "Miguel Martinez (#6388)",
+      "age": 24,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 1688,
+      "name": "Nate Souza (#1688)",
+      "age": 33,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 8695,
+      "name": "Oscar Herrera (#8695)",
+      "age": 25,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6052,
+      "name": "Rogelio Cole (#6052)",
+      "age": 29,
+      "position": "P",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 5089,
+      "name": "David Jimenez (#5089)",
+      "age": 27,
+      "position": "RF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 5019,
+      "name": "Jon Martinez (#5019)",
+      "age": 26,
+      "position": "RF",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 1896,
+      "name": "Danny Herrera (#1896)",
+      "age": 32,
+      "position": "SS",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 62,
+      "name": "David Avila (#62)",
+      "age": 34,
+      "position": "SS",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 8793,
+      "name": "Henry Meloche (#8793)",
+      "age": 24,
+      "position": "SS",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    },
+    {
+      "player_id": 6194,
+      "name": "Javier Barajas (#6194)",
+      "age": 24,
+      "position": "SS",
+      "team_id": 17,
+      "injury_flag": 0,
+      "day_to_day_flag": 0
+    }
+  ],
+  "prospects": [
+    {
+      "player_id": 8942,
+      "name": "Juan Riviera (#8942)",
+      "age": 20,
+      "position": "3B",
+      "team_id": 77,
+      "injury_flag": 0,
+      "day_to_day_flag": 0,
+      "draft_year": 1979,
+      "draft_pick": 4,
+      "affiliate": "Lexington Black Dogs"
+    },
+    {
+      "player_id": 9113,
+      "name": "Aidan Carroll (#9113)",
+      "age": 19,
+      "position": "C",
+      "team_id": 41,
+      "injury_flag": 0,
+      "day_to_day_flag": 0,
+      "draft_year": 1980,
+      "draft_pick": 13,
+      "affiliate": "Des Moines Caribou"
+    },
+    {
+      "player_id": 9664,
+      "name": "Alejandro Ortega (#9664)",
+      "age": 19,
+      "position": "RF",
+      "team_id": 119,
+      "injury_flag": 0,
+      "day_to_day_flag": 0,
+      "draft_year": 1981,
+      "draft_pick": 24,
+      "affiliate": "Arabi Superstars"
+    }
+  ],
+  "sources": [
+    "games.csv",
+    "teams.csv",
+    "leagues.csv",
+    "divisions.csv",
+    "sub_leagues.csv",
+    "players.csv",
+    "players_game_batting.csv",
+    "players_game_pitching_stats.csv",
+    "team_history.csv",
+    "team_history_record.csv",
+    "trade_history.csv",
+    "team_affiliations.csv",
+    "players_roster_status.csv"
+  ],
+  "recent_game_ids": [
+    1500,
+    1507,
+    1518,
+    1535,
+    1547,
+    1559,
+    1571
+  ],
+  "continuity": {
+    "threads": {
+      "17:1981:division": {
+        "opened": "1981-08-19_2acae29146076f62",
+        "first_cutoff": "1981-08-19",
+        "observations": 3,
+        "last_update": "1981-08-31_bcde8eb5863419d2",
+        "question": "Where does Las Vegas stand against its division opponents?",
+        "evidence": "Las Vegas is 72-59 and leads Denver by 0.5 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-31, division team IDs 13,17,18,24]",
+        "status": "watching"
+      },
+      "17:1981:runs": {
+        "opened": "1981-08-19_2acae29146076f62",
+        "first_cutoff": "1981-08-19",
+        "observations": 3,
+        "last_update": "1981-08-31_bcde8eb5863419d2",
+        "question": "Will the next series change Las Vegas's recent scoring margin?",
+        "evidence": "Over its last 7 games the club went 3-4, scoring 24 runs and allowing 28. Season totals are 552 scored and 503 allowed. [games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17. Recent game IDs 1500, 1507, 1518, 1535, 1547, 1559, 1571]",
+        "status": "watching"
+      },
+      "17:1981:rival:24": {
+        "opened": "1981-08-19_2acae29146076f62",
+        "first_cutoff": "1981-08-19",
+        "observations": 1,
+        "last_update": "1981-08-19_2acae29146076f62",
+        "question": "What will the next Las Vegas–Seattle game do to the division race?",
+        "evidence": "Las Vegas visits Seattle Comets in the next listed game on 1981-08-20. [games.csv game_id=1464, played=0] Las Vegas is 69-52 and leads Denver by 3 games in the ABC Western Division. [teams.csv and games.csv league_id=200, completed regular season through 1981-08-19, division team IDs 13,17,18,24]",
+        "status": "carried from earlier coverage"
+      },
+      "17:1981:trade:19878:535": {
+        "opened": "1981-08-19_2acae29146076f62",
+        "first_cutoff": "1981-08-19",
+        "observations": 3,
+        "last_update": "1981-08-31_bcde8eb5863419d2",
+        "question": "What role will Bill Hall (#535) earn with Las Vegas?",
+        "evidence": "Bill Hall (#535) has 0 batting PA and 4 2/3 pitching innings for Las Vegas in completed major-league games this season. [players_game_batting.csv and players_game_pitching_stats.csv, player_id=535, games.csv, league_id=200, game_type=0, played=1, year=1981, through 1981-08-31, team_id=17] [trade_history.csv date=1981-07-29 team_id_0=17 team_id_1=21 message_id=19878]",
+        "status": "watching"
+      }
+    },
+    "roster_ids": [
+      62,
+      245,
+      335,
+      521,
+      535,
+      747,
+      784,
+      813,
+      923,
+      1217,
+      1688,
+      1896,
+      2874,
+      3978,
+      4522,
+      5019,
+      5089,
+      5257,
+      5417,
+      6052,
+      6179,
+      6192,
+      6194,
+      6388,
+      6487,
+      6490,
+      6552,
+      6639,
+      6694,
+      6878,
+      7296,
+      7472,
+      8003,
+      8695,
+      8713,
+      8793,
+      9399
+    ],
+    "names": {
+      "4522": "Eddie Rodriguez (#4522)",
+      "6179": "Gary Reardon (#6179)",
+      "6487": "Jose Charon (#6487)",
+      "7472": "Justin Poole (#7472)",
+      "923": "Mike Rabel (#923)",
+      "335": "Omar Padilla (#335)",
+      "784": "Chris Dye (#784)",
+      "6878": "Matt Hurd (#6878)",
+      "6639": "Vinny Lopez (#6639)",
+      "6694": "Edgar Munoz (#6694)",
+      "2874": "Edgar Velo (#2874)",
+      "747": "Jeff Smith (#747)",
+      "6490": "Jerry Viveros (#6490)",
+      "1217": "Jon Dominguez (#1217)",
+      "7296": "Pedro Blas (#7296)",
+      "6552": "Carlos Pineda (#6552)",
+      "9399": "Charles Crane (#9399)",
+      "5257": "Ignacio Lopez (#5257)",
+      "245": "Nelson Narvaez (#245)",
+      "535": "Bill Hall (#535)",
+      "8003": "Bobby Rodriguez (#8003)",
+      "8713": "Derrek Sanders (#8713)",
+      "813": "Fred O'Connell (#813)",
+      "5417": "Jaylen Taylor (#5417)",
+      "3978": "Jonathan Patterson (#3978)",
+      "521": "Kyle Marks (#521)",
+      "6192": "Miguel Fernandez (#6192)",
+      "6388": "Miguel Martinez (#6388)",
+      "1688": "Nate Souza (#1688)",
+      "8695": "Oscar Herrera (#8695)",
+      "6052": "Rogelio Cole (#6052)",
+      "5089": "David Jimenez (#5089)",
+      "5019": "Jon Martinez (#5019)",
+      "1896": "Danny Herrera (#1896)",
+      "62": "David Avila (#62)",
+      "8793": "Henry Meloche (#8793)",
+      "6194": "Javier Barajas (#6194)"
+    },
+    "flags": {
+      "4522": [
+        0,
+        0
+      ],
+      "6179": [
+        0,
+        0
+      ],
+      "6487": [
+        0,
+        0
+      ],
+      "7472": [
+        0,
+        0
+      ],
+      "923": [
+        0,
+        0
+      ],
+      "335": [
+        0,
+        0
+      ],
+      "784": [
+        0,
+        0
+      ],
+      "6878": [
+        0,
+        0
+      ],
+      "6639": [
+        0,
+        0
+      ],
+      "6694": [
+        0,
+        0
+      ],
+      "2874": [
+        0,
+        0
+      ],
+      "747": [
+        0,
+        0
+      ],
+      "6490": [
+        0,
+        0
+      ],
+      "1217": [
+        0,
+        0
+      ],
+      "7296": [
+        0,
+        0
+      ],
+      "6552": [
+        0,
+        0
+      ],
+      "9399": [
+        0,
+        0
+      ],
+      "5257": [
+        0,
+        0
+      ],
+      "245": [
+        0,
+        0
+      ],
+      "535": [
+        0,
+        0
+      ],
+      "8003": [
+        0,
+        0
+      ],
+      "8713": [
+        0,
+        0
+      ],
+      "813": [
+        0,
+        0
+      ],
+      "5417": [
+        0,
+        0
+      ],
+      "3978": [
+        0,
+        0
+      ],
+      "521": [
+        0,
+        0
+      ],
+      "6192": [
+        0,
+        0
+      ],
+      "6388": [
+        0,
+        0
+      ],
+      "1688": [
+        0,
+        0
+      ],
+      "8695": [
+        0,
+        0
+      ],
+      "6052": [
+        0,
+        0
+      ],
+      "5089": [
+        0,
+        0
+      ],
+      "5019": [
+        0,
+        0
+      ],
+      "1896": [
+        0,
+        0
+      ],
+      "62": [
+        0,
+        0
+      ],
+      "8793": [
+        0,
+        0
+      ],
+      "6194": [
+        0,
+        0
+      ]
+    },
+    "deals": {
+      "trade:18870": "In a trade with Seattle, Las Vegas received Trevon Washington (#5361), Georber Alvarez (#6092) and sent Danny Sanchez (#4811)",
+      "trade:19854": "In a trade with Portland, Las Vegas received Nate Souza (#1688) and sent Manny Moran (#7215), Luis Gortarez (#8610)",
+      "trade:19878": "In a trade with Pittsburgh, Las Vegas received Bill Hall (#535) and sent Carlos Beltran (#9832), Marcelino Bacardi (#8525)"
+    }
+  },
+  "previous_edition": "1981-08-30_461bc955c6db88b4"
+}

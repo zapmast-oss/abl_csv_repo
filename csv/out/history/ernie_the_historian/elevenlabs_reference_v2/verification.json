@@ -1,0 +1,664 @@
+{
+  "cutoff": "1981-08-30",
+  "foundation": "1980-11-01",
+  "counts": {
+    "keep": 26,
+    "replace": 27,
+    "add": 26
+  },
+  "documents": 79,
+  "bytes": 9564606,
+  "delta_bytes": 7978498,
+  "input_signature": {
+    "collection_manifest": "6f68f5e74d8a9ec596c82bd15a5cfea37a0acfa692db8ae180916f6bf284f6cc",
+    "warehouse": "39ffe6713f6b33a7054470ec8e8ff2ac464a5bc22a03162e9bd8a2e8a0b3e962",
+    "original_fingerprints": 221,
+    "prior_upload_documents": 34,
+    "additional_inputs": {
+      "messages": "eb9824065fd4fd03a0abed21e148a1aab87224f80f9b03a398286aac726f9531",
+      "players": "515d446bb899b0f903108da8e157cab39801ef1d50fe86937d20f1c891215d33",
+      "players_roster_status": "66ea2de3d037da13cc7047c8a1b669f7fd94ae68d105f083eb667f1deba260c8",
+      "teams": "21e6a928470510bcadcd0d2b3b7d40425b5c97b7a1f75a7aab4ffc59da75e65c",
+      "games": "aaeee5f3dfd3e8d2a01778e7f82310ec13db6eb81d7a1de2a90bf6814825b5f4",
+      "games_score": "0ab5443d6193a4acb754365819a21ffde5e65490a3e1d4f45ea257d2ee33aa1d",
+      "game_logs": "412d94d11a9e0da2bad7db19186d6ad9a7aa7e26a82d9e3535fb3ac0b58e1f31",
+      "players_game_batting": "7db764f715dc0d823af5426ebcc12a25e06579bd8da1c078c9ad69616af278bc",
+      "players_game_pitching_stats": "d943dab8bfc6d7f5ba96eede7e03847a5ce78f8bfb36341e6a7f69d0ad369a07"
+    }
+  },
+  "validated": {
+    "foundational_regular_games": 17497,
+    "foundational_postseason_games": 370,
+    "extension_games": 1571,
+    "unique_game_keys": 19438,
+    "preserved_notable_games": 317,
+    "foundation_players": 2231,
+    "franchise_openers": 240,
+    "active_1972_at_capture": 169,
+    "milestone_rows": 2098,
+    "season_and_career_record_rows": 1584,
+    "retired_status": {
+      "Active ABL roster at capture": 589,
+      "Retired at capture": 823,
+      "Affiliated outside active ABL roster": 686,
+      "Free agent at capture": 133
+    },
+    "verified_effective_date_reports": 0,
+    "game_reconciliation_exceptions": {}
+  },
+  "files": {
+    "10-season-1972.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 27392,
+      "sha256": "7e4fc2fd41c2886a86fd3414af8af7b3d618d7b7412f3e0dcac28cbeef75cca8"
+    },
+    "10-season-1973.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 24795,
+      "sha256": "c2287bbd983d3c32e5dd602c3a729bf6651259b8b2bcbe41fc229b33272cdc44"
+    },
+    "10-season-1974.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 27253,
+      "sha256": "8cd6ddaff9de2639837f254a866d3ce307fcc1f0fa2f39adc6fa48c4f56c123c"
+    },
+    "10-season-1975.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 25548,
+      "sha256": "4a1ded7d9ce474264a4a7bb49b9b97dcd36866af2ddbe917d674773628ba4209"
+    },
+    "10-season-1976.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 24883,
+      "sha256": "132081e848bc13035e42965059f160c609e36565b654fa3263c28a74f401bee2"
+    },
+    "10-season-1977.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 24369,
+      "sha256": "791448a92af74a84ae5a908bc2021b64ff34c9b87ca09393044948fb735b7198"
+    },
+    "10-season-1978.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 25366,
+      "sha256": "19e7f05383175dffaee6887b5a81b0b26d1a5d074022a83f5eef7420e183b793"
+    },
+    "10-season-1979.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 24234,
+      "sha256": "10618045d0ceaf8b91ff3cc4c6ad4dc71a8db8eec8013dfff873ee59d228bc5e"
+    },
+    "10-season-1980.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 24920,
+      "sha256": "6476865aeb624d2215f657d66bc60378e96215eabdb39fa52acd0646b495e735"
+    },
+    "20-abc-central-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 36096,
+      "sha256": "b2fa5da77e1bfa3bce0285ce154bb4638c0aff35e3e4151e5650234680b35d7b"
+    },
+    "20-abc-east-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 34638,
+      "sha256": "a6f63ea611697c8d18d0541a60c331f4c53fbdcf3d7aace57bc311bc2e0c55de"
+    },
+    "20-abc-west-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 34957,
+      "sha256": "f8610221b02d474f99e3f1b495ac72f8096396db60f6951556c7823d25580f06"
+    },
+    "20-nbc-central-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 34893,
+      "sha256": "809f9562dcbe58af1c5adcba34886eba2199e92639fbec1cdc42d39385d8aab8"
+    },
+    "20-nbc-east-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 35585,
+      "sha256": "bfe4c75e34a89a284a5ed4ecb2749800755a11861753841c8b2b778608f29834"
+    },
+    "20-nbc-west-franchise-histories-and-mount-rushmore.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 35276,
+      "sha256": "503000a505d0e7ef45c99c33a81381c5349c99390b3f8cb2b47bdaeed80bbae3"
+    },
+    "30-players-stories-and-landmark-games.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 31190,
+      "sha256": "535b1d150477f368f300cee71d64042ae34bbd00d4f67e8dff26f4c409d1653d"
+    },
+    "50-discoveries-games-1972-1974.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 128231,
+      "sha256": "64c74a2a3c4f6b532979140ecc4aaeb40d1cd47da06af6f22c08a56235282c7d"
+    },
+    "50-discoveries-games-1975-1977.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 138048,
+      "sha256": "c028b9e78080ec806d8e7763df78e37355cf39a56e64178f5bfa6ddb13883130"
+    },
+    "50-discoveries-games-1978-1980.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 143045,
+      "sha256": "7c03d61022e3893e8de953d565e28323e0ce33a6e8e527d8d5a71486bb0eb4cc"
+    },
+    "50-discoveries-milestones-franchises-and-features.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 56105,
+      "sha256": "c93fc656c235f2e47599cf4925d413c6fe27c10eb190d7dfe3ef1871d03acbc4"
+    },
+    "50-discoveries-player-awards-and-specialists.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 147360,
+      "sha256": "5a50afba6f98841668533cc365b023ea2df38f161c93177876f0118e24383479"
+    },
+    "50-discoveries-player-careers-and-opportunities.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 163830,
+      "sha256": "5879609efb91a86a0886b3069c6866187db7e5a7c4d59909b6889184a7cc0c8d"
+    },
+    "50-discoveries-trades-1972-1974.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 96222,
+      "sha256": "48d4c3c82f846a0942e6c9acd7b76caf22d52bec7e6d0524f3cde3f33ac7e72e"
+    },
+    "50-discoveries-trades-1975-1977.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 97210,
+      "sha256": "9624b943e737e6cadfc5c7f05ca8a9e4f9f9703a84a4bc07c82f76642ee74d58"
+    },
+    "50-discoveries-trades-1978-1980.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 106248,
+      "sha256": "57669c30d12fa2810ddc6eba005d759b3a8c1cfc43082bbc6ad0eb6966955fed"
+    },
+    "90-1981-08-30-franchise-snapshot.md": {
+      "action": "keep",
+      "replaces": [],
+      "bytes": 38414,
+      "sha256": "462a0a7356c0c625e2c4ec93b7317bab878767c43390da3697cc6aa2462b97aa"
+    },
+    "00-abl-historical-scope-and-method.md": {
+      "action": "replace",
+      "replaces": [
+        "00-abl-historical-scope-and-method.md"
+      ],
+      "bytes": 5949,
+      "sha256": "c31d28879817b3b231802611ee7685b1d8ead54795602c0092a892fe6b3acc3b"
+    },
+    "60-post-batting-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 12679,
+      "sha256": "21f0080bd527b55ba6c5160a43622f36a767cb5aa761c60c0b454b962af4c99b"
+    },
+    "60-regular-batting-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 12470,
+      "sha256": "c9038d38fd27b9b93e8f9107ac74d99514ef992d5db4f5679dc5f1f3db56483e"
+    },
+    "60-post-pitching-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 12607,
+      "sha256": "5f59bcd11a81b183b610c8828bde44ae8e900e0b92d69a54fe748e2b5a8397f2"
+    },
+    "60-regular-pitching-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 11330,
+      "sha256": "b65156d6e1d3c1a28e621c314f32a9ad70a0a442bb6c3355575d68d46ebcd4e4"
+    },
+    "60-post-single-game-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 2636,
+      "sha256": "62118dce93e4f5327f814f3e08bbea8a9c0ac56a8e8196a24e7d467e3198872c"
+    },
+    "60-regular-single-game-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 3771,
+      "sha256": "78d61e7a43ac1d22da7f6deb2589b90e1dc2bb3c7b9fb12196375a4c1f9c05bd"
+    },
+    "92-1981-08-30-regular-batting-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 12535,
+      "sha256": "004555bb9407fe02bbc67976fbbad3767687730391f85ff5b0b1febeccbe0225"
+    },
+    "92-1981-08-30-regular-pitching-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 11246,
+      "sha256": "5bb8ed26ffae6ab42f093de68519f2fa4f9a6d8590f59a32e7f87fac71ebfb68"
+    },
+    "92-1981-08-30-regular-single-game-records.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 3937,
+      "sha256": "fb9a6823bfd142b76c99dabe111d47693a45041648fadd4f13a641a38e20bcd3"
+    },
+    "70-player-encyclopedia-01.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239057,
+      "sha256": "f14a85f1ea5c1389be988427bdb15de2c09cad9524502342a000db846b79cb1e"
+    },
+    "70-player-encyclopedia-02.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 237603,
+      "sha256": "8907ddf2cb4e974cb68e3ac9da0aa61d485f78bb754d1f3c067a3bce5967709c"
+    },
+    "70-player-encyclopedia-03.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238828,
+      "sha256": "1442dd7d4ac7f26d3e8360d75f31746cbe289845ee79d91c82469aa9c81927a3"
+    },
+    "70-player-encyclopedia-04.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239251,
+      "sha256": "98076ebddfd6dfc8a39d88cdac9e1f4c4f8c6f32f8c3dc8e51b1d5058e24c28b"
+    },
+    "70-player-encyclopedia-05.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239290,
+      "sha256": "a9a728e9b75b1aac3f97b82e31b41dc201b0336fced3324237350277b175cd39"
+    },
+    "70-player-encyclopedia-06.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238261,
+      "sha256": "f3155e07b843fecfc83fde16bd517bb250e4e2dcb090c1739a31e54d1a3b34fc"
+    },
+    "70-player-encyclopedia-07.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238813,
+      "sha256": "b2e30f29c71b7adb6b1c457824757b5b44d2eccdaa12954f8797a7637a595d75"
+    },
+    "70-player-encyclopedia-08.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239260,
+      "sha256": "55034cb00e8c99b6600c914f68161eb783d6c69a4aee97c65d50efc41e61de9a"
+    },
+    "70-player-encyclopedia-09.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239790,
+      "sha256": "0c814085fa5c3e7e352d9d2caf4c7c13eba8d898e5a778f1026d6cbd6619e3f6"
+    },
+    "70-player-encyclopedia-10.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239647,
+      "sha256": "712bd60925f4675980c436acc97e11d91ba91dd21d29d70994f2d57a4d823729"
+    },
+    "70-player-encyclopedia-11.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238294,
+      "sha256": "63da3c678d2c9f6cc77967557ab5fc8ff8ed7de58eb535acf97e258c49f9c97e"
+    },
+    "70-player-encyclopedia-12.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239781,
+      "sha256": "fe9d76e4120f16d8cd01d62ffa3e540ec5e3946bcbe489a29e5741af2adf51c2"
+    },
+    "70-player-encyclopedia-13.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239154,
+      "sha256": "a80d0d4cf3e3cd757131d61b10a2a03feeaadfe2a98da3d999a304526b0d4e08"
+    },
+    "70-player-encyclopedia-14.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 239769,
+      "sha256": "955de7c8a847f5113f3554ad74e4fa6ae6f239d117e93c0f99aa4e04b76a1415"
+    },
+    "70-player-encyclopedia-15.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238168,
+      "sha256": "91aa89cc44a87fe078b4ae06da39db7819ad4da64516b29bfddc2ca879a2b8f9"
+    },
+    "70-player-encyclopedia-16.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 238626,
+      "sha256": "95a8a0006e71546a993eec464a0d4f946ff278e5f2b7e37a5bbb44732bca63f1"
+    },
+    "70-player-encyclopedia-17.md": {
+      "action": "replace",
+      "replaces": [
+        "40-player-directory-01.md",
+        "40-player-directory-02.md",
+        "40-player-directory-03.md",
+        "40-player-directory-04.md",
+        "40-player-directory-05.md",
+        "40-player-directory-06.md"
+      ],
+      "bytes": 165605,
+      "sha256": "f9056ddf37f07ce25b898b3f1e595f75532c4fab56d347ee106beee12ac794ac"
+    },
+    "95-1981-08-30-player-update-01.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 239419,
+      "sha256": "99b677b192cf13e78959a88d7483cdfb8b2eac20938ec41cd255026b1ab216ee"
+    },
+    "95-1981-08-30-player-update-02.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 238734,
+      "sha256": "b08c0b6fe2ca8f3632a90cbe748868195f4ff75078270a016ad15fd62d749845"
+    },
+    "95-1981-08-30-player-update-03.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 239777,
+      "sha256": "59bc5ee9c485090d21ea587c5789cec145c1fc184108f63fad64e8266f0e3531"
+    },
+    "95-1981-08-30-player-update-04.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 238744,
+      "sha256": "e84c9fa5265e3c541288fc7eb586276128a3373753852f59a380a5258c90df28"
+    },
+    "95-1981-08-30-player-update-05.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 239191,
+      "sha256": "09422f9ecb09415d0309e37adb5280c0a10c29cf8e3196f996be5a1b0e464155"
+    },
+    "95-1981-08-30-player-update-06.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 237939,
+      "sha256": "16c606bdb4927bb1e2b22a89324f2cb09dcfdfea20ab99d2c49002d048d28542"
+    },
+    "95-1981-08-30-player-update-07.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 239786,
+      "sha256": "89c3cd4f1e7b6be7b803d8a58a6d35b4976acb917938021de7faffddad628c87"
+    },
+    "95-1981-08-30-player-update-08.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 239401,
+      "sha256": "5de8680b99662ebff15a9cf10ce64d4b812757fde8d286e37dbd8bb30da50715"
+    },
+    "95-1981-08-30-player-update-09.md": {
+      "action": "replace",
+      "replaces": [
+        "91-1981-08-30-player-snapshot.md"
+      ],
+      "bytes": 32890,
+      "sha256": "82f52feed3bf68add77c9c0513884f4640847ac8c7629519cdaf97f377dbc028"
+    },
+    "98-1981-08-30-inaugural-players-active.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 7773,
+      "sha256": "6317bd1761b708aa16b57fd9902e0e64f77cb0a9a246c160c890468220ae1cab"
+    },
+    "61-post-milestones-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 3800,
+      "sha256": "95581869fbdfc6ab705e641d2c8ddbba26b124e95aaf400b705749b9880b6345"
+    },
+    "61-regular-milestones-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 104102,
+      "sha256": "b7475ce1575109045b12cd1763fe1a0193fb71d8c189dda1389628fe9fbc977b"
+    },
+    "93-1981-08-30-milestones-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 19856,
+      "sha256": "387ca6572a8374d151c5532604f84b0f0fd2dbb5aea4819dac7154a1855b4431"
+    },
+    "94-1981-08-30-milestones-watch.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 6314,
+      "sha256": "19447360cc1d504c0a7e3e01e5187e99707d9fa868c32842b39cc7336a73fedf"
+    },
+    "80-almanac-1972-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182309,
+      "sha256": "60019f8a279c982bb5f049fe1be6ff5761a17fccac35da2cbf014c24eb865c66"
+    },
+    "80-almanac-1973-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182077,
+      "sha256": "26468f3fa3945c8c01a5eed226125d79928843a5cccc7dc60d170c67d0f214d1"
+    },
+    "80-almanac-1974-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182637,
+      "sha256": "000384fba97887fcbbb6922f8de05d517310443318e63aea0e12196006e6659e"
+    },
+    "80-almanac-1975-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 181810,
+      "sha256": "0ea9771b37224f04d65d3f1e4dbc7830a3f79686ac2d2651f1abf8fcb335c736"
+    },
+    "80-almanac-1976-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182671,
+      "sha256": "8c392f2f6af248b8d9d250b0ba59c8859b0f4e5d429c30a354a574e8b0d7ca95"
+    },
+    "80-almanac-1977-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 181752,
+      "sha256": "4d7b31d84fb8871f645ce0a444cf77a7d7c1cf4bcca912a40a1a30e0ad40fdd3"
+    },
+    "80-almanac-1978-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182239,
+      "sha256": "e97a1c24557fe5fc0f3a454e0bedb37de892e95b8afda2333ea000f9beca7f40"
+    },
+    "80-almanac-1979-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 182441,
+      "sha256": "8ece17bb2878523e97d63f0eb5475d87b74adcf08e908bfd416b3f8436c85c4c"
+    },
+    "80-almanac-1980-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 181826,
+      "sha256": "6b6f42148e595c1b4e4b078d94413911521bb37399ea654a08c81058ca470981"
+    },
+    "96-1981-08-30-almanac-01.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 142785,
+      "sha256": "11d0a4fe2ad8222bf65357a6bb20a93e98451f5713b609176347c427a8221fa3"
+    },
+    "62-opening-day-1972-1980.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 26749,
+      "sha256": "d4facc03cf3f9dba6c2fe2ba05cc3347c58bba79515675138b1c2acfa19d2663"
+    },
+    "97-1981-opening-day.md": {
+      "action": "add",
+      "replaces": [],
+      "bytes": 3119,
+      "sha256": "699b93b14b5abf271e65b3af3f3f6a67f7d66c7d1ce5c59183a1f4bd1797bcef"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "method": "edition_v2 / 2.0",
+  "method_manifest_sha256": "20ef5c2615dd9bea4a377764123a86b4a4113a6d95040dd4c220a051684db061",
+  "foundation": "1972-1980",
+  "extension": "1981-08-30",
+  "batches": {
+    "nbc-east": {
+      "clubs": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "seconds": 4.367,
+      "hashes": {
+        "extension.csv": "383e6e719f1572ca297effc957dc9c418b66273ef7f5a110dd5794f1d7f3215d",
+        "foundation.csv": "301f8965ac8031b8745f5a59248c5408c50d182a1919fc02692c7b4aa878ea83",
+        "frozen.csv": "78a7357e5b28ef461265ce2a528d040d1263da044fc91f1edcc1e63bddde0d03",
+        "stress.csv": "97d35b5dda3553a8c48a57aa59cec8b83d58455627cef911b798ee3aeb319e24"
+      },
+      "status": "validated"
+    },
+    "nbc-central": {
+      "clubs": [
+        4,
+        5,
+        11,
+        12
+      ],
+      "seconds": 4.37,
+      "hashes": {
+        "extension.csv": "d95b79dd31f36db8ae0139c4bd8cf35f23794e995d3a994b04007e198240e2d7",
+        "foundation.csv": "6429c616293b97648c8014b41980bcfe3fe2e74eeae79bcfd65f483bb608ea49",
+        "frozen.csv": "99256ebda176cddde08413d2f538df31d768b8cd668c6fc5d190b0bd7f5f95ca",
+        "stress.csv": "4e27a3e0b586008ff0cd7596b483a130e61f93c2874e46c4b3fd872a00a10fcf"
+      },
+      "status": "validated"
+    },
+    "nbc-west": {
+      "clubs": [
+        2,
+        7,
+        9,
+        10
+      ],
+      "seconds": 4.352,
+      "hashes": {
+        "extension.csv": "fc2af87eafdab7fdc1d9c05a568c85be2076232e35c20f983b09e9c3dc522efc",
+        "foundation.csv": "2740eb7cefeeb84d24e929a4eacada2b7044d9e9f58d4d0ea8d6e2d11acf54aa",
+        "frozen.csv": "362c73f92bafb302c0001b638f9e3e247614749ae91985a24b86cf5be4a04572",
+        "stress.csv": "a91776bf26e0c78840a8a7c834651ceb7fa02dd5f448f3964645790440a0744f"
+      },
+      "status": "validated"
+    },
+    "abc-east": {
+      "clubs": [
+        15,
+        20,
+        21,
+        22
+      ],
+      "seconds": 4.357,
+      "hashes": {
+        "extension.csv": "0f117665b5c23486a5f1abcbceceb07466576b8cdc202d736ed5b75f24695d7f",
+        "foundation.csv": "d5b947d814d75c9f758113ad2851e7d58384bddbc0883180d768d3793e66185a",
+        "frozen.csv": "49bf14a59b32a94b8e05b125cf5ef7f4594b9a7cbd794325709f1ff45ed69d2f",
+        "stress.csv": "f708e32fed3ec97ee33bcb5d8d3208609053549a3a6754cefff41fdd9f8e40d3"
+      },
+      "status": "validated"
+    },
+    "abc-central": {
+      "clubs": [
+        14,
+        16,
+        19,
+        23
+      ],
+      "seconds": 4.394,
+      "hashes": {
+        "extension.csv": "74f75deb1518cdfbbd3a033c3c743be629899d133eb78a0278d3c1e3d44fbcf8",
+        "foundation.csv": "7964fe41592c95b1c372dbf1f5f33a82b589a58d7bcdb9078c54d674808696ca",
+        "frozen.csv": "0cffb1d12982f986aac8bae5bc53d6d1d4ff0126db8e2a08c27845052d3d40cf",
+        "stress.csv": "4ff15c36349f9ae33a8054c814f134c33bc98554148e82161760fab70c182e6d"
+      },
+      "status": "validated"
+    },
+    "abc-west": {
+      "clubs": [
+        13,
+        17,
+        18,
+        24
+      ],
+      "seconds": 4.363,
+      "hashes": {
+        "extension.csv": "78b421476b7e94b87d4a68c79fc0df70dc262cb5d706ee15f0bcb1566c0d629f",
+        "foundation.csv": "821fb6c2fe869fb976c6f1526698b92a98d4cab954dbff73bc35d066c8f0df0c",
+        "frozen.csv": "3656dc6b49a052b7c41f2c6903cd5d2116558ecccd2fedcb269489979eb31fa4",
+        "stress.csv": "4a972b2d9ae63c0a7805388bb76e10eeacfa64d178421cc3bcc651d0eee5f673"
+      },
+      "status": "validated"
+    }
+  },
+  "pending_divisions": []
+}

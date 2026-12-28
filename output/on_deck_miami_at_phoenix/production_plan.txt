@@ -1,0 +1,94 @@
+ON DECK — MIAMI AT PHOENIX
+Proposed full production plan · Sim Baseball Vision
+Baseball date: Monday, August 31, 1981 · Standings through August 30
+Review status: awaiting approval before edit, capture or render
+
+1. CREATIVE REFERENCE
+
+Primary master
+H:\SBV Video Backup\Production Masters\1981_Prod_Mast\The Baseball Observer A411 Trade Deadline.mp4
+20:31.851 · Resolve-encoded MP4 · H.264 Main · 1920×1080 · 60 fps progressive
+16:9 · square pixels · Rec.709 video range · 8-bit 4:2:0 · video about 49.9 Mb/s
+AAC-LC stereo · 48 kHz · 320 kb/s · embedded start timecode 01:00:00:00
+
+Related export
+H:\SBV Video Backup\Production Masters\1981_Prod_Mast\The Baseball Observer A411 trade.mp4
+20:28.67 · same sampled presentation sequence · 1920×1080 at 24 fps · video about 25.7 Mb/s
+Use the explicitly titled 60 fps master as the main reference. The short-named export provides a useful cadence comparison, but exact editorial equivalence was not established.
+
+Observed picture and editorial techniques in the primary master
+• 00:00–00:08.5. Green and white circular ABL emblem centered on black. The first movement sampled is the handoff to the show card, rather than continuous animation on the emblem.
+• About 00:08.5–00:09.6. Horizontal push exchanges the emblem for the ABL411 card. The show card uses a deep navy technical/field-line texture, bright white and red italic block display lettering, metallic outlines, diagonal red/blue edge accents, and tiny spaced uppercase supporting labels. The exact font files cannot be identified from the flattened MP4.
+• About 00:20–00:21. A second lateral push moves from the title card into the OOTP score dashboard. Small player headshots are adjacent to score rows. Around 01:25 the score view shows a player hover panel. Around 01:50 the attention moves to standings. The main pacing comes from held source panels, a cursor or hover detail, and changes of page rather than continuous pans or zooms.
+• Around 02:51–03:15 the spoken analysis turns to Miami as the Miami club dashboard and player detail appear in the sampled frames. Around 05:37–05:57 the reference narration discusses Boston while the Boston panel is visible. These are sampled speech-to-picture checks. Make the short On Deck visuals track the sentence or beat rather than imposing the master’s longer holds.
+• Team identity primarily comes from small crests and club-colored ribbons around the OOTP data. Miami shows a gold treatment and Chicago or Las Vegas shows red. Standings use charcoal, cool blue headings and pale type. The samples show dense standings, game lines, player stats and hover cards. They do not establish an editable lower-third, matchup template or Fusion comp. Rebuild only the needed data as clean, readable cards.
+• By about 19:58 the ABL411 card has replaced the league-home screen and holds through the end. The observed sign-off lands around this change. Keep that bookend structure for On Deck and use the existing On Deck artwork with a matchup tag.
+
+Audio from the flattened master
+• One stereo AAC program stream is present. Measured full mix: −18.9 LUFS integrated, 5.5 LU range, +0.1 dBTP.
+• Sound begins near 00:03.53; recognizable speech starts around 00:09.3 at the first push. In representative body windows the mid channel measured roughly −21 to −22 dBFS RMS and the side channel about −35 dBFS RMS. That is consistent with a centered narration over a lower stereo bed, but the stem levels cannot be recovered from the mix.
+• The title holds after the sign-off, with audible signal measured to about 20:24.31 and about 7.54 seconds of near-silence after it. The music track, clearance and exact ducking automation were not established. Do not lift the flattened mix for this production.
+• On Deck WAV: 197.4625 seconds, 48 kHz, 24-bit PCM, effectively dual mono, −11.2 LUFS integrated and −0.1 dBTP. Preserve the source file. Once approved, use a centered voice track and separate stereo bed, then adjust clip gain and automate the music with Fairlight. Let music carry the lead-in and tail, and dip it under both voice and dense numbers. Proposed web mix: approximately −16 LUFS integrated and at or below −1 dBTP, pending the delivery target. Make final measurements on the program mix.
+
+2. VERIFIED ASSET INVENTORY
+
+Local OOTP source root, abbreviated OOTP below:
+C:\Users\earld\OneDrive\Documents\Out of the Park Developments\OOTP Baseball 26\saved_games\Action Baseball League.lg
+
+Available now
+• Source WAV: C:\Users\earld\Scripts\SBV Production\ABL-John_On_Deck_Mia_at_Pho.wav
+• Verified narration_transcript.srt and production_review_and_cue_sheet.txt beside this plan. All sequence offsets below are WAV-relative and approximate.
+• ABL emblem, Miami and Phoenix marks, and all other spoken-team logos: C:\Users\earld\Scripts\Sim Baseball Vision\ABL Logos. Main logo files are Miami_Hurricanes_gold.png and Phoenix_Firebirds.png.
+• Existing show title artwork: C:\Users\earld\Scripts\Sim Baseball Vision\Baseball Matters\1981-08-01 Trade Deadline\On Deck_ Vintage Baseball Pregame Title Card.png. Its gold uppercase serif title, black stadium and warm floodlights are the distinct On Deck brand. The pictured background is show artwork. Use an independently verified stadium image to represent Phoenix Grounds.
+• Identity-checked OOTP portraits, all native transparent PNGs at 90×135. The matching HTML player reports identify the subjects and the sampled images show the expected clubs:
+  Tony Zacate — OOTP\news\html\images\person_pictures\player_1440.png, Phoenix
+  Pat Watters — OOTP\news\html\images\person_pictures\player_1972.png, Miami
+  Alex Monge — OOTP\news\html\images\person_pictures\player_5242.png, Phoenix
+  Daniel Vega — OOTP\news\html\images\person_pictures\player_8655.png, Miami
+  Dwayne Postell — OOTP\news\html\images\person_pictures\player_9405.png, Miami
+• Existing visible Watters baseball card: C:\Users\earld\Documents\ABL Players Baseball Cards Fronts\Pat Watters 91 1B MIA.jpg. Existing Monge card: C:\Users\earld\Scripts\Sim Baseball Vision\Baseball Matters\1981-08-01 Trade Deadline\01 Player Cards\PHO Alex Monge 26 LF PHO.png. Both are useful as references or brief inserts. For a consistent main graphic, use the verified portrait in a small inset and keep all type editable. Avoid enlarging the 90×135 headshots to fill the frame.
+• Verified standings and game records in the repository. Game 1561 is the Charlotte 5, Miami 6 walk-off. Game 1444 is Phoenix 3, Dallas 0, August 19. Game 1565 is Phoenix 4, San Diego 1, August 30. Pregame schedule game 1575 is Miami at Phoenix on August 31, listed 7:05. The schedule provides no zone label.
+
+Native sources located, with shot capture pending
+• Phoenix Grounds model: OOTP\3d_ballparks\compositions\sc\phoenix_grounds.sc and OOTP\3d_ballparks\compositions\ootp3d\phoenix_grounds.ootp3d. The August 19 Dallas–Phoenix full replay (OOTP\replays\replay_1444.rpl) contains the correct teams, date and a Phoenix Grounds greeting. Use a neutral field view from that authentic OOTP venue as an establishing shot. Exclude the Dallas scoreboard or other time-specific action from the establishing insert.
+• Walk-off source: OOTP\replays\replay_1561.rpl and OOTP\replays\highlight_1561.rpl. Both file headers identify Charlotte at Miami, August 30, 1981. The full replay names Hurricanes Park and the highlight includes the scoring call for Dwayne Postell. The matching native box and pitch log confirm Watters’s hit. The files are replay assets. No finished MP4 or MKV of this exact play was confirmed in the sampled backups.
+• OOTP native IDs can recur by season. The replay and box numbered 1575 in this OOTP report tree identify Atlanta at Chicago on September 2, 1980. They cannot supply Phoenix imagery for the August 31 matchup. Confirm season, date, teams and venue in the replay before capture.
+• After approval, use a disposable copy of the OOTP save or the established isolated replay workflow. Capture the 1561 final pitch, infield-to-left view and winning run from the native replay. Verify 5–5, bottom nine, two outs, 1–2, Watters batting and Postell scoring before taking a clip. Capture a clean Phoenix Grounds establishing angle separately. Keep original save and replay files untouched. If capture fails, use the still portraits and a clearly labeled “Play-by-play reconstruction” based on game 1561, pending approval of that fallback.
+
+Still needed or pending
+• Finished capture of the exact walk-off and a clean Phoenix Grounds establishing shot.
+• Approved music bed and stingers, with a source and usage clearance. Existing title art supplies brand graphics. No matching isolated reference stems or source music were verified.
+• Final delivery target and approval of new editable stat cards, matchup card and end slate. No matching editable ABL411 graphics project, font package or Fusion macro was located in the inspected locations. Slugger Monogram was found in a local asset folder. It was not identified as the reference lettering and is unnecessary when using the existing title artwork.
+• Backup media search scope included the named H: master directory, the August Division Challenges master, sampled recent H: OBS originals, local SBV artwork and the OOTP save’s reports, portraits, replay and ballpark directories. OBS file names are recording dates. Sampled unrelated footage does not establish absence from every recording.
+
+3. FULL EDIT MAP
+
+00:00–00:06  OPEN. Center the ABL emblem briefly on black, then use the reference-style horizontal push into the existing gold On Deck title. Reveal Miami and Phoenix logos and the matchup as an editable overlay. Use the quiet lead-in for the stinger.
+00:06–00:23  DATE AND RACE CONTEXT. Keep the title into “Welcome to On Deck,” then move to an August-to-September strip. Reveal Charlotte 1½, Dallas 1, Phoenix 1 and Las Vegas 1 only when the narrator reaches the four tight divisions. Use a date footer for August 31 and standings through August 30.
+00:24–00:34  MATCHUP / MIAMI RECAP. Show the two-club badge. Cut on “Miami just swept Charlotte” to a four-game sweep strip. Keep faces and names out of this first wide graphic.
+00:34–00:45  WALK-OFF. Show the verified 1561 scoreboard and two-out 1–2 count before the pitch. Use a portrait inset on Watters’s name. On “singles to left,” cut to the recovered replay at contact. Follow Postell across and update the score to 6–5 only on the run. If the reconstruction fallback is approved, use simple bases and ball-path markers with the same factual sequence.
+00:45–00:59  TWO MIAMI RACES. First show Charlotte’s 1½-game division lead. Switch to a distinct NBC wild-card board for Miami’s 7–3 challenge, Detroit overtaken and Chicago ½ GB. Keep the two races on different cards.
+01:00–01:20  PHOENIX CONTEXT. Cut on “Phoenix” to the authentic ballpark establishing shot or the approved team-logo fallback. Use Phoenix and San Francisco logos over a charcoal board, reveal pre-challenge tie, Phoenix won three of four and now leads by one. If showing SF’s 18-run game, label Tampa Bay and August 19. Use a modest horizontal push back to the two-logo standings after that aside.
+01:20–01:34  BATS TO WATCH. Show Vega on his spoken name, then Monge on his. Use the same portrait scale and stat-card system. Label both “Aug. 1–19, 1981” and use 13-for-37 and 3 HR. Add a separate August 19 Dallas result only after the home-run reference.
+01:34–01:48  ZACATE. Build the illustrated card from his verified Phoenix portrait and native stats. Reveal “Aug. 30 at San Diego · 7⅔ IP · 1 R” on the spoken line. Use “Recent outing” in the header. Remove the card before the discussion of tonight.
+01:49–01:58  THE GAME QUESTION. Use a restrained basepath or pitch-count graphic about taking longer at-bats. An authentic neutral bullpen view, if captured, can sit behind the type. Keep this beat free of specific starter predictions.
+01:59–02:17  NEXT FEATURE. Chicago at Charlotte. Reveal Chicago’s 7–3 and 1 GB in the Central, then slide to the alternate wild-card route. End on Charlotte’s crest and the series-reset line.
+02:18–02:38  THURSDAY WATCH. Present two possible matchups on separate panels and label the Showcase selection pending. Reveal Boston +3, Houston +8 and the five St. Louis wins in the challenge window, then Las Vegas +1 over each of Denver and Seattle.
+02:39–02:53  BACK TO THE GAME. Return to the lead matchup with “Listed 7:05.” Briefly pair Miami’s East and wild-card routes with Phoenix’s one-game NBC West lead. Keep the layout larger and simpler than the ABL411 dashboard.
+02:54–03:10  CLOSE THE LOOP. Use verified replay details or neutral baseball imagery on the late-inning discussion. Bring back the August 30 1–2 single at 03:01 as a short dated callback. Land on the Miami–Phoenix title and logos as the final sentence ends.
+03:10–03:17.463  END HOLD. Retain the native WAV tail as the provisional end-card window. Use a clean music fade and a legible final slate, inspired by the reference’s sustained closing card. Confirm final duration after the edit.
+
+4. ASSEMBLY IN RESOLVE STUDIO / FUSION — AFTER APPROVAL
+
+DaVinci Resolve Studio 21.2.1.7 and its Fusion interface responded through the local scripting API. The open Untitled Project reported zero timelines during inspection. The primary MP4 can furnish visual timing samples. Its flattened graphics have no editable nodes to reuse.
+• Stage approved copies in a new production folder outside H:. Keep source, graphics, replay captures, audio and deliverables separated. Create a new project for this production after approval, with 1080p60 set before media is added. Place the WAV as a locked timing spine. Import the SRT as a timing reference, then conform caption and cue edges to the approved frame rate.
+• Build one horizontal push in Fusion with Transform, Merge, a rectangular mask and eased keyframes. Reuse at the title and two or three main editorial turns. Use hard cuts for the walk-off, portrait changes, and statistic reveals. Where a crop needs movement, use a shallow controlled push and stop before figures appear. Preserve the source’s preference for a readable hold.
+• Reuse the On Deck artwork without trying to reconstruct its baked lettering. For editable overlays, audition a bold condensed sans for numbers and labels and a readable sans for supporting text. Barlow Condensed and Source Sans 3 are proposed options if installed and approved. Use a gold accent, warm white and charcoal as the On Deck palette, with logos and disciplined team color on their own panels. The dark scoreboard, team-color ribbon and evidence-led reveal come from the creative reference. Match type and color by visual approval, since the ABL411 font and exact RGB values are unknown.
+• Build modular Fusion compositions for the matchup lockup, standings splitter, 1561 scorebug and player stat card. Use Text+ with separate name, team, stat and date inputs. Keep portraits, logos, numbers and source dates independently replaceable. Use corner guides and check phone-size legibility. A two-line nameplate and two stat fields are ample for this narration.
+• In Fairlight, keep narration, approved music and replay ambience on independent tracks. Lift music on graphics-only portions and duck it under dialogue. Check speech at low playback level, caps on hot transients and no fold-down problems. Use the reference mix as a pacing cue and the approved target for actual delivery.
+• Proposed delivery matching the primary reference: 1920×1080, 60 fps progressive, square pixels, Rec.709 video range. Review file in H.264 MP4 with AAC stereo, 48 kHz, up to 320 kb/s. The source master runs about 50 Mb/s video; use that only if a matching handoff is desired. Confirm export platform and whether a separate preservation master is wanted before choosing a preset.
+• Before any eventual export, check play identity and venue, August 1–19 batting sample labels, August 30 standings, no starter claim for Zacate, provisional Thursday matchups, and the 7:05 listing without an inferred time zone. Check captions and all five names against the SRT. Review sync, transition lengths, edge crops and measured mix levels.
+
+APPROVAL ITEMS
+
+Approve the On Deck artwork and reference-style motion treatment, the authentic replay/park capture approach and the labeled fallback for an unavailable shot. Confirm music selection, audio target and delivery preset. H: was accessed read-only and the work to this point consisted of inspection, verification and this plan.

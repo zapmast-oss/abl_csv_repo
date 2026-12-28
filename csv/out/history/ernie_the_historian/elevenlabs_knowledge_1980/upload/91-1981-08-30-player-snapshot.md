@@ -1,0 +1,2239 @@
+# ABL historical snapshot through August 30, 1981 · Foundational players
+
+Action Baseball League (ABL), league 200. Historical snapshot through August 30, 1981. The 1981 season was still in progress. Live league questions require separately dated current intelligence.
+
+The retirement flag describes this capture. An unset flag supplies no retirement date or active-roster confirmation.
+
+- A.J. Faust (player ID 1799). No ABL appearance found by August 30, 1981. Retired at capture.
+- A.J. Lee (player ID 1812). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Aaron DeBolt (player ID 1317). No ABL appearance found by August 30, 1981. Retired at capture.
+- Aaron Jackson (player ID 6967). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Aaron Laxton (player ID 703). No ABL appearance found by August 30, 1981. Retired at capture.
+- Aaron McDonald (player ID 1312). No ABL appearance found by August 30, 1981. Retired at capture.
+- Aaron Miller (player ID 2456). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Aaron Southard (player ID 975). No ABL appearance found by August 30, 1981. Retired at capture.
+- Aaron West (player ID 1521). No ABL appearance found by August 30, 1981. Retired at capture.
+- Aaron Woodring (player ID 3450). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Aaron Wright (player ID 5791). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Abdoulaye Bonnet (player ID 2199). No ABL appearance found by August 30, 1981. Retired at capture.
+- Abel Johnson (player ID 1846). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Achim Clark (player ID 683). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Bennett (player ID 271). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Boone (player ID 285). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Adam Collins (player ID 186). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Dicke (player ID 1565). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Adam Fairbanks (player ID 790). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Farmer (player ID 1545). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Hidy (player ID 1267). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Adam Jahn (player ID 1734). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Adam Mathieu (player ID 255). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Moore (player ID 496). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Raider (player ID 1452). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Rapoport (player ID 853). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Adam Smith (player ID 7372). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Adam Strate (player ID 726). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Adam Vecchioni (player ID 1265). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Wheeler (player ID 3711). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adam Wilson (player ID 1952). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Adan Reid (player ID 301). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adan Reid Jr. (player ID 4410). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Addie de Ruijter (player ID 1849). ABL appearances with Miami Hurricanes, Phoenix Firebirds. Retirement flag unset at capture.
+- Adrian Smith (player ID 6922). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Adrian Walrod (player ID 1687). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Adrian Witczak (player ID 624). No ABL appearance found by August 30, 1981. Retired at capture.
+- Adrian Wolfram (player ID 653). No ABL appearance found by August 30, 1981. Retired at capture.
+- Agustin Martinez (player ID 3437). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Agustin Prada (player ID 433). No ABL appearance found by August 30, 1981. Retired at capture.
+- Agustin Tapia (player ID 4705). ABL appearances with Charlotte Colonels, Houston Mavericks. Retirement flag unset at capture.
+- Ahmed Hayes (player ID 5029). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Aidan Coleman (player ID 1026). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Aiden Watkins (player ID 6643). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Ajani Price (player ID 6777). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Al McHaney (player ID 4830). ABL appearances with Miami Hurricanes, Denver Rocketeers. Retirement flag unset at capture.
+- Al Quezada (player ID 5087). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alan Gilchrist (player ID 2688). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Albert Chavez (player ID 4686). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Albert Garcia (player ID 989). No ABL appearance found by August 30, 1981. Retired at capture.
+- Albert Munroe (player ID 5130). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Alberto Abad (player ID 4807). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Alberto Acevedo (player ID 4601). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alberto Garza (player ID 63). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alberto Pacheco (player ID 2008). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Alec Cox (player ID 889). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alejandro Asencio (player ID 1062). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alejandro Galaviz (player ID 4976). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alejandro Peinado (player ID 1898). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alejandro Rosado (player ID 473). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Alex Acosta (player ID 1010). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Alvarez (player ID 6915). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Alex Araujo (player ID 116). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Barwick (player ID 218). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Bautista (player ID 7886). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Alex Cano (player ID 5935). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Diaz (player ID 4648). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Alex Diaz (player ID 6716). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Alex Dunlap (player ID 9397). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Alex Enriquez (player ID 944). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Escobedo (player ID 8229). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Alex Feria (player ID 1999). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Fernandez (player ID 2901). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Alex Francis (player ID 5841). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Alex Galton (player ID 1955). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Gonzales (player ID 4321). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Alex Gonzalez (player ID 1239). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Alex Green (player ID 5205). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Hensler (player ID 879). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Hinojosa (player ID 1341). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Lander (player ID 779). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Alex Maldonado (player ID 1676). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Martinez (player ID 4). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Monge (player ID 5242). ABL appearances with Phoenix Firebirds, Houston Mavericks. Retirement flag unset at capture.
+- Alex Montes (player ID 1551). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Moreno (player ID 4691). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Alex Nichols (player ID 328). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex O' Donell (player ID 5585). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Alex Ochoa (player ID 2804). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Alex Perez (player ID 7584). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Alex Raez (player ID 4567). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Ramirez (player ID 4753). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Alex Reyes (player ID 847). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Alex Reyna (player ID 4432). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Alex Rodriguez (player ID 4651). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Salas (player ID 3991). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Salazar (player ID 588). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Sandoval (player ID 7426). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Alex Sotomayor (player ID 7404). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Spann (player ID 6790). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alex Valdez (player ID 1328). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Vargas (player ID 1361). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alex Zarate (player ID 5613). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Alexis Bessi (player ID 1403). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alexis Galvez (player ID 181). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alexis Gonzalez (player ID 1532). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alexis Perez (player ID 5836). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Alfonso Herrera (player ID 8783). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Alfonso Llamas (player ID 1364). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Alfonso Sanchez (player ID 626). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alfredo Garcia (player ID 6001). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Alfredo Guzman (player ID 1304). No ABL appearance found by August 30, 1981. Retired at capture.
+- Alfredo Noriega (player ID 716). ABL appearances with Dallas Rustlers, Chicago Fire. Retirement flag unset at capture.
+- Alfredo Ramirez (player ID 7556). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Alfredo Sanchez (player ID 4391). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alonzo Cuellar (player ID 8137). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Alvaro Brown (player ID 6662). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Alvaro Espinoza (player ID 5044). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Alvaro Marrero (player ID 4486). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Alvin Fallon (player ID 2455). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Amari Carter (player ID 4683). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Amari Humphrey (player ID 4433). No ABL appearance found by August 30, 1981. Retired at capture.
+- Amari McCray (player ID 6706). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Amari Moore (player ID 4865). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Amari Turner (player ID 5779). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Amaro Caxada (player ID 6574). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andre Willis (player ID 5480). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andres Arenas (player ID 6066). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Andres Banuelos (player ID 1103). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andres Cardiel (player ID 320). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andres de la Cruz (player ID 817). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andres Martinez (player ID 7451). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Andres Ortega (player ID 2940). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andres Quezada (player ID 4720). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andres Salas (player ID 5914). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Andrew Flugence (player ID 5316). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Andrew Freeman (player ID 964). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andrew Gilbert (player ID 4870). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Andrew Mitchell (player ID 1620). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andrew Purtlebaugh (player ID 2171). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andrew Quirk (player ID 6724). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andrew Williamson (player ID 7). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Andy Ayala (player ID 2051). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Andy Brink (player ID 1839). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Andy Casas (player ID 5093). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Andy Damrow (player ID 265). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andy Gadd (player ID 3115). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Andy Gonzales (player ID 1448). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andy Salazor (player ID 1170). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andy Smith (player ID 858). No ABL appearance found by August 30, 1981. Retired at capture.
+- Andy Warren (player ID 1576). No ABL appearance found by August 30, 1981. Retired at capture.
+- Angel Casillas (player ID 5481). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Angel Delgado (player ID 2360). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Angel Garza (player ID 164). No ABL appearance found by August 30, 1981. Retired at capture.
+- Angel Sandoval (player ID 2107). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Angelo Pena (player ID 553). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Angelo Serna (player ID 305). No ABL appearance found by August 30, 1981. Retired at capture.
+- Angelo Villa (player ID 1588). No ABL appearance found by August 30, 1981. Retired at capture.
+- Anthony Graves (player ID 6026). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Anthony Jackson (player ID 985). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Anthony Solomon (player ID 589). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Anton Garay (player ID 5873). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Anton Garza (player ID 2577). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Antonio Acevedo (player ID 4653). No ABL appearance found by August 30, 1981. Retired at capture.
+- Antonio Barbieri (player ID 7943). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Antonio Burron (player ID 1066). No ABL appearance found by August 30, 1981. Retired at capture.
+- Antonio Chavezgarcia (player ID 2631). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Antonio Coello (player ID 4524). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Antonio Garcia (player ID 4515). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Antonio Hernandez (player ID 408). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Antonio Hernandez (player ID 857). No ABL appearance found by August 30, 1981. Retired at capture.
+- Antonio Jimenez (player ID 819). No ABL appearance found by August 30, 1981. Retired at capture.
+- Antonio Luciano (player ID 6649). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Antonio Pineda (player ID 10049). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Antonio Romo (player ID 26). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Antonio Scott (player ID 371). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Antonio Serrano (player ID 965). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Antony Walker (player ID 1060). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Anvar Huseinov (player ID 4586). No ABL appearance found by August 30, 1981. Retired at capture.
+- Apostolos Georghiou (player ID 8032). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Armando Bolanos (player ID 1866). No ABL appearance found by August 30, 1981. Retired at capture.
+- Armando Garcia (player ID 4854). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Armando Juarez (player ID 2959). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Armando Molina (player ID 5106). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Armando Rodriguez (player ID 104). No ABL appearance found by August 30, 1981. Retired at capture.
+- Armando Romero (player ID 754). No ABL appearance found by August 30, 1981. Retired at capture.
+- Arnold Brumley (player ID 881). No ABL appearance found by August 30, 1981. Retired at capture.
+- Arthur Blin (player ID 1162). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Arthur Rizzo (player ID 3555). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Artur Vaulin (player ID 6112). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Arturo Andres (player ID 5825). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Arturo Garcia (player ID 206). No ABL appearance found by August 30, 1981. Retired at capture.
+- Arturo Garcia (player ID 5899). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Arturo Gonzalez (player ID 5575). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Arturo Ortega (player ID 2266). No ABL appearance found by August 30, 1981. Retired at capture.
+- Arturo Pineda (player ID 917). No ABL appearance found by August 30, 1981. Retired at capture.
+- Arturo Tovar (player ID 6225). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Arturo Zauala (player ID 2352). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Atsumi Okinaka (player ID 7958). No ABL appearance found by August 30, 1981. Retired at capture.
+- Austin Brear (player ID 484). No ABL appearance found by August 30, 1981. Retired at capture.
+- Austin Witt (player ID 1151). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Barry Wilson (player ID 294). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Ben Benton (player ID 967). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Ben Blythe (player ID 2209). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ben Dust (player ID 2706). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ben Kaminski (player ID 499). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ben Kroger (player ID 1707). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ben Nattrass (player ID 2673). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Ben Sabine (player ID 5882). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Benedicto Brown (player ID 8759). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Bernardo Valenzuela (player ID 5838). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Bernie de los Santos (player ID 279). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bert Calderon (player ID 5819). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bert Lopez (player ID 6733). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Bill Apodaca (player ID 1053). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Borden (player ID 1987). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Bill Carolina (player ID 1373). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Contreras (player ID 606). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Corona (player ID 2084). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Corvin (player ID 993). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Garcia (player ID 4741). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bill Hackman (player ID 1000). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Bill Hall (player ID 45). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Hall (player ID 535). ABL appearances with Las Vegas Gamblers, Pittsburgh Express. Retirement flag unset at capture.
+- Bill Haywood (player ID 5893). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Bill Hosea (player ID 4673). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bill Martenson (player ID 1014). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Bill Mendoza (player ID 5009). ABL appearances with Charlotte Colonels, Minneapolis Blizzard. Retirement flag unset at capture.
+- Bill Page (player ID 2609). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bill Parlier (player ID 914). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Bill Rambow (player ID 841). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Bill Ramirez (player ID 308). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Rodriguez (player ID 2440). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Walasek (player ID 924). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bill Ybanez (player ID 6333). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Billy Gutierrez (player ID 6687). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Billy Martinez (player ID 6071). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Billy Mendoza (player ID 5466). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Billy Sada (player ID 702). No ABL appearance found by August 30, 1981. Retired at capture.
+- Billy Sanders (player ID 501). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Billy Sanders (player ID 1903). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Billy Schocke (player ID 254). No ABL appearance found by August 30, 1981. Retired at capture.
+- Blaine Merkley (player ID 5761). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Blake Ayala (player ID 511). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Blake Bluestein (player ID 765). No ABL appearance found by August 30, 1981. Retired at capture.
+- Blake Gullotta (player ID 520). No ABL appearance found by August 30, 1981. Retired at capture.
+- Blake Mullens (player ID 523). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Blake Williamson (player ID 803). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bob Brooks (player ID 921). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bob Edwards (player ID 3020). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bob Newman (player ID 997). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Bobby Angel (player ID 6086). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Bobby Angel (player ID 6550). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Bobby Aparicio (player ID 5880). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Bobby Arreguin (player ID 5018). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Bobby Bergman (player ID 1621). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Brito (player ID 289). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Cerbantes (player ID 114). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Cole (player ID 422). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Diaz (player ID 6606). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Earney (player ID 1126). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Gamble (player ID 36). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Garcia (player ID 5805). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Garcia (player ID 5871). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Bobby Gates (player ID 503). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Jackson (player ID 2580). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Bobby Johnson (player ID 1682). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Kinney (player ID 2640). ABL appearances with Minneapolis Blizzard, Portland Lumberjacks. Retirement flag unset at capture.
+- Bobby Lee (player ID 957). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Lowe (player ID 1526). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby McGoldrick (player ID 2364). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby McKellar (player ID 526). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Bobby Nunez (player ID 349). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Ortega (player ID 2210). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Paez (player ID 2537). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Pyles (player ID 1432). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Robinson (player ID 4535). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Rodriguez (player ID 8003). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Bobby Sarria (player ID 7876). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Scott (player ID 3743). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Bobby Vega (player ID 3884). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Werner (player ID 601). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bobby Williams (player ID 354). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bobby Zollinger (player ID 868). No ABL appearance found by August 30, 1981. Retired at capture.
+- Boboy Nierva (player ID 122). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Bor-zeng Mao (player ID 3083). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brad Garay (player ID 2670). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brad Leitch (player ID 4041). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brad McCallister (player ID 3314). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brad Ward (player ID 229). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Brady DeBoard (player ID 3382). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brandon Barclay (player ID 4595). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Brandon Dionne (player ID 2625). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brandon Mora (player ID 4129). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brandon Roe (player ID 2685). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Brandon Simms (player ID 6680). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Brandon Weaver (player ID 4810). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brent Arena (player ID 425). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brent Keyser (player ID 19). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Brett Helvie (player ID 1857). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Brett Petrillo (player ID 1057). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Brian Angelini (player ID 3973). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Brian Bell (player ID 253). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Bird (player ID 682). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Brian Dougherty (player ID 898). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Farber (player ID 928). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Manchester (player ID 1656). ABL appearances with Dallas Rustlers, Tampa Bay Storm. Retirement flag unset at capture.
+- Brian McLaughlin (player ID 1120). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Meyer (player ID 2263). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Brian Pedersen (player ID 1072). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Priest (player ID 103). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Reeves (player ID 1782). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Brian Smith (player ID 696). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brian Stambaugh (player ID 529). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brock Sebastian (player ID 1776). No ABL appearance found by August 30, 1981. Retired at capture.
+- Brook Coan (player ID 2056). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Brooks Stoll (player ID 2749). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bruce Bowden (player ID 801). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bruce Hernandez (player ID 750). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryan Callaway (player ID 74). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryan Daisey (player ID 2939). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Bryan Daniel (player ID 7356). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bryan DeMaria (player ID 978). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryan Filoteo (player ID 53). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Bryan Landry (player ID 699). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryan Queenan (player ID 1377). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bryan Robinson (player ID 434). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryce Blue (player ID 211). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bryce Rose (player ID 292). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Bryce Traylor (player ID 763). No ABL appearance found by August 30, 1981. Retired at capture.
+- Bubba Wilcox (player ID 2663). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Bunichi Nakamura (player ID 2040). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Byron Jensen (player ID 1969). No ABL appearance found by August 30, 1981. Retired at capture.
+- C.J. Bowman (player ID 3087). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- C.J. Donnachie (player ID 2031). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- C.J. Holsinger (player ID 1274). No ABL appearance found by August 30, 1981. Retired at capture.
+- C.J. Joy (player ID 1100). No ABL appearance found by August 30, 1981. Retired at capture.
+- Caleb Butler (player ID 7349). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Caleb Dever (player ID 2819). No ABL appearance found by August 30, 1981. Retired at capture.
+- Camden Pallard (player ID 820). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cameron Jones (player ID 4776). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Cameron Richardson (player ID 828). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cameron Taylor (player ID 1176). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Acosta (player ID 3222). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Alvarez (player ID 4700). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Chavez (player ID 7440). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Carlos Fierros (player ID 383). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Martinez (player ID 4841). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Mora (player ID 5830). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Morales (player ID 3003). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Nieves (player ID 99). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Novo (player ID 3434). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Padilla (player ID 2807). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Palacios (player ID 4461). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Partida (player ID 916). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Perez (player ID 113). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Pineda (player ID 6552). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Puentes (player ID 545). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Rodriguez (player ID 5525). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Santiago (player ID 787). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Carlos Villatoro (player ID 1023). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carlos Washington (player ID 5010). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Carmem Laranjeiro (player ID 390). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carter Schrieber (player ID 262). No ABL appearance found by August 30, 1981. Retired at capture.
+- Carter Whitehead (player ID 4812). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Casey Abernathy (player ID 1673). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Casey Bracht (player ID 1923). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Casey Olive (player ID 1619). No ABL appearance found by August 30, 1981. Retired at capture.
+- Casey Wilk (player ID 1229). No ABL appearance found by August 30, 1981. Retired at capture.
+- Celio Valejo (player ID 2484). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Cesar Armenta (player ID 259). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cesar Calderas (player ID 6670). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cesar Ibarra (player ID 209). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cesar Marquez (player ID 1596). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cesar Nathan (player ID 5731). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chad Aggison (player ID 1777). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chad Averitt (player ID 2249). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Chad Kinsey (player ID 30). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chad Reilly (player ID 1067). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chance Chichester (player ID 4652). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chance Gerald (player ID 2830). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chang-ho Lee (player ID 2089). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Charles Crane (player ID 9399). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Chase Sullivan (player ID 3165). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cheol-jung Song (player ID 5679). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Aamodt (player ID 843). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Alexander (player ID 4796). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Allen (player ID 536). ABL appearances with Detroit Dukes, New York Aces. Retirement flag unset at capture.
+- Chris Barksdale (player ID 7560). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Chris Brace (player ID 284). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Brown (player ID 2591). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Carroll (player ID 2732). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Coldiron (player ID 1929). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Collette (player ID 5420). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Chris Cooper (player ID 764). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Donovan (player ID 443). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Chris Dye (player ID 784). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Chris Eldred (player ID 3263). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Elliott (player ID 705). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Frison (player ID 4447). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Chris Fritz (player ID 6290). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Chris Gillum (player ID 2237). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Chris Grifo (player ID 272). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Hans (player ID 516). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Hartley (player ID 986). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Hasbrouck (player ID 240). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Jablonski (player ID 56). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Jenkins (player ID 6159). ABL appearances with Minneapolis Blizzard, Houston Mavericks. Retirement flag unset at capture.
+- Chris Jorge (player ID 6418). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Chris Kelly (player ID 287). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Klingeman (player ID 1602). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Kovacs (player ID 554). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris McVicker (player ID 119). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Parker (player ID 469). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Pia (player ID 1639). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Chris Ramsey (player ID 1434). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Rose (player ID 751). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Sabatino (player ID 1828). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Sobol (player ID 1280). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Stella (player ID 620). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Chris Stewart (player ID 3068). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Sullivan (player ID 1547). ABL appearances with St. Louis Stallions, Houston Mavericks. Retirement flag unset at capture.
+- Chris Thomas (player ID 157). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Valdivia (player ID 7220). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Chris Velasquez (player ID 16). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Chris Wagner (player ID 1405). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Chris Washington (player ID 6019). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Chris Watterson (player ID 1817). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Weldon (player ID 212). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris White (player ID 982). No ABL appearance found by August 30, 1981. Retired at capture.
+- Chris Wolford (player ID 687). No ABL appearance found by August 30, 1981. Retired at capture.
+- Christian Bracamonte (player ID 4781). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Christian Morillo (player ID 4399). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Christian Weekes (player ID 5176). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Christopher Campbell (player ID 1112). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Clay Rodgers (player ID 1092). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cliff Barron (player ID 7386). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Cliff Bathgate (player ID 5022). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cliff Campbell (player ID 2130). No ABL appearance found by August 30, 1981. Retired at capture.
+- Clint Butson (player ID 2471). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cody Larkin (player ID 148). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Cody Marconi (player ID 3234). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Cody Thompson (player ID 32). No ABL appearance found by August 30, 1981. Retired at capture.
+- Colby Pendergrass (player ID 1886). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Cole Fish (player ID 836). No ABL appearance found by August 30, 1981. Retired at capture.
+- Colin Conner (player ID 2469). No ABL appearance found by August 30, 1981. Retired at capture.
+- Connor Arndt (player ID 61). No ABL appearance found by August 30, 1981. Retired at capture.
+- Constantino Belmontes (player ID 1476). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Corey Cockrell (player ID 1533). No ABL appearance found by August 30, 1981. Retired at capture.
+- Corey Freeman (player ID 8148). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Corey Martins (player ID 312). No ABL appearance found by August 30, 1981. Retired at capture.
+- Corey Moore (player ID 199). No ABL appearance found by August 30, 1981. Retired at capture.
+- Corey Radermacher (player ID 4044). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Corey Schiffmacher (player ID 2879). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Corey Smithson (player ID 1007). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cortez Cortes (player ID 1983). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cortez Roldan (player ID 5972). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Cory Krueger (player ID 1003). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cory Lynn (player ID 302). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Cory Peterson (player ID 2567). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cory Salyers (player ID 163). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cory St. Peter (player ID 3396). No ABL appearance found by August 30, 1981. Retired at capture.
+- Craig Starr (player ID 2838). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Craig Whitley (player ID 1276). No ABL appearance found by August 30, 1981. Retired at capture.
+- Cristovão Torricho (player ID 1498). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Curt Brown (player ID 1146). No ABL appearance found by August 30, 1981. Retired at capture.
+- Curt Lovato (player ID 508). No ABL appearance found by August 30, 1981. Retired at capture.
+- D'Marcus Moore (player ID 585). No ABL appearance found by August 30, 1981. Retired at capture.
+- D.J. Rivera (player ID 10008). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Dabir Aly (player ID 5456). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Dale Fields (player ID 1480). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Damian Aguilar (player ID 3330). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Damian Serano (player ID 1733). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Dan Allison (player ID 1646). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dan Bohner (player ID 477). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dan Burger (player ID 739). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dan Carrillo (player ID 4352). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Dan Leake (player ID 1765). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dan LeBlanc (player ID 426). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dan McGill (player ID 8714). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Dan Namowicz (player ID 816). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dan Rodriguez (player ID 1539). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Dan Straub (player ID 1379). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dan Taylor (player ID 2837). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dan Williams (player ID 2828). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dan Woodward (player ID 2564). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Daniel Anderson (player ID 7417). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Daniel Buckley (player ID 1087). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Daniel Gonzalez (player ID 935). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Daniel Hargis (player ID 2644). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Daniel Mejia (player ID 946). No ABL appearance found by August 30, 1981. Retired at capture.
+- Daniel Vega (player ID 8655). ABL appearances with Miami Hurricanes, Pittsburgh Express. Retirement flag unset at capture.
+- Daniel Villaneda (player ID 3231). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Benavidez (player ID 2677). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Bevan (player ID 643). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Brown (player ID 5332). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Danny Davalos (player ID 4858). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Danny Eastman (player ID 373). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Esterez (player ID 1166). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Danny Falgout (player ID 1363). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Fitzgerald (player ID 1233). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Flores (player ID 261). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Danny Giacobbe (player ID 1038). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Gonzalez (player ID 743). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Guerrero (player ID 6760). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Danny Hernandez (player ID 1089). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Hernandez (player ID 2146). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Hernandez (player ID 2184). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Herrera (player ID 1896). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Danny Herrera (player ID 6476). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Hobaica (player ID 201). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Iglesias (player ID 4434). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny LaRocque (player ID 3457). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Danny Lucas (player ID 2801). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Martinez (player ID 8217). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Danny Morales (player ID 1980). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Danny Moronta (player ID 783). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Orozco (player ID 5080). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Pedraza (player ID 5684). No ABL appearance found by August 30, 1981. Retired at capture.
+- Danny Pena (player ID 4677). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Danny Pena (player ID 9977). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Danny Reyes (player ID 2449). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Danny Salas (player ID 6731). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Danny Samudio (player ID 1421). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Sanchez (player ID 4811). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Danny Santos (player ID 3975). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Danny Scaife (player ID 10059). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Danny Torres (player ID 4988). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dante Neira (player ID 4764). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dante Ramos (player ID 6504). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Dario Mancero (player ID 971). No ABL appearance found by August 30, 1981. Retired at capture.
+- Darius Jones (player ID 5895). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Darius McDade (player ID 829). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Darren Broomhall (player ID 2529). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Daryl Lewis (player ID 2870). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Barajas (player ID 5582). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Dave Bornheimer (player ID 1874). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Cunard (player ID 2621). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dave DiAngelo (player ID 2313). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Dave Freeman (player ID 825). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Hall (player ID 1736). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Hess (player ID 1326). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave House (player ID 1519). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Lamb (player ID 6897). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Dave Lewin (player ID 565). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Martinez (player ID 2067). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Dave Murphy (player ID 833). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Dave Osuna (player ID 293). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dave Payton (player ID 1034). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Dave Sanchez (player ID 6783). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dave Smith (player ID 619). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dave Trujillo (player ID 1746). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Dave Vodicka (player ID 1064). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dave Zuber (player ID 2197). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Acuna (player ID 6002). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- David Avila (player ID 62). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- David Bain (player ID 361). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- David Banks (player ID 358). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Betancourt (player ID 6057). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- David Burgos (player ID 4721). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- David Carbajal (player ID 1335). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Carter (player ID 216). No ABL appearance found by August 30, 1981. Retired at capture.
+- David de Leon (player ID 5940). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- David Ernst (player ID 2172). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Feliciano (player ID 423). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Ford (player ID 1630). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Ford (player ID 4754). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Garcia (player ID 143). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Guitian (player ID 5516). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Herrera (player ID 10090). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Jimenez (player ID 5089). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- David Jones (player ID 5435). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Jones (player ID 5775). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Josey (player ID 419). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Kimble (player ID 1401). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Markel (player ID 558). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- David Masterson (player ID 3928). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Olguin (player ID 8049). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- David Ortiz (player ID 1719). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Padilla (player ID 351). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Provencio (player ID 662). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Ramirez (player ID 4742). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Ramos (player ID 7464). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- David Reeder (player ID 6809). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- David Robledo (player ID 479). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Rodriguez (player ID 5126). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Rodriguez (player ID 5178). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- David Rumbo (player ID 2226). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Salazar (player ID 6507). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- David Sears (player ID 1289). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Tapia (player ID 155). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Travaglini (player ID 3834). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Victorero (player ID 4791). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- David Villanueva (player ID 5999). No ABL appearance found by August 30, 1981. Retired at capture.
+- David Villareal (player ID 8701). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- David Villarreal (player ID 4549). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- David Wells (player ID 2036). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- David Williams (player ID 270). No ABL appearance found by August 30, 1981. Retired at capture.
+- Davon Grace (player ID 5955). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Davon Rentz (player ID 195). No ABL appearance found by August 30, 1981. Retired at capture.
+- Davon Tart (player ID 4801). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- DeMario Rodriguez (player ID 3754). ABL appearances with Denver Rocketeers, Pittsburgh Express. Retirement flag unset at capture.
+- DeMario Taveras (player ID 5822). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Dennis Neumayer (player ID 115). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dennis Sarno (player ID 2145). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dennis Stahl (player ID 439). No ABL appearance found by August 30, 1981. Retired at capture.
+- Derek Eller (player ID 510). No ABL appearance found by August 30, 1981. Retired at capture.
+- Derrek Sanders (player ID 8713). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Derrick Bell (player ID 5979). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Derrick Hudson (player ID 4371). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Derrick Leak (player ID 4695). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Devin Dyer (player ID 296). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Devin McMichael (player ID 6771). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Devon Barlow (player ID 6196). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Devon John (player ID 4921). ABL appearances with New York Aces, Nashville Blues. Retirement flag unset at capture.
+- Diego Reyes (player ID 922). No ABL appearance found by August 30, 1981. Retired at capture.
+- Do-hyun Hu (player ID 9303). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Do-hyun Yoon (player ID 6589). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dong-sik Kim (player ID 5681). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Donovan Jones (player ID 7470). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Donovan Lewis (player ID 4377). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Donovan McDavid (player ID 1645). No ABL appearance found by August 30, 1981. Retired at capture.
+- Donovan Veliz (player ID 1803). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Doug Farmer (player ID 2859). ABL appearances with Dallas Rustlers, Pittsburgh Express. Retirement flag unset at capture.
+- Drew Ressler (player ID 972). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dustin Baskin (player ID 1992). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dustin Diaz (player ID 507). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dustin Hunter (player ID 772). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dustin Marrow (player ID 1315). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Dustin Meredith (player ID 286). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Dusty Bradley (player ID 991). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Dwayne Harrison (player ID 6067). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Dwayne Postell (player ID 9405). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Dwayne Ward (player ID 939). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dylan Brown (player ID 5105). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dylan Grote (player ID 1483). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dylan Lawson (player ID 467). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dylan Scott (player ID 519). No ABL appearance found by August 30, 1981. Retired at capture.
+- Dylan Taylor (player ID 4442). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Dylan Wilson (player ID 6729). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Ed Banta (player ID 325). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ed Garza (player ID 741). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ed Lloyd (player ID 4037). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ed Montoya (player ID 2039). ABL appearances with Tampa Bay Storm, Chicago Fire. Retirement flag unset at capture.
+- Eddie Delgado (player ID 1249). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eddie Klatt (player ID 2569). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eddie Lyle (player ID 873). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eddie Olmos (player ID 1930). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eddie Perez (player ID 8063). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Eddie Rodriguez (player ID 4522). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Eddie Sandoval (player ID 5737). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Eddie Winters (player ID 1773). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eddie Youmans (player ID 1095). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Eden Patinkin (player ID 1953). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edgar Gonzalez (player ID 4518). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Edgar Jasso (player ID 2840). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Edgar Munoz (player ID 6694). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edgar Ramirez (player ID 6648). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edgar Vega (player ID 865). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edgar Velo (player ID 2874). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Eduardo Cordoba (player ID 7521). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Eduardo Gonzales (player ID 952). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Eduardo Uribe (player ID 2007). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edwin Abreu (player ID 5072). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edwin de Leon (player ID 4874). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edwin Grisales (player ID 1862). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Edwin Lara (player ID 266). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Edwin Martinez (player ID 6048). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Edwin Rivera (player ID 6226). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Edwin Venegas (player ID 1159). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Efrain de Negri (player ID 322). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Efrain Garcia (player ID 675). No ABL appearance found by August 30, 1981. Retired at capture.
+- Elias Garcia (player ID 904). No ABL appearance found by August 30, 1981. Retired at capture.
+- Elias Garcia (player ID 5166). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Elias Harris (player ID 5943). No ABL appearance found by August 30, 1981. Retired at capture.
+- Elias Rivas (player ID 4450). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Elijah Ansong (player ID 4540). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Elijah Bell (player ID 5324). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Elijah Burchett (player ID 5739). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Elijah Cleveland (player ID 7335). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Elijah Friedland (player ID 5872). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Elijah Griffith (player ID 6786). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Elijah Matkins (player ID 4565). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Elijah McCoy (player ID 8935). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Elijah Morton (player ID 2785). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Elijah Wheat (player ID 6726). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Emanuel Avila (player ID 4539). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Emanuel Drayton (player ID 6795). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Emilio Collado (player ID 979). No ABL appearance found by August 30, 1981. Retired at capture.
+- Emilio Garza (player ID 4490). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Emilio Lopez (player ID 8069). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Emilio Meraz (player ID 175). No ABL appearance found by August 30, 1981. Retired at capture.
+- Emilio Ortega (player ID 4396). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Emilio Ramos (player ID 1223). No ABL appearance found by August 30, 1981. Retired at capture.
+- Emmanuel Hernandez (player ID 1558). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Emmanuel Robertson (player ID 6246). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Emílio Estao (player ID 413). No ABL appearance found by August 30, 1981. Retired at capture.
+- Enrique Abreu (player ID 1346). No ABL appearance found by August 30, 1981. Retired at capture.
+- Enrique Amaya (player ID 8772). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Enrique Cabrera (player ID 90). No ABL appearance found by August 30, 1981. Retired at capture.
+- Enrique Castro (player ID 6161). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Enrique Lafarga (player ID 1406). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Enrique Laxton (player ID 10095). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Enrique Nunez (player ID 2426). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Baker (player ID 1679). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Behan (player ID 1045). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Eric Burton (player ID 2575). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Eric Caraway (player ID 3187). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Cleven (player ID 152). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Gray (player ID 1054). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Eric Lemanski (player ID 611). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Murray (player ID 738). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Nunez (player ID 1428). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Sprague (player ID 573). No ABL appearance found by August 30, 1981. Retired at capture.
+- Eric Strickland (player ID 1737). ABL appearances with Dallas Rustlers, San Diego Seraphs. Retirement flag unset at capture.
+- Erick Romero (player ID 7956). No ABL appearance found by August 30, 1981. Retired at capture.
+- Erick Velazquez (player ID 7419). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Erik Bunker (player ID 3870). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Ernesto Barocio (player ID 1550). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernesto Cornejo (player ID 112). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernesto Gonzales (player ID 745). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernesto Guzman (player ID 68). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernesto Marroquin (player ID 7142). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Ernesto Soto (player ID 515). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernie Jesso (player ID 708). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernie Rivard (player ID 1251). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ernie Thayer (player ID 1260). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Eskil Pedersen (player ID 6332). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Esteban Lopez (player ID 2899). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Esteban Martinez (player ID 5590). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Esteban Martinez (player ID 5870). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Esteban Perez (player ID 5245). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Esteban Reyes (player ID 1252). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ethan Brown (player ID 4733). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ethan Harrison (player ID 607). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Ethan Hunter (player ID 6118). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ethan Mercer (player ID 343). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ethan Waller (player ID 6110). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ethan Warden (player ID 37). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ethan Williams (player ID 897). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ethan Williamson (player ID 6812). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Etibar Cendejas (player ID 4459). No ABL appearance found by August 30, 1981. Retired at capture.
+- Evan Meduna (player ID 848). No ABL appearance found by August 30, 1981. Retired at capture.
+- Evan Pilecki (player ID 290). No ABL appearance found by August 30, 1981. Retired at capture.
+- Fabrice Godin (player ID 768). No ABL appearance found by August 30, 1981. Retired at capture.
+- Felipe Munoz (player ID 1121). No ABL appearance found by August 30, 1981. Retired at capture.
+- Felipe Quintana (player ID 727). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Felix Alvarez (player ID 4532). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Felix Galicia (player ID 1615). No ABL appearance found by August 30, 1981. Retired at capture.
+- Felix Ramirez (player ID 2161). No ABL appearance found by August 30, 1981. Retired at capture.
+- Fernando Bennett (player ID 5101). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Fernando Borrego (player ID 5811). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Fernando Delgado (player ID 4857). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Fernando Diaz (player ID 4710). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Fernando Domenech (player ID 4584). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Fernando Hurtado (player ID 2956). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Fernando Jimenes (player ID 774). No ABL appearance found by August 30, 1981. Retired at capture.
+- Fernando Lopez (player ID 3435). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Fernando Ramirez (player ID 299). No ABL appearance found by August 30, 1981. Retired at capture.
+- Fernando Rodriguez (player ID 7825). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Fidel Santana (player ID 583). No ABL appearance found by August 30, 1981. Retired at capture.
+- Filippio Annunzio (player ID 337). No ABL appearance found by August 30, 1981. Retired at capture.
+- Florêncio Husum (player ID 2368). No ABL appearance found by August 30, 1981. Retired at capture.
+- Francisco Carrizales (player ID 1489). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Francisco Castelo (player ID 145). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Francisco Cruz (player ID 1167). No ABL appearance found by August 30, 1981. Retired at capture.
+- Francisco Fernandez (player ID 926). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Francisco Garcia (player ID 5833). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Francisco Hinojosa (player ID 5102). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Francisco Lizarraga (player ID 6244). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Frank Barber (player ID 1600). No ABL appearance found by August 30, 1981. Retired at capture.
+- Frank Francis (player ID 5790). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Frank Friedland (player ID 698). No ABL appearance found by August 30, 1981. Retired at capture.
+- Frank Giovannetti (player ID 1654). No ABL appearance found by August 30, 1981. Retired at capture.
+- Frank Greene (player ID 483). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Frank Jahr (player ID 1815). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Frank Jimenez (player ID 4573). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Frank Juarez (player ID 2848). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Frank Larson (player ID 38). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Frank Sass (player ID 1433). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Frank Vargas (player ID 142). No ABL appearance found by August 30, 1981. Retired at capture.
+- Franklin Cole (player ID 4528). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Fred O'Connell (player ID 813). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Freddy Rivera (player ID 1827). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Freddy Zambrano (player ID 5197). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Freddy Zuniga (player ID 5891). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Gabe Arrona (player ID 9988). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Gabe Escobedo (player ID 2296). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Gabe Gambrell (player ID 6755). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Gabriel Hernandez (player ID 1056). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gabriel Madrid (player ID 346). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gabriel Ramos (player ID 348). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gabriel Serrano (player ID 6084). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gabriel Zayas (player ID 5136). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Gaetan Martinez (player ID 2005). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Garret Brown (player ID 728). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Garrett Hamby (player ID 2389). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Gary McMinn (player ID 2876). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Gary Rymsza (player ID 162). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gary Schuckman (player ID 153). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Gary Thomas (player ID 316). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Gary Wesolowski (player ID 2246). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gary Worboys (player ID 1527). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gene Atkinson (player ID 953). No ABL appearance found by August 30, 1981. Retired at capture.
+- Geoff Bertolini (player ID 2757). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- George Meyer (player ID 2789). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- George Slusser (player ID 1068). No ABL appearance found by August 30, 1981. Retired at capture.
+- George Voss (player ID 4308). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Gerardo Gonzalez (player ID 4339). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Gerardo Rodriguez (player ID 8054). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- German Garza (player ID 1137). No ABL appearance found by August 30, 1981. Retired at capture.
+- German Puello (player ID 4480). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Germão Alhinho (player ID 263). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gia-Long Mac (player ID 2439). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Gil Aguilar (player ID 6734). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Gil Medina (player ID 5798). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Gilberto Donaire (player ID 5026). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Gilberto Flores (player ID 4859). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Gilberto Garcia (player ID 5990). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Gilberto Perez (player ID 4471). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Gilberto Vasquez (player ID 1574). No ABL appearance found by August 30, 1981. Retired at capture.
+- Giovonni Lamborghini (player ID 2723). No ABL appearance found by August 30, 1981. Retired at capture.
+- Glen Holwell (player ID 98). No ABL appearance found by August 30, 1981. Retired at capture.
+- Glenn Brophy (player ID 839). No ABL appearance found by August 30, 1981. Retired at capture.
+- Graham Daugherty (player ID 242). No ABL appearance found by August 30, 1981. Retired at capture.
+- Grant Samp (player ID 647). No ABL appearance found by August 30, 1981. Retired at capture.
+- Grant Senters (player ID 2448). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Greg Church (player ID 3260). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Greg Clark (player ID 1049). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Greg Smith (player ID 71). No ABL appearance found by August 30, 1981. Retired at capture.
+- Greg Trujillo (player ID 333). No ABL appearance found by August 30, 1981. Retired at capture.
+- Guadalupe Shumpert (player ID 4905). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Guillermo Trujillo (player ID 1088). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gus Santos (player ID 1546). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gustavo Guzman (player ID 27). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gustavo Mercado (player ID 81). No ABL appearance found by August 30, 1981. Retired at capture.
+- Gustavo Navarro (player ID 7392). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Hank Renteria (player ID 2680). No ABL appearance found by August 30, 1981. Retired at capture.
+- Harry Benjamin (player ID 5944). ABL appearances with St. Louis Stallions, Seattle Comets. Retirement flag unset at capture.
+- Harry Frazier (player ID 183). No ABL appearance found by August 30, 1981. Retired at capture.
+- Harry Mann (player ID 2669). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Haykazun Budagova (player ID 4448). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hector Calvajar (player ID 5266). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Hector Catalan (player ID 2065). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hector Chavez (player ID 4738). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Hector Huerta (player ID 4820). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Hector Meding (player ID 5950). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Hector Mendoza (player ID 66). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hector Morales (player ID 795). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Henry Armendariz (player ID 2270). No ABL appearance found by August 30, 1981. Retired at capture.
+- Henry Meloche (player ID 8793). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Heriberto Jimenez (player ID 8125). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Heriberto Velasquez (player ID 809). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hermengildo Lomba (player ID 808). No ABL appearance found by August 30, 1981. Retired at capture.
+- Hideaki Yamauchi (player ID 514). No ABL appearance found by August 30, 1981. Retired at capture.
+- Hiroharu Tanaka (player ID 1496). No ABL appearance found by August 30, 1981. Retired at capture.
+- Hiroki Ono (player ID 8636). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Hisanobu Homma (player ID 6520). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Howell King (player ID 4544). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hugo Ochoa (player ID 2037). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Hwi-jeung Ko (player ID 3065). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ian Mitchell (player ID 852). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ian White (player ID 840). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ignacio Lopez (player ID 5257). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Ignacio Roman (player ID 6636). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Isaac Jones (player ID 4507). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Isaac Thomas (player ID 8742). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Isaiah Gumbs (player ID 862). No ABL appearance found by August 30, 1981. Retired at capture.
+- Isaiah Henderson (player ID 1771). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Isaiah Johnson (player ID 5088). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Isaiah Levett (player ID 842). No ABL appearance found by August 30, 1981. Retired at capture.
+- Isaiah Pittman (player ID 4445). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Isaiah Simmons (player ID 1380). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Isaiah Stephens (player ID 6683). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Isaiah Wilson (player ID 2733). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Ishmael Banks (player ID 4871). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Isidoro Fortichiari (player ID 5589). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Ismael Chavez (player ID 6013). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ismael Gutierrez (player ID 5014). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ismael Mendez (player ID 372). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ismael Orta (player ID 1569). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ismail Liddy (player ID 2267). No ABL appearance found by August 30, 1981. Retired at capture.
+- Isoruko Ogawa (player ID 5682). No ABL appearance found by August 30, 1981. Retired at capture.
+- Israel Ramos (player ID 1058). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Israel Rivera (player ID 1319). No ABL appearance found by August 30, 1981. Retired at capture.
+- Israel Zendejas (player ID 5857). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ivan Azocar (player ID 6620). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Ivan Casado (player ID 1485). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ivan Diaz (player ID 461). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ivan Juarez (player ID 7613). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Izzy Ontiveros (player ID 6682). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- J.D. Frankel (player ID 1652). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- J.J. Brown (player ID 14). No ABL appearance found by August 30, 1981. Retired at capture.
+- J.J. Still (player ID 596). No ABL appearance found by August 30, 1981. Retired at capture.
+- J.P. Lenahan (player ID 498). ABL appearances with Boston Patriots, Pittsburgh Express. Retirement flag unset at capture.
+- J.R. Engelhardt (player ID 2047). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Jabari Howard (player ID 4403). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jack Griffin (player ID 1807). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jacob Sutherland (player ID 1537). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Jaden Clay (player ID 8019). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jaden Lundy (player ID 6062). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jadon Mintz (player ID 2101). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Jahiem Bryant (player ID 1906). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Jahiem Gilbert (player ID 1623). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jaiden Edwards (player ID 1826). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jaime Murray (player ID 151). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jaime Quinn (player ID 824). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jairo Gonzalez (player ID 500). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jake Dieckmann (player ID 902). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jake Farley (player ID 295). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jake Murto (player ID 336). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jake Piscitelli (player ID 2431). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Jake Simper (player ID 642). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Jake Stephan (player ID 2629). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jake Van Scoy (player ID 1410). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jake Whitaker (player ID 3702). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jalen Ruffin (player ID 6693). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jalen Russell (player ID 5949). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jalen Smith (player ID 4570). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Jalen Smith (player ID 7373). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Jamel Cooper (player ID 4872). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- James McShane (player ID 2320). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Jan Sweeny (player ID 5908). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jared Fox (player ID 1832). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jared McDevitt (player ID 382). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jared Raines (player ID 1197). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jared Russell (player ID 1385). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jared Russell (player ID 2055). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Bozeman (player ID 5901). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Jason Brown (player ID 1834). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jason Buscemi (player ID 543). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Cain (player ID 97). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Clark (player ID 530). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Davidson (player ID 158). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason DiMaggio (player ID 435). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Erdman (player ID 541). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jason Gale (player ID 1727). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jason Hoffman (player ID 1153). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jason Nissen (player ID 1444). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Robinson (player ID 887). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Spear (player ID 900). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jason Stoker (player ID 557). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Jasper van Vugt (player ID 896). No ABL appearance found by August 30, 1981. Retired at capture.
+- Javier Gomez (player ID 22). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Javier Martinez (player ID 9361). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Javier Naranjo (player ID 845). No ABL appearance found by August 30, 1981. Retired at capture.
+- Javier Rios (player ID 5150). No ABL appearance found by August 30, 1981. Retired at capture.
+- Javier Robinson (player ID 4363). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Javy Lopez (player ID 1222). No ABL appearance found by August 30, 1981. Retired at capture.
+- Javy Lopez (player ID 2576). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Javy Moncayo (player ID 860). No ABL appearance found by August 30, 1981. Retired at capture.
+- Javy Ortiz (player ID 7359). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Javy Valencia (player ID 120). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jay Augustin (player ID 450). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jay Buchanan (player ID 1287). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jay Raymond (player ID 213). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jay St. Dennis (player ID 193). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jayden Bonner (player ID 4844). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Jayden Brown (player ID 5725). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jayden Gray (player ID 6861). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Jayden Phillips (player ID 1603). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jaylen Blackwell (player ID 4453). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Jaylen Taylor (player ID 5417). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jayson Harrison (player ID 876). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Je-ju Kim (player ID 4748). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jean-Baptiste Billet (player ID 870). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeff Corns (player ID 2024). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeff Emenheiser (player ID 1292). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeff Jackson (player ID 121). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jeff Jaeger (player ID 13). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeff Mitchell (player ID 2790). ABL appearances with Tampa Bay Storm, Houston Mavericks. Retirement flag unset at capture.
+- Jeff Shire (player ID 660). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeff Smith (player ID 747). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jeff Stayner (player ID 2681). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jeff Thome (player ID 166). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jeff Weeks (player ID 1677). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jeremy Campbell (player ID 2955). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Jeremy Giannino (player ID 792). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeremy Hollis (player ID 1301). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeremy Morgan (player ID 417). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jeremy Newkirk (player ID 8013). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jeremy Northway (player ID 2551). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jeremy Rivera (player ID 658). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jeremy Tufts (player ID 2671). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jermaine Hardman (player ID 933). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jermaine Ross (player ID 7531). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jerry Dinh (player ID 5330). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jerry Hayes (player ID 1935). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jerry Martinez (player ID 1227). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jerry Moore (player ID 4706). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jerry Newman (player ID 1897). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jerry Nunez (player ID 7630). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jerry Romero (player ID 8027). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Jerry Salinas (player ID 556). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jerry Viveros (player ID 6490). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jerry Wilson (player ID 681). ABL appearances with San Diego Seraphs, Houston Mavericks. Retirement flag unset at capture.
+- Jesse Gonzales (player ID 837). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jesse Kent (player ID 1945). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jesse Street (player ID 1490). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Jesus Arras (player ID 6049). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jesus Diaz (player ID 2045). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jesus Gago (player ID 4701). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Jesus Gaona (player ID 7151). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Jesus Gutierrez (player ID 6505). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jesus Guzman (player ID 9409). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Jesus Hernandez (player ID 548). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jesus Jackson (player ID 4826). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jesus Lago (player ID 10063). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jesus Lopez (player ID 6055). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Jesus Lopez (player ID 8176). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Jesus Mendez (player ID 748). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jesus Sanchez (player ID 6570). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Jesus Vasquez (player ID 4495). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Jim Breeden (player ID 651). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jim Marshall (player ID 1400). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Jim Perez (player ID 561). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jim Sirois (player ID 2776). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jim Swenson (player ID 108). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jimmy Docherty (player ID 10053). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Jimmy Goodman (player ID 740). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jimmy O'Hara (player ID 2356). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jimmy Richardson (player ID 1488). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jimmy Whitt (player ID 780). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joaquin Yellock (player ID 5849). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Joe Berger (player ID 1788). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Joe Bowen (player ID 684). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joe Chambers (player ID 2494). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joe Deel (player ID 2507). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joe Dillon (player ID 798). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joe Faulk (player ID 4917). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joe Gerke (player ID 2873). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joe Good (player ID 3032). ABL appearances with Miami Hurricanes, Pittsburgh Express. Retirement flag unset at capture.
+- Joe Guy (player ID 8693). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Joe Hunter (player ID 1810). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joe Marriott (player ID 827). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Joe Puerta (player ID 671). ABL appearances with Miami Hurricanes, St. Louis Stallions. Retirement flag unset at capture.
+- Joe Rogers (player ID 129). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Joe Rogers (player ID 737). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Joe Turner (player ID 438). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Joe Turner (player ID 1946). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joe Vietze (player ID 905). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joel Griffin (player ID 777). No ABL appearance found by August 30, 1981. Retired at capture.
+- Joel Morris (player ID 2202). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joel Strickland (player ID 6054). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Joel Valenty (player ID 1534). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Joey Marcus (player ID 327). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Beaudin (player ID 1017). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Blevins (player ID 1111). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Elijah (player ID 298). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Foraker (player ID 178). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Heap (player ID 7337). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- John Highfield (player ID 374). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Jury (player ID 446). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- John Lee (player ID 331). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Money (player ID 5219). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- John Potvin (player ID 334). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- John Ready (player ID 2086). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Saldana (player ID 5225). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- John Squires (player ID 2363). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- John Thurston (player ID 872). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- John Vukovich (player ID 1353). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- John Wolfe (player ID 937). No ABL appearance found by August 30, 1981. Retired at capture.
+- John Wolfe (player ID 1836). ABL appearances with San Diego Seraphs, Denver Rocketeers. Retirement flag unset at capture.
+- Johnny Amaro (player ID 1052). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Johnny Bojorquez (player ID 1117). No ABL appearance found by August 30, 1981. Retired at capture.
+- Johnny Bullard (player ID 1745). No ABL appearance found by August 30, 1981. Retired at capture.
+- Johnny Thomas (player ID 174). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Cruz (player ID 4725). ABL appearances with San Diego Seraphs, Tampa Bay Storm. Retirement flag unset at capture.
+- Jon Dominguez (player ID 1217). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jon Duffy (player ID 6203). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jon Fortier (player ID 888). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Gerstman (player ID 2277). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jon Laflin (player ID 4169). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Jon Lewton (player ID 1665). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Martinez (player ID 5019). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jon Mora (player ID 2170). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jon Moreno (player ID 3805). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Jon Ramirez (player ID 1960). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Jon Smith (player ID 1040). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Smith (player ID 2191). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Solis (player ID 7361). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Jon Travers (player ID 1055). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Jon Waldrop (player ID 788). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jon Zelinski (player ID 1882). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan bin Dabir (player ID 880). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Castillo (player ID 1016). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Farina (player ID 2111). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jonathan Funches (player ID 6782). ABL appearances with Dallas Rustlers, Tampa Bay Storm. Retirement flag unset at capture.
+- Jonathan Gonzalez (player ID 976). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Greene (player ID 7322). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Jonathan Guzman (player ID 5697). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Jonathan Hoffman (player ID 1806). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jonathan Loera (player ID 70). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Luna (player ID 5812). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Jonathan Maestas (player ID 78). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Meadows (player ID 4629). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jonathan Medrano (player ID 4628). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Jonathan Mestas (player ID 564). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Jonathan Pacheco (player ID 1460). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Patterson (player ID 3978). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jonathan Ponce (player ID 4552). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Jonathan Slagle (player ID 673). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathan Stevens (player ID 2293). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jonathan Thompson (player ID 732). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jonathan Wellman (player ID 380). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jonathon Cirigliano (player ID 592). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jordan Allison (player ID 2865). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Jordan Alston (player ID 4950). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jordan Arteaga (player ID 6053). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Jordan Atwater (player ID 2196). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Bailey (player ID 1927). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jordan Bell (player ID 4406). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Jordan Cooper (player ID 4546). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Jordan Cortez (player ID 5928). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Jordan Cuevas (player ID 1977). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jordan Hernandez (player ID 638). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Jimenez (player ID 1372). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jordan Maldonado (player ID 449). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Oliver (player ID 4603). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Pedroza (player ID 7393). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Jordan Rosales (player ID 3084). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Jordan Santistevan (player ID 4545). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Jordan Serrano (player ID 8121). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Jordan Vaca (player ID 282). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Velazco (player ID 414). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jordan Williams (player ID 4613). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Jorge Amezcua (player ID 2126). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Bailon (player ID 736). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Jorge Baltodano (player ID 7962). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Brown (player ID 5861). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Jorge Cox (player ID 7354). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jorge Cruz (player ID 7523). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Jorge Cuellar (player ID 6544). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jorge Galvez (player ID 1). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jorge Garcia (player ID 1422). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jorge Herrera (player ID 4512). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jorge Ibarra (player ID 618). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Montes (player ID 8737). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jorge Montoya (player ID 2279). ABL appearances with Chicago Fire, Boston Patriots. Retirement flag unset at capture.
+- Jorge Neveu (player ID 4832). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Nino (player ID 4409). ABL appearances with Phoenix Firebirds, Atlanta Kings. Retirement flag unset at capture.
+- Jorge Ortiz (player ID 5028). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Jorge Ortiz (player ID 8924). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Jorge Rodriguez (player ID 397). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Rodriguez (player ID 5787). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jorge Ruiz (player ID 2829). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jorge Sandoval (player ID 6493). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Jorge Segura (player ID 4740). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Jorge Suarez (player ID 5755). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Jorge Toledo (player ID 448). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jorge Trevino (player ID 871). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Alejo (player ID 5256). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Amador (player ID 6599). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Barajas (player ID 1697). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Jose Barcia (player ID 6177). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Barranco (player ID 830). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Cabrera (player ID 930). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Castillo (player ID 7537). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Jose Castillo (player ID 8683). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Cespedes (player ID 4940). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Jose Charon (player ID 6487). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Jose Contreras (player ID 677). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Jose Cooper (player ID 4581). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Jose Corona (player ID 457). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Coronado (player ID 5832). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Jose Cortez (player ID 311). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Jose Cuba (player ID 4719). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Jose Diaz (player ID 1347). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Duran (player ID 1971). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Flores (player ID 812). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Jose Garcia (player ID 1555). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Garcia (player ID 5881). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Jose Garza (player ID 379). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Gonzales (player ID 4621). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Gonzales (player ID 4933). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Goyanes (player ID 1082). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Granados (player ID 5694). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Jose Gregorio (player ID 4798). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Jose Henriquez (player ID 789). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Hernandez (player ID 4369). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Jose Hernandez (player ID 8725). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Jose Jungo (player ID 4485). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Larios (player ID 300). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Lopez (player ID 655). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Martinez (player ID 25). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Jose Martinez (player ID 226). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Martinez (player ID 309). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Martinez (player ID 5037). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose McKoy (player ID 5492). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Medina (player ID 3363). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Mendoza (player ID 617). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Mendoza (player ID 4755). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Orea (player ID 4912). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Orozco (player ID 9363). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Jose Pacheco (player ID 3169). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Padilla (player ID 6834). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Jose Penafiel (player ID 518). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Perez (player ID 4521). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Pimentel (player ID 39). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Pina (player ID 1481). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Polanco (player ID 429). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Rodriguez (player ID 4120). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Rodriguez (player ID 4644). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Romo (player ID 2334). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Rosales (player ID 3335). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Salazar (player ID 1269). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Sandoval (player ID 4366). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Segura (player ID 1739). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Jose Taylor (player ID 4516). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Jose Trujillo (player ID 4517). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Jose Varela (player ID 2756). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Jose Vargas (player ID 173). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Velasquez (player ID 2201). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jose Vicario (player ID 378). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Jose Webster (player ID 6005). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Josh Abergel (player ID 793). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Bingham (player ID 1255). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Josh Galanti (player ID 385). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Goodman (player ID 3969). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Josh Graves (player ID 283). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Griffin (player ID 522). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Grove (player ID 4635). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Haderer (player ID 706). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Josh Harrison (player ID 8065). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Josh Jones (player ID 723). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Josh Leininger (player ID 614). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Maras (player ID 955). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Josh Moccio (player ID 2578). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Pinkins (player ID 3216). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Josh Robey (player ID 1065). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Salinas (player ID 948). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Samuels (player ID 1069). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Stevens (player ID 890). No ABL appearance found by August 30, 1981. Retired at capture.
+- Josh Tripi (player ID 2271). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Josh Young (player ID 791). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Josiah King (player ID 5948). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Josiah Tate (player ID 4949). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Aranda (player ID 5077). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Juan Ayuso (player ID 394). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Barbosa (player ID 2238). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan Cardona (player ID 2724). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Castro (player ID 2302). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Cedillo (player ID 2124). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Cedillo (player ID 5826). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Juan Cid (player ID 8102). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Juan Cuesta (player ID 8720). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Juan Davila (player ID 2596). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Juan Espino (player ID 1554). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Espinoza (player ID 746). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Galeano (player ID 5909). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Juan Grant (player ID 10086). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Juan Gutierrez (player ID 4814). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Jackson (player ID 5741). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Ledezma (player ID 3946). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Juan Lomeli (player ID 999). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Juan Lujan (player ID 1226). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Malagon (player ID 5597). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Juan Maldonado (player ID 1063). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Martinez (player ID 4655). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Juan Mederos (player ID 454). ABL appearances with Chicago Fire, New York Aces. Retirement flag unset at capture.
+- Juan Mendieta (player ID 8749). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan Merino (player ID 424). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Navarro (player ID 866). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan Pena (player ID 724). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan Perez (player ID 160). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Juan Puente (player ID 974). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Resendiz (player ID 758). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Ruiz (player ID 1451). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Taylor (player ID 4527). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan Torres (player ID 1563). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Juan Vega (player ID 1013). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Venegas (player ID 1270). No ABL appearance found by August 30, 1981. Retired at capture.
+- Juan Villalobos (player ID 462). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Juan White (player ID 5208). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Julian Egure (player ID 1029). No ABL appearance found by August 30, 1981. Retired at capture.
+- Julian Frederick (player ID 932). No ABL appearance found by August 30, 1981. Retired at capture.
+- Julian Garcia (player ID 4784). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Julio Arguilez (player ID 126). No ABL appearance found by August 30, 1981. Retired at capture.
+- Julio Gallegos (player ID 5566). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Julio Gonzalez (player ID 5311). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Julio Haro (player ID 7568). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Julio Mendez (player ID 5750). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Julio Narvaez (player ID 1350). No ABL appearance found by August 30, 1981. Retired at capture.
+- Julio Ortiz (player ID 6078). No ABL appearance found by August 30, 1981. Retired at capture.
+- Julio Ramirez (player ID 3648). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Julio Rodriguez (player ID 1279). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Julio Valdez (player ID 1334). No ABL appearance found by August 30, 1981. Retired at capture.
+- Jun-young Kim (player ID 610). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Andrade (player ID 1305). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Aspen (player ID 552). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Bowen (player ID 854). ABL appearances with Chicago Fire, Boston Patriots. Retirement flag unset at capture.
+- Justin Brannon (player ID 2148). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Justin Clayton (player ID 4736). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Justin Cumberbatch (player ID 1012). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Dwight (player ID 959). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Justin Faulk (player ID 2009). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Justin Gossard (player ID 547). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Justin Jahns (player ID 2480). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Katz (player ID 1702). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Lawless (player ID 2251). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Loughlin (player ID 1101). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin McKinsey (player ID 341). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Mokrzycki (player ID 1008). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Motley (player ID 5829). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Justin Pearson (player ID 154). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Pfouts (player ID 171). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justin Watson (player ID 6743). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Justin Webb (player ID 823). No ABL appearance found by August 30, 1981. Retired at capture.
+- Justino Machuca (player ID 1787). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kaden Seay (player ID 4907). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Kamoku Kahua (player ID 1728). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Karl Heuser (player ID 1142). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kasey Hill (player ID 2586). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kazuhiko Kishimoto (player ID 7960). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Kazðm Nikolic (player ID 2224). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Keith Battista (player ID 340). No ABL appearance found by August 30, 1981. Retired at capture.
+- Keith Enrico (player ID 1802). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Keith Merrell (player ID 961). No ABL appearance found by August 30, 1981. Retired at capture.
+- Keith Parker (player ID 8932). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Keith Reid (player ID 1302). No ABL appearance found by August 30, 1981. Retired at capture.
+- Keizo Nishihara (player ID 1210). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kelvin Tann (player ID 7605). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kelvin Torres (player ID 222). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ken Curby (player ID 219). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ken Fitzsimons (player ID 1118). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ken Houle (player ID 2701). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ken Jaeger (player ID 1848). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ken Partington (player ID 846). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ken Robinson (player ID 463). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kennie Murdock (player ID 4963). ABL appearances with Detroit Dukes, San Diego Seraphs. Retirement flag unset at capture.
+- Kenny Robinson (player ID 91). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Kerry Darling (player ID 679). ABL appearances with Phoenix Firebirds, Houston Mavericks. Retirement flag unset at capture.
+- Kevin Abrahamson (player ID 1463). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kevin Bell (player ID 105). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Kevin Bradley (player ID 550). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kevin Cavanaugh (player ID 1956). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Kevin Fink (player ID 1528). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Kevin McClain (player ID 2908). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kevin Nemec (player ID 20). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kevin Pender (player ID 75). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Kevin Richardson (player ID 4831). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Kevin Schwender (player ID 652). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kevin Shearer (player ID 2601). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kevin Stinger (player ID 1202). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kevin Walker (player ID 6033). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Kevin Watson (player ID 861). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Khalil Calloway (player ID 1296). No ABL appearance found by August 30, 1981. Retired at capture.
+- Khalil Hicks (player ID 4503). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kiyoshi Fukumoto (player ID 8639). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kuang-yin Ng (player ID 603). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kuranosuke Ouchi (player ID 1365). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kurtis Bailey (player ID 2176). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Kyle Allison (player ID 1390). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kyle Chambers (player ID 5867). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Kyle Gorrell (player ID 29). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kyle Hughes (player ID 2826). No ABL appearance found by August 30, 1981. Retired at capture.
+- Kyle Jimenez (player ID 2980). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kyle Marks (player ID 521). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Kyle Russo (player ID 2558). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kymani LeConte (player ID 6006). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kyung-hyun Baek (player ID 2446). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Kyushichi Iwata (player ID 7961). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lamar Collins (player ID 5004). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Lance Gregg (player ID 6752). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Lance Lynd (player ID 2173). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Landon Keiter (player ID 2553). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Larry Cinalli (player ID 110). No ABL appearance found by August 30, 1981. Retired at capture.
+- Larry Pearce (player ID 124). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lazaro Melendez (player ID 5275). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Lee Byron (player ID 3989). ABL appearances with Minneapolis Blizzard, Cincinnati Cougars. Retirement flag unset at capture.
+- Leo Acevedo (player ID 5902). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Leo Cano (player ID 6074). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Leo Diaz (player ID 8036). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Leo Gonzalez (player ID 1893). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Leo Mendoza (player ID 5312). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Leo Murillo (player ID 47). No ABL appearance found by August 30, 1981. Retired at capture.
+- Leo Rodriguez (player ID 1182). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Leo Villegas (player ID 1125). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Leon Armas (player ID 6719). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Leon Hernandez (player ID 15). No ABL appearance found by August 30, 1981. Retired at capture.
+- Leon Sanchez (player ID 630). No ABL appearance found by August 30, 1981. Retired at capture.
+- Leonardo Gonzalez (player ID 5085). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Leonardo Guerra (player ID 139). No ABL appearance found by August 30, 1981. Retired at capture.
+- Leonardo Ortega (player ID 4606). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Leonardo Reyes (player ID 4692). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Linc Troutman (player ID 3542). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Logan Ellsworth (player ID 249). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Logan Fish (player ID 1560). No ABL appearance found by August 30, 1981. Retired at capture.
+- Logan Moore (player ID 943). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lois Neveu (player ID 8120). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Lorenzo Nava (player ID 4622). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Lorenzo Villanueva (player ID 102). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Alfaro (player ID 150). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Anzar (player ID 2864). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Bea (player ID 60). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Castaneda (player ID 6190). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Luis Castano (player ID 28). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Chaves (player ID 5997). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Luis Cordero (player ID 6838). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Luis Duenas (player ID 6779). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Garcia (player ID 1991). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Garcia (player ID 4387). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Luis Gomez (player ID 6638). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Hard (player ID 2510). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Luis Herrera (player ID 1039). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Lazcano (player ID 3156). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Mata (player ID 4703). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Luis Maya (player ID 9378). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Luis Medina (player ID 4902). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Muniz (player ID 5376). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Perez (player ID 4005). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luis Perez (player ID 6450). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Luis Prieto (player ID 6223). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Luis Quintana (player ID 4578). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Rios (player ID 649). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Luis Rodriguez (player ID 849). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luis Rodriguez (player ID 2330). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Luis Rosales (player ID 387). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Luis Sanchez (player ID 5255). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Luis Valle (player ID 4496). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Luke Andry (player ID 1419). No ABL appearance found by August 30, 1981. Retired at capture.
+- Luke Flores (player ID 7340). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Luke Margalit (player ID 2404). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Luke Russo (player ID 1926). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lupe Cruz (player ID 2147). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lupe Soto (player ID 1351). No ABL appearance found by August 30, 1981. Retired at capture.
+- Lyle McGill (player ID 625). No ABL appearance found by August 30, 1981. Retired at capture.
+- Maklolm Wallen (player ID 7525). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Malcolm Cunningham (player ID 5807). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Malik Pennant (player ID 8040). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manel Espinho (player ID 1586). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manny Abundis (player ID 8201). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manny Blanco (player ID 5201). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Manny Castillo (player ID 929). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Castillo (player ID 2075). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Contreras (player ID 381). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny de Jesus (player ID 2083). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Manny Flores (player ID 5463). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Manny Garcia (player ID 4598). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Manny Garibaldi (player ID 4860). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Gomez (player ID 6594). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manny Gonzalez (player ID 6107). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Manny Moreno (player ID 264). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Rubio (player ID 1043). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Salais (player ID 412). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manny Soto (player ID 1198). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manny Urena (player ID 831). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manol Olmpio (player ID 256). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manuel Bell (player ID 7353). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manuel Coleman (player ID 4840). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Manuel Hernandez (player ID 600). No ABL appearance found by August 30, 1981. Retired at capture.
+- Manuel Monter (player ID 3426). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Marcelo Velo (player ID 244). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Anaya (player ID 1261). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Benavente (player ID 4519). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Marco Benavides (player ID 1933). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Marco Bustamante (player ID 646). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marco Cuenca (player ID 4952). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Marco Delgado (player ID 329). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marco Garcia (player ID 6801). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Marco Gonzalez (player ID 5963). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Joven (player ID 659). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marco Lozano (player ID 4599). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Montez (player ID 4747). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Marco Perez (player ID 6091). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Salinas (player ID 6184). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Marco Sanchez (player ID 406). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Marco Street (player ID 5732). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marco Torres (player ID 2098). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marcos Barrios (player ID 5868). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marcos Castillo (player ID 2579). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marcos Gallegos (player ID 6917). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marcos Jauregui (player ID 451). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marcos Real (player ID 577). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Marcos Valverde (player ID 5557). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Mario Antunez (player ID 715). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Avila (player ID 5100). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Ayala (player ID 5690). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Mario Carbonell (player ID 4127). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Mario de la Torre (player ID 4882). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Mario Duran (player ID 4520). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Mario Enriquez (player ID 562). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Mario Flores (player ID 228). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Mario Flores (player ID 2280). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Flores (player ID 10668). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Mario Gonzalez (player ID 5317). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Guerrero (player ID 6083). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Mario Gutierrez (player ID 1061). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Hernandez (player ID 2042). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Lopez (player ID 4493). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Mario Martinez (player ID 418). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Martinez (player ID 2780). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Najera (player ID 464). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Reyes (player ID 664). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Romero (player ID 877). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mario Smithson (player ID 9402). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Mario Torres (player ID 692). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mario Villegas (player ID 2825). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mark Clough (player ID 1033). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mark Cotham (player ID 247). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mark Fisher (player ID 1179). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mark Fusilier (player ID 221). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mark Gibson (player ID 571). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mark Gilson (player ID 420). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mark Lopez (player ID 1887). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mark Marmon (player ID 6831). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Mark Matlock (player ID 3566). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mark May (player ID 2060). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mark Saunders (player ID 445). No ABL appearance found by August 30, 1981. Retired at capture.
+- Marquis Harrell (player ID 6928). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marquis Snowden (player ID 4759). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Marquise Singleton (player ID 107). No ABL appearance found by August 30, 1981. Retired at capture.
+- Martin Martinez (player ID 4422). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Marvin Rodriguez (player ID 4985). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Masahiro Harada (player ID 6591). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Masakuni Shiratori (player ID 8691). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Mason Chaisson (player ID 1540). ABL appearances with Atlanta Kings, Denver Rocketeers. Retirement flag unset at capture.
+- Mason Santos (player ID 693). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mat Williams (player ID 874). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matai Dillon (player ID 2866). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mateo Loof (player ID 690). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matsudaira Hashimoto (player ID 3021). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Matt Adams (player ID 2734). ABL appearances with Nashville Blues, Philadelphia Fury. Retirement flag unset at capture.
+- Matt Archer (player ID 7469). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Aversa (player ID 1323). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Awtry (player ID 2639). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Bengston (player ID 882). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Carpenter (player ID 856). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Carpenter (player ID 1041). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Champlain (player ID 1471). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Esque (player ID 688). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Ferrara (player ID 2307). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Harrison (player ID 237). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Howard (player ID 1131). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Hurd (player ID 6878). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Matt Hyman (player ID 4868). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Matt Jones (player ID 146). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Kohler (player ID 269). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Ledingham (player ID 1163). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Lewis (player ID 2590). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Martin (player ID 832). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Martinson (player ID 455). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Matt McDonald (player ID 210). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt McElhiney (player ID 437). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt O'Keefe (player ID 1073). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Smith (player ID 314). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Watkins (player ID 3357). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Wilson (player ID 185). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Wolfe (player ID 3096). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matt Woodlee (player ID 440). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matt Zappia (player ID 288). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Matthew Little (player ID 207). No ABL appearance found by August 30, 1981. Retired at capture.
+- Matthew Logan (player ID 4359). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mauricio Avila (player ID 8710). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Mauricio Marquez (player ID 1445). No ABL appearance found by August 30, 1981. Retired at capture.
+- Maximino Calo (player ID 1236). No ABL appearance found by August 30, 1981. Retired at capture.
+- Maynard Bell (player ID 6104). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Mel Montelongo (player ID 6749). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Mel Scalia (player ID 4331). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Melvin Cabrera (player ID 1901). No ABL appearance found by August 30, 1981. Retired at capture.
+- Melvin Delgado (player ID 6612). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Melvin Pineda (player ID 1847). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Melvin Silva (player ID 6032). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Melvin Zayas (player ID 6174). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mezian Ridha (player ID 4560). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Micah Nelson (player ID 8076). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Michael Castillo (player ID 3365). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Michael Dickens (player ID 5078). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Michael Duval (player ID 2983). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Michael Goddard (player ID 84). No ABL appearance found by August 30, 1981. Retired at capture.
+- Michael Morris (player ID 1220). No ABL appearance found by August 30, 1981. Retired at capture.
+- Michael Simpson (player ID 752). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Aguiar (player ID 8005). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Ayala (player ID 988). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Bustamante (player ID 4349). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Casado (player ID 4722). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Collado (player ID 8897). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Miguel de Jesus (player ID 8727). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Esquivel (player ID 7457). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Fernandez (player ID 6192). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Miguel Gonzalez (player ID 913). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Guerrero (player ID 405). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Miguel Hard (player ID 6097). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Hernandez (player ID 6701). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Marte (player ID 6884). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Miguel Martinez (player ID 4347). ABL appearances with Chicago Fire, Boston Patriots. Retirement flag unset at capture.
+- Miguel Mendez (player ID 4351). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Mora (player ID 1961). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Miguel Morales (player ID 8025). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Miguel Moreno (player ID 6372). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Pena (player ID 5698). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Perez (player ID 304). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Perez (player ID 1059). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Ramirez (player ID 6102). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Miguel Reynoso (player ID 365). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Salazar (player ID 7208). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Miguel Salgado (player ID 4611). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Miguel Santos (player ID 1751). No ABL appearance found by August 30, 1981. Retired at capture.
+- Miguel Vasquez (player ID 6140). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Miguel Vega (player ID 6679). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Miguel Velasquez (player ID 4943). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Mike Anderson (player ID 3010). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Mike Bartley (player ID 2351). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Bender (player ID 3149). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Black (player ID 1071). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Castro (player ID 5936). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Mike Dominguez (player ID 2614). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Mike Duffy (player ID 616). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Falls (player ID 128). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Frierson (player ID 3809). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Mike Garza (player ID 7395). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Gemmill (player ID 321). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Mike Gilfilen (player ID 2213). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Hanna (player ID 1911). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Hanzel (player ID 1119). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Hargett (player ID 2855). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Mike Hawkins (player ID 1984). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Mike Hernandez (player ID 566). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Johnson (player ID 8043). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Kiernan (player ID 1371). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Klein (player ID 1686). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Kramer (player ID 2698). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Lewis (player ID 867). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Lilly (player ID 797). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Martin (player ID 656). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Martinez (player ID 6766). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Mike McBride (player ID 472). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike McQuaid (player ID 416). ABL appearances with Atlanta Kings, Houston Mavericks. Retirement flag unset at capture.
+- Mike McQuigg (player ID 883). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Mike Miranda (player ID 2135). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Mike Molter (player ID 1504). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Nassar (player ID 4815). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Mike Overmiller (player ID 1465). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Mike Peek (player ID 3415). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Poirier (player ID 1608). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Rabel (player ID 923). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Mike Randolph (player ID 3081). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Mike Roede (player ID 323). ABL appearances with Miami Hurricanes, Chicago Fire, Boston Patriots. Retirement flag unset at capture.
+- Mike Schmitt (player ID 1160). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Siers (player ID 509). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Sims (player ID 4984). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Mike Snyder (player ID 51). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Stanley (player ID 2430). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Mike Taylor (player ID 1051). No ABL appearance found by August 30, 1981. Retired at capture.
+- Mike Watson (player ID 248). No ABL appearance found by August 30, 1981. Retired at capture.
+- Min-jun Kim (player ID 168). No ABL appearance found by August 30, 1981. Retired at capture.
+- Min-jun Lee (player ID 6042). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Moises Sanchez (player ID 4395). No ABL appearance found by August 30, 1981. Retired at capture.
+- Moises Venegas (player ID 612). No ABL appearance found by August 30, 1981. Retired at capture.
+- Myles Byrd (player ID 5405). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Nanni Cencio (player ID 6480). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nate Bold (player ID 1466). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nate Butler (player ID 8204). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Nate DeSha (player ID 2996). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nate Ellerd (player ID 159). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Nate Famularo (player ID 641). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Nate Godfrey (player ID 1822). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nate Higgins (player ID 2314). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Nate Lucas (player ID 398). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Nate Smeltz (player ID 1005). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Nate Souza (player ID 1688). ABL appearances with Las Vegas Gamblers, Portland Lumberjacks. Retirement flag unset at capture.
+- Neal McIntosh (player ID 2975). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nehemiah Hearns (player ID 5905). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Neifi Morales (player ID 599). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Neil Holtkamp (player ID 167). No ABL appearance found by August 30, 1981. Retired at capture.
+- Neil Jensen (player ID 52). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nelson Majano (player ID 1262). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Nelson Narvaez (player ID 245). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Nelson Negrete (player ID 1399). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Nelson Rodriguez (player ID 1425). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nestor Villa (player ID 1201). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nesty Martinez (player ID 663). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Netz Altman (player ID 1309). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Aguilar (player ID 6685). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Allen (player ID 970). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Barnes (player ID 1098). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Calloway (player ID 4035). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Nick Case (player ID 3133). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Nick Fryar (player ID 342). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Gomez (player ID 291). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Hernandez (player ID 7406). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Hooper (player ID 931). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Jones (player ID 7585). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Nick Kick (player ID 258). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Olesen (player ID 1706). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Nick Olson (player ID 1232). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Palermo (player ID 2372). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nick Perez (player ID 2025). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Nick Smith (player ID 1324). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Nick Wagner (player ID 2016). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nicolá Dallaglio (player ID 1187). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nigel Hudson (player ID 4646). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Nikko Fujioka (player ID 572). No ABL appearance found by August 30, 1981. Retired at capture.
+- Noah Debrah (player ID 8017). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Noah Johnson (player ID 1006). No ABL appearance found by August 30, 1981. Retired at capture.
+- Noah White (player ID 8837). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Noor Durrani (player ID 8707). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Noé Guilloux (player ID 1102). No ABL appearance found by August 30, 1981. Retired at capture.
+- Nukie Frondarina (player ID 4400). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Okura Aoyama (player ID 6588). No ABL appearance found by August 30, 1981. Retired at capture.
+- Oliver Attal (player ID 1904). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Oliver Rosa (player ID 5206). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Olivier Moreira (player ID 1266). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Olivier Véron (player ID 734). No ABL appearance found by August 30, 1981. Retired at capture.
+- Omar Cordova (player ID 5396). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Omar Cuero (player ID 491). No ABL appearance found by August 30, 1981. Retired at capture.
+- Omar Espinoza (player ID 5751). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Omar Garcia (player ID 1184). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Omar Garcia (player ID 3778). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Omar Hernandez (player ID 636). No ABL appearance found by August 30, 1981. Retired at capture.
+- Omar Herrera (player ID 4444). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Omar Mendoza (player ID 5639). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Omar Merino (player ID 920). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Omar Padilla (player ID 335). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Omar Ramirez (player ID 4684). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Omar Trujillo (player ID 1456). No ABL appearance found by August 30, 1981. Retired at capture.
+- Omari Peavy (player ID 4790). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Orlando Acosta (player ID 1076). ABL appearances with Cincinnati Cougars, Philadelphia Fury. Retirement flag unset at capture.
+- Orlando Atrian (player ID 6087). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Orlando Fletes (player ID 3664). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Orlando Greeley (player ID 4922). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Orlando Hernandez (player ID 4358). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Orlando Miranda (player ID 919). No ABL appearance found by August 30, 1981. Retired at capture.
+- Orlando Valadez (player ID 6905). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Oscar Benitez (player ID 2204). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Oscar del Moral (player ID 10658). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Oscar Elenes (player ID 8064). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Oscar Herrera (player ID 8695). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Oscar Hoffmann (player ID 2043). No ABL appearance found by August 30, 1981. Retired at capture.
+- Oscar Medel (player ID 3269). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Oscar Mondolfo (player ID 430). No ABL appearance found by August 30, 1981. Retired at capture.
+- Oscar Nava (player ID 1902). No ABL appearance found by August 30, 1981. Retired at capture.
+- Oscar Pistilli (player ID 6623). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Oscar Roa (player ID 4663). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Oscar Rodriguez (player ID 8041). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Oscar Romero (player ID 5770). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Pablo Garcia (player ID 391). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pablo Loureiro (player ID 3811). ABL appearances with Chicago Fire, Cincinnati Cougars. Retirement flag unset at capture.
+- Pablo Magana (player ID 622). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Palmiro Pesqueira (player ID 2029). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pat Bourgeois (player ID 2180). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pat Brunner (player ID 44). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pat Hajek (player ID 794). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Pat Jellison (player ID 1386). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Pat McDonald (player ID 811). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pat Roland (player ID 885). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Pat Watters (player ID 1972). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Patrício Cogumbreiro (player ID 4392). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Paul Conlon (player ID 674). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Paul Ellison (player ID 2069). No ABL appearance found by August 30, 1981. Retired at capture.
+- Paul Johnson (player ID 2010). No ABL appearance found by August 30, 1981. Retired at capture.
+- Paul Johnson (player ID 10056). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Paul Lacy (player ID 528). No ABL appearance found by August 30, 1981. Retired at capture.
+- Paul MacPherson (player ID 7619). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Paul Robert (player ID 4795). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Pedro Avila (player ID 2991). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Pedro Blas (player ID 7296). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Pedro Gonzalez (player ID 5765). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pedro Marquez (player ID 704). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Pedro Martinez (player ID 4763). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Pedro Martinez (player ID 6528). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Pedro Medina (player ID 111). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Pedro Reina (player ID 319). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pedro Rivera (player ID 5728). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Pedro Saavedra (player ID 4782). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Perry Lehmann (player ID 427). No ABL appearance found by August 30, 1981. Retired at capture.
+- Pete Rick (player ID 2026). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Peter Leonard (player ID 1416). No ABL appearance found by August 30, 1981. Retired at capture.
+- Peter Moltke (player ID 6644). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Phil Elliott (player ID 2289). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Phil Hyde (player ID 1009). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Phil Trammel (player ID 701). No ABL appearance found by August 30, 1981. Retired at capture.
+- Phil Waller (player ID 6919). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Pio Panciroli (player ID 826). No ABL appearance found by August 30, 1981. Retired at capture.
+- Preston Albertoni (player ID 118). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Preston Reidy (player ID 1404). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Preston Strate (player ID 977). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Puck Buining (player ID 2748). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- R.J. McFarland (player ID 1660). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rafael Alcantara (player ID 140). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rafael Gonzales (player ID 9346). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Rafael Gutierrez (player ID 4836). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rafael Hill (player ID 6657). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Rafael Romero (player ID 3473). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rafael Trevino (player ID 695). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rafael Valencia (player ID 208). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ramon Casas (player ID 4338). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ramon de los Santos (player ID 76). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ramon Gonzalez (player ID 1011). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ramon Munoz (player ID 1653). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ramon Reyes (player ID 4928). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Ramon Rodriguez (player ID 1845). No ABL appearance found by August 30, 1981. Retired at capture.
+- Randy Calvert (player ID 4179). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Randy Jefferson (player ID 640). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul Carmona (player ID 960). No ABL appearance found by August 30, 1981. Retired at capture.
+- Raul Chanza (player ID 1910). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul de la Torre (player ID 8715). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Raul Guzman (player ID 257). No ABL appearance found by August 30, 1981. Retired at capture.
+- Raul Juarez (player ID 8732). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Raul Leon (player ID 4389). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul Milan (player ID 5593). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul Mitchell (player ID 6787). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul Rodriguez (player ID 252). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Raul Rosas (player ID 5133). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Raul Williams (player ID 4609). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ray Rogers (player ID 225). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ray Swerdlove (player ID 6180). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Reilly Oldford (player ID 912). No ABL appearance found by August 30, 1981. Retired at capture.
+- Renaud DiBiagio (player ID 1820). No ABL appearance found by August 30, 1981. Retired at capture.
+- Renault Buso (player ID 2816). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Rene Oregon (player ID 2255). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Reomel Bernardo (player ID 9375). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Reynaldo Delgadillo (player ID 995). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricardo Alfaro (player ID 1582). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricardo Castillo (player ID 1821). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricardo Collazos (player ID 5268). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricardo Enriquez (player ID 844). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricardo Espinosa (player ID 59). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Ricardo Figueroa (player ID 137). ABL appearances with Phoenix Firebirds, Los Angeles Cobras. Retirement flag unset at capture.
+- Ricardo Hermosillo (player ID 945). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricardo Hernandez (player ID 7955). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Ricardo Reynoso (player ID 4440). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Ricardo Rivera (player ID 8052). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricardo Sanchez (player ID 5988). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Ricardo Soto (player ID 502). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Boeckman (player ID 799). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Bray (player ID 2433). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rich Christopher (player ID 555). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Curtis (player ID 1965). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Rich Dahmer (player ID 3745). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rich Dawson (player ID 2412). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rich Feeney (player ID 1647). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Hamby (player ID 428). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Humphries (player ID 277). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rich Pena (player ID 5140). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Rich Vela (player ID 4786). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Richard Leos (player ID 6803). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rick Maiocco (player ID 1025). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rick Satchell (player ID 851). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Ricky Barreno (player ID 769). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricky Bautista (player ID 1990). ABL appearances with Pittsburgh Express, Houston Mavericks. Retirement flag unset at capture.
+- Ricky Berlin (player ID 2896). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricky Calderon (player ID 1747). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricky Castillo (player ID 10683). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Ricky Chavez (player ID 3246). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Ricky Lopez (player ID 5907). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Ricky Mancano (player ID 749). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricky Oestreich (player ID 2764). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ricky Ortiz (player ID 7165). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Ricky Parra (player ID 2131). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ricky Thompson (player ID 6956). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Ricky Torres (player ID 10087). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Ricky Velez (player ID 2284). ABL appearances with Denver Rocketeers, New York Aces. Retirement flag unset at capture.
+- Ricky Velez (player ID 3034). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Rob Maldonado (player ID 2602). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Rob Newman (player ID 1215). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Robbie Galas (player ID 3238). No ABL appearance found by August 30, 1981. Retired at capture.
+- Robbie Kendall (player ID 5041). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Robbie Sawatsky (player ID 303). No ABL appearance found by August 30, 1981. Retired at capture.
+- Robby Chacon (player ID 2144). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Robby DeFalco (player ID 23). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Robby Frasier (player ID 1332). No ABL appearance found by August 30, 1981. Retired at capture.
+- Robby Heras (player ID 8739). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Robby Mendez (player ID 4849). No ABL appearance found by August 30, 1981. Retired at capture.
+- Robby Trine (player ID 2809). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Robert Alcocer (player ID 241). No ABL appearance found by August 30, 1981. Retired at capture.
+- Robert Garcia (player ID 7416). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Robert Machavariani (player ID 6675). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Robert Perez (player ID 368). No ABL appearance found by August 30, 1981. Retired at capture.
+- Roberto Avendano (player ID 1792). No ABL appearance found by August 30, 1981. Retired at capture.
+- Roberto Espinoza (player ID 3446). No ABL appearance found by August 30, 1981. Retired at capture.
+- Roberto Grimaldo (player ID 822). No ABL appearance found by August 30, 1981. Retired at capture.
+- Roberto Hernandez (player ID 1021). No ABL appearance found by August 30, 1981. Retired at capture.
+- Roberto Hernandez (player ID 6874). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Roberto Marquez (player ID 4900). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Roberto Marrero (player ID 5047). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Roberto Potter (player ID 7593). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Roberto Rodriguez (player ID 5981). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Roberto Umana (player ID 6717). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Roberto Valderrama (player ID 5496). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Roberto Vargas (player ID 4441). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Roberto Vazquez (player ID 5131). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rodolfo Melendez (player ID 489). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rodolfo Mondragon (player ID 6700). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Rogelio Alforo (player ID 1592). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rogelio Anaya (player ID 7505). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rogelio Chavez (player ID 1913). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rogelio Cole (player ID 6052). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Rogelio de la Cruz (player ID 2198). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rogelio Hidalgo (player ID 4554). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Rogelio Pineda (player ID 31). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Roger Holder (player ID 1731). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Roger Montealegre (player ID 3). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ron Armstrong (player ID 909). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ron Hutchinson (player ID 8116). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Ron Neuman (player ID 869). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ron Pfohl (player ID 11). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ron Stout (player ID 3201). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Ronnie Davidson (player ID 1396). No ABL appearance found by August 30, 1981. Retired at capture.
+- Rory Jackson (player ID 2528). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Roy Stein (player ID 3280). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Roy Wessel (player ID 227). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Roy Williams (player ID 753). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Roy Wooldridge (player ID 132). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ruben Aguirre (player ID 2861). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ruben Chavez (player ID 95). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ruben Diaz (player ID 3112). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ruben Flores (player ID 347). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ruben Flores (player ID 7339). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Ruben Maya (player ID 1568). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ruben Miguez (player ID 973). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ruben Morales (player ID 8050). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ruben Padilla (player ID 744). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Russ Baldwin (player ID 1823). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Askins (player ID 2303). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Baker (player ID 3533). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Bowen (player ID 527). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Brady (player ID 1667). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Castelluccio (player ID 2766). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Ryan Cawley (player ID 375). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Cheeks (player ID 5767). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Ryan Cook (player ID 1212). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Harvey (player ID 2381). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Ryan Hines (player ID 604). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Hines (player ID 1813). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Ryan Hostettler (player ID 2193). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Leach (player ID 1974). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Leyden (player ID 2283). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Millich (player ID 486). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Ryan Rousseau (player ID 581). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ryan Schneider (player ID 1636). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Ryan Taylor (player ID 574). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Rômulo Calqueiro (player ID 1022). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sal Carrasco (player ID 6704). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Sal Gamez (player ID 9377). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Sal Serrano (player ID 7367). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Salvador Stewart (player ID 5259). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Salvatore Morales (player ID 5763). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Salvatore Pacheco (player ID 204). No ABL appearance found by August 30, 1981. Retired at capture.
+- Salvatorio Ortiz (player ID 482). No ABL appearance found by August 30, 1981. Retired at capture.
+- Salvo Minelli (player ID 194). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sam Ashworth (player ID 238). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Sam Ricker (player ID 1002). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sam Rolle (player ID 1129). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sam Trammell (player ID 2108). No ABL appearance found by August 30, 1981. Retired at capture.
+- Samuele Galli (player ID 4551). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Sancakil Prado (player ID 4449). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Sandy Fierro (player ID 884). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Sandy Martinez (player ID 67). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sandy Villalobos (player ID 5985). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Sanho Fresneda (player ID 1796). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santiago Castro (player ID 5735). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Santiago Rey (player ID 5067). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santiago Rodriquez (player ID 637). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santo Sinopoli (player ID 7204). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santos Chavez (player ID 7368). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santos Lemus (player ID 7420). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Santos Peneda (player ID 94). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott DeSola (player ID 421). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott Dishman (player ID 2121). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Scott Evans (player ID 802). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott Hudson (player ID 998). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott Reis (player ID 609). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Scott Rowinski (player ID 3444). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott Singletary (player ID 1020). No ABL appearance found by August 30, 1981. Retired at capture.
+- Scott Szell (player ID 2383). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Sean Doty (player ID 1524). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sean Falls (player ID 9502). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Sean Kohl (player ID 2410). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Sean Milner (player ID 567). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sean Spellman (player ID 878). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sean Stanton (player ID 243). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sergio Artola (player ID 968). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sergio Barraza (player ID 6537). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Sergio Castaneda (player ID 2747). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Sergio Figueroa (player ID 5199). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Sergio Hard (player ID 4525). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Sergio Leach (player ID 4906). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sergio Lopez (player ID 8818). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Sergio Martinez (player ID 4645). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Sergio Navarrete (player ID 69). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sergio Ornelas (player ID 958). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Sergio Perez (player ID 2250). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Seth Heady (player ID 360). No ABL appearance found by August 30, 1981. Retired at capture.
+- Seth Jones (player ID 2771). No ABL appearance found by August 30, 1981. Retired at capture.
+- Seung-hwan Yoo (player ID 306). No ABL appearance found by August 30, 1981. Retired at capture.
+- Seung-mun Pyeon (player ID 2872). No ABL appearance found by August 30, 1981. Retired at capture.
+- Shane Cobb (player ID 196). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Shane Debenham (player ID 5938). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Shawn Allen (player ID 8022). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Shawn Aston (player ID 1542). No ABL appearance found by August 30, 1981. Retired at capture.
+- Shawn Lewis (player ID 2211). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Shinki Yamamoto (player ID 4824). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Shun Ando (player ID 2106). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sippo Rissanen (player ID 1756). No ABL appearance found by August 30, 1981. Retired at capture.
+- Soichiro Kihara (player ID 8635). No ABL appearance found by August 30, 1981. Retired at capture.
+- Spencer Barrier (player ID 202). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Stephen Grimes (player ID 6730). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Stephen Pool (player ID 172). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Albrecht (player ID 540). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Averill (player ID 936). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Steve Blohm (player ID 2672). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Steve Brown (player ID 344). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Steve Cervini (player ID 3447). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Emde (player ID 83). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Farber (player ID 1360). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Steve George (player ID 1701). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Gordon (player ID 2555). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Steve Harp (player ID 239). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Steve Perry (player ID 127). No ABL appearance found by August 30, 1981. Retired at capture.
+- Steve Rutherford (player ID 481). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Steve Usher (player ID 4479). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Steven Dodds (player ID 864). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Steven Finley (player ID 109). No ABL appearance found by August 30, 1981. Retired at capture.
+- Stu Richards (player ID 161). No ABL appearance found by August 30, 1981. Retired at capture.
+- Stuart Rice (player ID 3498). No ABL appearance found by August 30, 1981. Retired at capture.
+- Su-yeong Kim (player ID 5678). No ABL appearance found by August 30, 1981. Retired at capture.
+- Sung-jin Yoo (player ID 966). No ABL appearance found by August 30, 1981. Retired at capture.
+- T.J. Reif (player ID 1724). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tae-mok Kim (player ID 5158). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Tae-seon Lee (player ID 2987). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Tak-hing Zhào (player ID 1989). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Takashi Iwamoto (player ID 1070). No ABL appearance found by August 30, 1981. Retired at capture.
+- Takeshi Chano (player ID 4484). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Taketo Tatsuno (player ID 623). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tanner Callahan (player ID 1778). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tarik bin Imran (player ID 8138). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Taylor Jacobs (player ID 1662). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Telmo Duff (player ID 79). No ABL appearance found by August 30, 1981. Retired at capture.
+- Teodósio Schwn (player ID 1389). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Terry Cox (player ID 963). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tesfaye Olubayo (player ID 1957). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Thomas Smith (player ID 598). No ABL appearance found by August 30, 1981. Retired at capture.
+- Thomas Stoffer (player ID 2308). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Thomas Wyatt (player ID 401). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Ackerman (player ID 1086). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Bish (player ID 1134). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Kennedy (player ID 691). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Lawson (player ID 2136). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tim Lewis (player ID 2248). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Tim Loewenhagen (player ID 2550). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tim Michaud (player ID 2215). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tim Murk (player ID 1474). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tim Osborne (player ID 755). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Patterson (player ID 1928). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tim Pullum (player ID 49). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Riker (player ID 3054). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Speckman (player ID 1191). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Svoboda (player ID 835). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tim Wheeldon (player ID 1791). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Todd Infinger (player ID 64). No ABL appearance found by August 30, 1981. Retired at capture.
+- Todd Lewis (player ID 2741). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Todd Watson (player ID 447). No ABL appearance found by August 30, 1981. Retired at capture.
+- Toichi Kubota (player ID 9298). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Tom Daly (player ID 4015). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Tom Ireland (player ID 1876). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tom Johnson (player ID 1669). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tom Lucas (player ID 3380). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tom Manack (player ID 875). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tom Rink (player ID 1593). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tom Rose (player ID 72). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tomas Coronel (player ID 4785). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tomas Tol (player ID 1382). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tommie Basile (player ID 1331). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tommie Hawkins (player ID 3106). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tommy Jordan (player ID 3388). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tommy Trudeau (player ID 1663). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Alvear (player ID 1675). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Andrade (player ID 1581). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Armenta (player ID 9385). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Tony Avila (player ID 1459). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Barella (player ID 8753). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Tony Barnes (player ID 6845). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Tony Bautista (player ID 4632). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Tony Bell (player ID 8717). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Tony Calhoun (player ID 513). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Tony Chavarria (player ID 506). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Tony Cobb (player ID 8778). ABL appearances with Philadelphia Fury. Retirement flag unset at capture.
+- Tony DeJarnett (player ID 602). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Espinal (player ID 3086). ABL appearances with Tampa Bay Storm, Chicago Fire. Retirement flag unset at capture.
+- Tony Garcia (player ID 5452). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Tony Gil (player ID 657). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Gomez (player ID 524). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Gutierrez (player ID 2836). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Jones (player ID 4381). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Tony Jones (player ID 4602). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony King (player ID 5723). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Tony Lopez (player ID 2599). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Maximo (player ID 246). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony McCoy (player ID 4743). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Medina (player ID 1424). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Miguel (player ID 4856). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Miller (player ID 6735). ABL appearances with Seattle Comets. Retirement flag unset at capture.
+- Tony Navarrete (player ID 2298). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Nunez (player ID 2853). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Osorio (player ID 5952). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Tony Oubre (player ID 949). ABL appearances with Denver Rocketeers, New York Aces. Retirement flag unset at capture.
+- Tony Ramos (player ID 1461). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Tony Resendiz (player ID 4827). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Tony Smith (player ID 5939). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Sotelo (player ID 969). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Tony Steele (player ID 8143). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Tony Trevino (player ID 5179). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tony Villalta (player ID 4935). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Tony Yanez (player ID 918). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tony Zacate (player ID 1440). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Travis Calhoun (player ID 4958). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Travis Coleman (player ID 2443). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Travis Gerner (player ID 2260). No ABL appearance found by August 30, 1981. Retired at capture.
+- Travis Hendrickson (player ID 512). No ABL appearance found by August 30, 1981. Retired at capture.
+- Travis Lampe (player ID 733). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Travis Price (player ID 21). No ABL appearance found by August 30, 1981. Retired at capture.
+- Trent Morrison (player ID 1273). No ABL appearance found by August 30, 1981. Retired at capture.
+- Trevor Sievers (player ID 1462). No ABL appearance found by August 30, 1981. Retired at capture.
+- Trevor Wilson (player ID 850). No ABL appearance found by August 30, 1981. Retired at capture.
+- Trey Mihalik (player ID 805). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tristan Davis (player ID 8698). ABL appearances with Minneapolis Blizzard. Retirement flag unset at capture.
+- Tristan Parker (player ID 4498). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Troy Miles (player ID 4713). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Trystan Maier (player ID 1553). No ABL appearance found by August 30, 1981. Retired at capture.
+- Ty Harris (player ID 2988). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Clements (player ID 4562). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Epstein (player ID 1753). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Tyler Fidler (player ID 1136). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tyler Hinkson (player ID 4788). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Johnson (player ID 9372). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Keown (player ID 2132). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Lett (player ID 33). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Tyler Oatis (player ID 7363). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Ozmun (player ID 388). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tyler Reichwein (player ID 2509). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Tyler Seyfer (player ID 1019). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tyler Townsley (player ID 384). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Tyreek Morson (player ID 4852). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Tyrese Maxwell (player ID 1128). No ABL appearance found by August 30, 1981. Retired at capture.
+- Tyshawn Taylor (player ID 7634). ABL appearances with Nashville Blues. Retirement flag unset at capture.
+- Valentin Geffroy (player ID 6776). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Vic Gonzales (player ID 2205). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Vic Hernandez (player ID 504). ABL appearances with San Diego Seraphs, San Francisco Warriors. Retirement flag unset at capture.
+- Vicente Gutierrez (player ID 2765). ABL appearances with Miami Hurricanes. Retirement flag unset at capture.
+- Victor Alvarez (player ID 6120). ABL appearances with Los Angeles Cobras. Retirement flag unset at capture.
+- Victor Barrientes (player ID 4636). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Bautista (player ID 364). No ABL appearance found by August 30, 1981. Retired at capture.
+- Victor Campos (player ID 785). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Victor Duenas (player ID 93). No ABL appearance found by August 30, 1981. Retired at capture.
+- Victor Garcia (player ID 3361). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Garcia (player ID 5592). ABL appearances with Atlanta Kings. Retirement flag unset at capture.
+- Victor Guevara (player ID 1584). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Hernandez (player ID 389). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Hernandez (player ID 796). No ABL appearance found by August 30, 1981. Retired at capture.
+- Victor Hernandez (player ID 2339). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Hernandez (player ID 6732). ABL appearances with Chicago Fire, Boston Patriots. Retirement flag unset at capture.
+- Victor Lopez (player ID 5581). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Victor Martinez (player ID 4829). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Victor Moguel (player ID 5521). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Victor Morales (player ID 376). No ABL appearance found by August 30, 1981. Retired at capture.
+- Victor Quintero (player ID 4707). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Victor Racovita (player ID 5973). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Rivadeneira (player ID 1321). No ABL appearance found by August 30, 1981. Retired at capture.
+- Victor Rivera (player ID 5043). ABL appearances with Boston Patriots. Retirement flag unset at capture.
+- Victor Ruiz (player ID 8058). ABL appearances with San Diego Seraphs. Retirement flag unset at capture.
+- Victor Salas (player ID 2049). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Salinas (player ID 4998). ABL appearances with Portland Lumberjacks. Retirement flag unset at capture.
+- Victor Sandoval (player ID 2534). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Victor Torres (player ID 2178). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Vince Adelson (player ID 1595). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Vince Carter (player ID 3663). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Vince Scherer (player ID 57). No ABL appearance found by August 30, 1981. Retired at capture.
+- Vincent Islas (player ID 1624). No ABL appearance found by August 30, 1981. Retired at capture.
+- Vinnie Schaap (player ID 273). No ABL appearance found by August 30, 1981. Retired at capture.
+- Vinny Cambrelen (player ID 8677). ABL appearances with Cincinnati Cougars. Retirement flag unset at capture.
+- Vinny Diaz (player ID 5680). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Vinny Flores (player ID 838). No ABL appearance found by August 30, 1981. Retired at capture.
+- Vinny Gonzalez (player ID 2884). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Vinny Herrera (player ID 9423). ABL appearances with Phoenix Firebirds. Retirement flag unset at capture.
+- Vinny Lopez (player ID 6639). ABL appearances with Las Vegas Gamblers. Retirement flag unset at capture.
+- Vinícius Markuschewitz (player ID 1185). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Wally Biller (player ID 136). No ABL appearance found by August 30, 1981. Retired at capture.
+- Walt Ward (player ID 468). No ABL appearance found by August 30, 1981. Retired at capture.
+- Walter Kimpton (player ID 7350). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Warren Callery (player ID 1133). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Warren Holster (player ID 1732). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Warren Ufena (player ID 5828). ABL appearances with Houston Mavericks. Retirement flag unset at capture.
+- Wil Ameris (player ID 4460). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Will Boyles (player ID 1829). No ABL appearance found by August 30, 1981. Retired at capture.
+- Will Brunell (player ID 927). No ABL appearance found by August 30, 1981. Retired at capture.
+- Will Sivia (player ID 608). No ABL appearance found by August 30, 1981. Retired at capture.
+- William Cecere (player ID 1124). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- William Emerson (player ID 1501). No ABL appearance found by August 30, 1981. Retired at capture.
+- William Ramon (player ID 2517). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Carvajal (player ID 6935). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Willie Fonseca (player ID 2833). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Gomez (player ID 4008). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Gomez (player ID 4537). ABL appearances with St. Louis Stallions. Retirement flag unset at capture.
+- Willie Herrerg (player ID 2678). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Willie Leyba (player ID 6705). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Willie Martinez (player ID 6805). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Willie Najera (player ID 17). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Pineda (player ID 135). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Rodriguez (player ID 1099). No ABL appearance found by August 30, 1981. Retired at capture.
+- Willie Santa Cruz (player ID 4404). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Winston Lopez (player ID 4364). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Xavier Brown (player ID 6808). ABL appearances with Detroit Dukes. Retirement flag unset at capture.
+- Xavier Granville (player ID 4627). ABL appearances with Chicago Fire. Retirement flag unset at capture.
+- Xavier Harvey (player ID 3687). No ABL appearance found by August 30, 1981. Retired at capture.
+- Xavier Little (player ID 6906). ABL appearances with Denver Rocketeers. Retirement flag unset at capture.
+- Xavier Nixon (player ID 4768). No ABL appearance found by August 30, 1981. Retired at capture.
+- Xavier Reynolds (player ID 4853). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Xavier Rogers (player ID 5959). ABL appearances with Tampa Bay Storm. Retirement flag unset at capture.
+- Yamid Perez (player ID 3876). No ABL appearance found by August 30, 1981. Retired at capture.
+- Yen Do (player ID 5994). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Yi Li (player ID 9302). ABL appearances with Dallas Rustlers. Retirement flag unset at capture.
+- Yic Ou-yang (player ID 5149). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Yong-hong Hor (player ID 5683). No ABL appearance found by August 30, 1981. Retired at capture.
+- Yoo-hyun Kim (player ID 9994). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Yuan Huang (player ID 4930). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Yuan-zhang Tseng (player ID 2162). ABL appearances with Charlotte Colonels. Retirement flag unset at capture.
+- Yukinobu Abe (player ID 2638). ABL appearances with New York Aces. Retirement flag unset at capture.
+- Zacarias Soto (player ID 8034). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Zach Adams (player ID 1873). ABL appearances with San Francisco Warriors. Retirement flag unset at capture.
+- Zach Atkins (player ID 1472). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zach Azeltine (player ID 338). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zach Cookson (player ID 1430). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zach Hilton (player ID 1491). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zach McNeil (player ID 4605). ABL appearances with Pittsburgh Express. Retirement flag unset at capture.
+- Zach Ramsey (player ID 505). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zachary Roberts (player ID 568). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zachery Darling (player ID 485). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+- Zack Griffith (player ID 432). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zack Johnson (player ID 34). No ABL appearance found by August 30, 1981. Retired at capture.
+- Zakary Ulery (player ID 1976). No ABL appearance found by August 30, 1981. Retirement flag unset at capture.
+
+**Source evidence.** collection_1980/catalog/players.csv.

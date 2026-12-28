@@ -1,0 +1,176 @@
+{
+  "status": "passed",
+  "protected_method_sha256": "20ef5c2615dd9bea4a377764123a86b4a4113a6d95040dd4c220a051684db061",
+  "source_fingerprints": 221,
+  "regular_games": 17497,
+  "postseason_games": 370,
+  "native_games_in_feature_packets": 317,
+  "club_seasons": 216,
+  "extension_games": 1571,
+  "eligible_1980": 4554,
+  "eligible_1981": 4854,
+  "candidate_rows_across_three_boards": 14262,
+  "weighted_scores_recalculated": 57048,
+  "unique_foundation_players": 2231,
+  "slots": 96,
+  "distinct_selections": 90,
+  "editorial_departures": [
+    {
+      "team": "3",
+      "franchise": "Atlanta Kings",
+      "pid": "25",
+      "name": "Jose Martinez",
+      "role": "C",
+      "status": "Closely contested editorial decision",
+      "balanced_rank": "5",
+      "balanced": "84.47295730607013",
+      "model_votes": "1",
+      "departure": "True"
+    }
+  ],
+  "unmatched_series_rows": [
+    1169
+  ],
+  "missing_peak_bounds": [
+    {
+      "team": 14,
+      "pid": 638,
+      "upper": 54.315734989648035,
+      "cut": 84.97805048093478
+    },
+    {
+      "team": 16,
+      "pid": 696,
+      "upper": 53.481803436260975,
+      "cut": 84.85617138716685
+    },
+    {
+      "team": 23,
+      "pid": 7142,
+      "upper": 52.88608130999435,
+      "cut": 86.80391839505072
+    },
+    {
+      "team": 23,
+      "pid": 1274,
+      "upper": 51.95496311747638,
+      "cut": 86.80391839505072
+    },
+    {
+      "team": 23,
+      "pid": 282,
+      "upper": 51.9519604037267,
+      "cut": 86.80391839505072
+    },
+    {
+      "team": 23,
+      "pid": 1777,
+      "upper": 51.94430236140592,
+      "cut": 86.80391839505072
+    },
+    {
+      "team": 13,
+      "pid": 2601,
+      "upper": 55.86619908686771,
+      "cut": 84.54174267205904
+    },
+    {
+      "team": 17,
+      "pid": 8793,
+      "upper": 53.62192204457929,
+      "cut": 83.59411583848906
+    },
+    {
+      "team": 18,
+      "pid": 606,
+      "upper": 55.142671584436584,
+      "cut": 85.88575747552613
+    },
+    {
+      "team": 18,
+      "pid": 241,
+      "upper": 54.135048110453,
+      "cut": 85.88575747552613
+    },
+    {
+      "team": 24,
+      "pid": 684,
+      "upper": 53.11881188118812,
+      "cut": 84.35036052840253
+    },
+    {
+      "team": 1,
+      "pid": 1170,
+      "upper": 52.54472825715652,
+      "cut": 85.80931378371335
+    },
+    {
+      "team": 1,
+      "pid": 2266,
+      "upper": 52.51082251082251,
+      "cut": 85.80931378371335
+    },
+    {
+      "team": 3,
+      "pid": 9977,
+      "upper": 52.624617690406794,
+      "cut": 84.48413274447572
+    },
+    {
+      "team": 8,
+      "pid": 1550,
+      "upper": 51.20549492727244,
+      "cut": 85.75891018547175
+    },
+    {
+      "team": 2,
+      "pid": 173,
+      "upper": 52.98678929765886,
+      "cut": 85.15127158838894
+    },
+    {
+      "team": 2,
+      "pid": 867,
+      "upper": 51.7450487012987,
+      "cut": 85.15127158838894
+    },
+    {
+      "team": 2,
+      "pid": 838,
+      "upper": 51.74254201680672,
+      "cut": 85.15127158838894
+    },
+    {
+      "team": 2,
+      "pid": 364,
+      "upper": 50.495031055900625,
+      "cut": 85.15127158838894
+    },
+    {
+      "team": 7,
+      "pid": 2197,
+      "upper": 55.94606060564067,
+      "cut": 84.88710290462488
+    },
+    {
+      "team": 9,
+      "pid": 1992,
+      "upper": 54.43011884938127,
+      "cut": 83.00426957390077
+    },
+    {
+      "team": 9,
+      "pid": 2075,
+      "upper": 54.4267753757083,
+      "cut": 83.00426957390077
+    },
+    {
+      "team": 10,
+      "pid": 919,
+      "upper": 52.37156751065777,
+      "cut": 83.23845628577564
+    }
+  ],
+  "discovery_entries": 2029,
+  "seconds": 13.037
+}

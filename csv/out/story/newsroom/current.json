@@ -1,0 +1,18 @@
+{
+  "edition": "1981-08-31_bcde8eb5863419d2",
+  "cutoff": "1981-08-31",
+  "league_date": "1981-09-01",
+  "season": 1981,
+  "source_id": "bcde8eb5863419d2f2dbac2ca9bfacf30d3dc4ff6e935e8b9eed36850840698b",
+  "reports": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\editions\\1981-08-31_bcde8eb5863419d2\\teams",
+  "results_memo": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\editions\\1981-08-31_bcde8eb5863419d2\\results_memo.pdf",
+  "story_menu": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\editions\\1981-08-31_bcde8eb5863419d2\\story_menu.csv",
+  "raw_dir": "C:\\sbv_repo\\abl_csv_repo\\output\\newsroom\\snapshots\\bcde8eb5863419d2f2dbac2ca9bfacf30d3dc4ff6e935e8b9eed36850840698b",
+  "editorial": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\desks\\1981-08-31_bcde8eb5863419d2",
+  "publication": null,
+  "observer": null,
+  "ernie": null,
+  "slate": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\desks\\1981-08-31_bcde8eb5863419d2\\story-slate.pdf",
+  "queue": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\desks\\1981-08-31_bcde8eb5863419d2\\queue.json",
+  "abl_411": "C:\\sbv_repo\\abl_csv_repo\\csv\\out\\story\\newsroom\\desks\\1981-08-31_bcde8eb5863419d2\\abl-411.pdf"
+}
